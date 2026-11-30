@@ -132,3 +132,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,[t
 #source-paper>span{font-size:11px;color:var(--muted)}
 #source-paper .source-link{font-size:10px;white-space:normal;text-align:left}
 .protocol-menu{max-width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:5px 7px;border-radius:6px;font:12px var(--mono)}
+
+.implementation-link{display:block;white-space:normal;margin:8px 0;color:#e0d3ff}
+.implementation-procedure{margin:10px 0;text-align:left;line-height:1.52}
+.implementation-procedure>summary{color:#dacdff;cursor:pointer;font-weight:600}
+.implementation-text{margin:8px auto 0;max-width:67ch;padding:8px 14px 12px;background:var(--panel2);border:1px solid var(--line);border-radius:7px;line-height:1.65}
+.implementation-text h2{font-size:1.11em;margin:1.15em 0 .3em}
+.implementation-text math{font-size:1em}
+.reference-columns:has(.implementation-procedure[open]){display:flex;flex-direction:column}
+.reference-columns:has(.implementation-procedure[open]) .reference-selected{order:-1}

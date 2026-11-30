@@ -12,7 +12,7 @@ window.ExplorerExtras = (() => {
   const proofOverview=window.InspectorOverview;
   if(!proofOverview || !proofOverview.nodes.length)throw Error('Missing configured proof overview');
   const endpointIds=new Set(proofOverview.nodes.filter(n=>n.terminal).flatMap(n=>n.statements));
-  const numberOf=n=>n.paper?n.paper.env[0].toUpperCase()+n.paper.env.slice(1)+' '+n.paper.num:'Construction';
+  const numberOf=n=>n.paper?n.paper.env[0].toUpperCase()+n.paper.env.slice(1)+' '+n.paper.num:(n.noteHtml?'Implementation note':'Construction');
   function referenceGroups(data,view,route,id){
     const visible=new Set(data.nodes.filter(n=>view==='full'||n.spine||n.id===id).map(n=>n.id));
     const edges=(route==='paper'?data.edgesPaperFull:data.edgesFull).filter(([a,b])=>a!==b&&visible.has(a)&&visible.has(b));
@@ -23,8 +23,12 @@ window.ExplorerExtras = (() => {
   function statementLink(id,short=false,paper=false){
     const n=api.DATA.nodes.find(n=>n.id===id);if(!n)throw Error('Unknown overview statement: '+id);
     const label=short?numberOf(n).replace('Theorem','Thm.').replace('Proposition','Prop.').replace('Corollary','Cor.').replace('Lemma','Lem.'):numberOf(n)+' · '+n.title;
-    const b=button(label,()=>paper?api.openTrace(id):api.select(id,true),'statement-link');
+    const b=button(label,()=>paper && n.paper?api.openTrace(id):openEntry(n),'statement-link');
     b.dataset.statement=id;b.title=(paper?'Open paper and Lean proof: ':'Show recorded references: ')+n.title;return b;
+  }
+  function openEntry(n){
+    if($('overlay').classList.contains('on'))$('overlay').classList.remove('on');
+    api.select(n.id,true);
   }
   function traceOverview(id){
     overviewHighlight=id;
@@ -95,10 +99,17 @@ window.ExplorerExtras = (() => {
       if(!nodes.length)list.append(el('p','reference-empty','No references recorded in this direction and scope.'));
       box.append(list);return box;
     }
-    const center=el('section','reference-selected');center.append(el('div','map-kicker',endpointIds.has(n.id)?'SELECTED MAIN RESULT':'SELECTED STATEMENT'),el('h3','',numberOf(n)),el('p','',n.title));
+    const center=el('section','reference-selected');center.append(el('div','map-kicker',n.noteHtml?'IMPLEMENTATION DETAILS':endpointIds.has(n.id)?'SELECTED MAIN RESULT':'SELECTED STATEMENT'),el('h3','',numberOf(n)),el('p','',n.title));
     if(n.paper)center.append(button('Open paper & Lean proof',()=>api.openTrace(n.id),'open-proof'));
     else{
-      center.append(el('p','reference-direction','This construction has no single highlighted statement in the PDF. Open its linked Lean declarations below.'));
+      center.append(el('p','implementation-summary',n.summary));
+      if(n.noteHtml){
+        const details=el('details','implementation-procedure');
+        details.append(el('summary','','Read the procedure and query count'));
+        const article=el('article','implementation-text');article.innerHTML=n.noteHtml;details.append(article);center.append(details);
+        const mainLink=button('Return to Main in the paper',()=>api.openTrace('algo:M'),'open-proof');
+        mainLink.dataset.returnMain='';center.append(mainLink);
+      }
       (n.leanDeclarations||[]).forEach(d=>center.append(button(d.name,()=>openSource(d.file,d.line),'open-proof construction-source')));
     }
     center.append(el('p','reference-direction','“Referenced items” lists what this statement refers to. “Referenced by” lists the items that refer to this statement.'),button('← Back to proof overview',()=>api.setGraphFocus(false),'overview-back'));
@@ -217,13 +228,13 @@ window.ExplorerExtras = (() => {
   function decorateTokens(root){if(!root?.querySelectorAll)return;root.querySelectorAll('[data-t],[data-k],[data-push],[data-push0],.gnode,.gdt').forEach(x=>{x.tabIndex=0;x.setAttribute('role','button');x.setAttribute('aria-label',x.matches('.gnode')?'Open statement in graph':x.matches('.gdt')?'Show source documentation':'Explain '+x.textContent);});}
   function sourcePaperLinks(module,line) {
     const host=$('source-paper');host.replaceChildren();
-    const moduleNodes=api.DATA.nodes.filter(n=>n.paper && n.leanDeclarations.some(d=>d.file===module));
+    const moduleNodes=api.DATA.nodes.filter(n=>(n.paper||n.noteHtml) && n.leanDeclarations.some(d=>d.file===module));
     const exact=moduleNodes.filter(n=>n.leanDeclarations.some(d=>d.file===module && d.line<=line && line<=d.endLine));
     const links=exact.length?exact:moduleNodes;if(!links.length){host.hidden=true;return;}
     host.hidden=false;
-    const label=el('span','',exact.length?'This declaration in the paper':'This module in the paper');host.append(label);
+    const label=el('span','',links.some(n=>n.noteHtml)?'Implementation details':exact.length?'This declaration in the paper':'This module in the paper');host.append(label);
     for(const n of links){
-      const b=button(numberOf(n)+' · '+n.title,()=>{dialog.close();api.openTrace(n.id);},'source-link');b.dataset.paperId=n.id;host.append(b);
+      const b=button(numberOf(n)+' · '+n.title,()=>{dialog.close();if(n.paper)api.openTrace(n.id);else openEntry(n);},'source-link');b.dataset.paperId=n.id;host.append(b);
     }
   }
   async function openSource(module, line=1) {
@@ -299,7 +310,7 @@ window.ExplorerExtras = (() => {
       body.append(el('p','','Mathematical source hypotheses can also appear as explicit parameters of a theorem. An axiom list alone does not show that those hypotheses have been independently proved.'));
       if(data.assumptions?.length){body.append(el('h3','','External mathematical inputs'));const ul=el('ul');for(const x of data.assumptions)ul.append(el('li','',typeof x==='string'?x:JSON.stringify(x)));body.append(ul);}
       body.append(el('h3','','Source correspondence and graphs'),el('p','','The paper highlights delimit statements, not complete proofs. Lean arrows show compiler-recorded references projected through helper declarations. The paper route shows explicit cross-references in each item and its directly following proof. These are different forms of evidence, and neither is a browser execution of Lean.'));
-      body.append(el('p','',api.DATA.meta.nodes+' manuscript and construction items · '+Object.keys(api.PAYLOAD.modules).length+' source modules in the recorded development.'));
+      body.append(el('p','',api.DATA.meta.nodes+' manuscript and implementation items · '+Object.keys(api.PAYLOAD.modules).length+' source modules in the recorded development.'));
       const link=el('a','','Download verification record');link.href=assetUrl('verification.json');link.download='verification.json';body.append(link);
       const coordinate=el('a','','Statement-coordinate check');coordinate.href=assetUrl('coordinate-verification.json');coordinate.target='_blank';coordinate.rel='noopener';body.append(coordinate);
       const tex=el('a','','Download manuscript source');tex.href=assetUrl('main.tex');tex.download='main.tex';body.append(tex);
@@ -311,6 +322,10 @@ window.ExplorerExtras = (() => {
     const host=$(hostId);let box=host.parentElement.querySelector('.linked-sources');
     if(box)box.remove();box=el('div','linked-sources');host.after(box);
     const links=n.leanDeclarations||[];
+    for(const note of api.DATA.nodes.filter(x=>x.noteHtml&&x.related.includes(n.id))){
+      const visit=button('Four-agent implementation · 496 queries',()=>openEntry(note),'source-link implementation-link');
+      visit.dataset.noteId=note.id;box.append(visit);
+    }
     if(links.length>1){
       const label=el('label','','Linked declarations ');const choose=el('select');choose.setAttribute('aria-label','Choose linked Lean declaration');
       for(const d of links){const option=el('option','',d.name);option.value=d.name;choose.append(option);}
@@ -385,7 +400,7 @@ window.ExplorerExtras = (() => {
     $('s-reused').textContent=api.DATA.meta.counts.reused;
     $('s-axioms').textContent=api.DATA.meta.counts.axioms;
     $('s-pending').textContent=api.DATA.meta.counts.pending;
-    $('f-count').textContent=api.DATA.nodes.length;
+    $('f-count').textContent=api.DATA.paperIndex.length;
     const sourceButton=button('Lean source',()=>openSource(Object.keys(api.PAYLOAD.modules)[0]));sourceButton.id='browse-source';
     document.querySelector('.modes').append(sourceButton);
     const paperLink=el('a','paper-download','Revised PDF ↓');paperLink.href=assetUrl('paper.pdf');paperLink.target='_blank';paperLink.rel='noopener';document.querySelector('.modes').append(paperLink);

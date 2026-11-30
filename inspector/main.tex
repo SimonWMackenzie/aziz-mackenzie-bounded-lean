@@ -1567,8 +1567,8 @@ After GoLeft, $R$ includes all the unassigned extractions it returned.
         \Algphase{Base Case}
         \IF{$|N|\leq 4$}
         \STATE Allocate the residue among the agents in $N$ using a constant-time
-envy-free protocol for $|N|\leq 4$. For four agents our implementation
-uses the procedure in Appendix~\ref{sec:four-base}.
+envy-free protocol for $|N|\leq 4$. For four agents use the protocol
+of \citeN{AzMa16a}.
         \ELSE
         \Algphase{Generate Core Snapshots}
         \FOR {all $j: 1 \dots C'$} %ABDA
@@ -2747,9 +2747,10 @@ Core calls in an attempt. We allow this cost afresh on every restart.
 
 We count the physical queries by induction on the current population $n$.
 One agent takes the whole residue. For two and three agents use
-cut-and-choose and Selfridge--Conway, respectively. The four-agent
-procedure of Appendix~\ref{sec:four-base} uses at most $496$ queries on
-the unit cake. Thus $584$ suffices for the base cases with two to four agents.
+cut-and-choose and Selfridge--Conway, respectively. For four agents,
+the Lean companion verifies an implementation of the construction
+of \citeN{AzMa16a} with an explicit choice of reallocation.
+The base cases with two to four agents use at most $584$ queries on the unit cake.
 
 For $n\geq5$ we prove the stronger bound $B^4$, where $B=n^{C'}$ is
 evaluated at $n$. Write $Q=(n^2)^{n+1}$ for the Core bound and let $q$
@@ -3640,146 +3641,6 @@ Georgy Sokolov.
 	       
 
 	       
-
-\appendix
-\section{The four-agent base case}\label{sec:four-base}
-We specify the four-agent procedure used by our implementation of Main.
-It follows the four-agent Core, the four snapshots followed by a fifth
-Core, and the final domination cases of~\cite{AzMa16a}. The choices of
-contested pieces and of a permissible reallocation require some care.
-
-\paragraph{One four-agent Core.}
-The cutter divides the residue into four equally valued pieces, labelled
-in cake order. Each other agent ranks these labels by her value, resolving
-equalities by a fixed strict priority on the labels for that agent.
-If the three favourite labels are distinct, give each agent her favourite
-and give the remaining label to the cutter. Otherwise choose one or two
-labels to contest. Each noncutter's fallback is her favourite label
-outside the contest. She marks each contested label she ranks above her
-fallback, leaving a suffix of her fallback value. Each contested label
-must have at least two such markers. For a single contested label we
-also require that, for every possible winning marker, the other two
-noncutters have distinct fallback labels.
-
-Use the contest suggested by Algorithm~3 of~\cite{AzMa16a} when it
-passes these tests. Its candidate can be read from the rankings alone.
-Count how many noncutters rank each label first or second. With three
-labels of count at least two, propose the pair of distinct first choices
-if there are exactly two. With one such label, propose that label.
-With two such labels, propose the pair unless both singleton counts came
-from the same noncutter. In all other cases there is no proposal. If the
-proposal is missing or fails the tests, try the single labels in order and
-then the ordered pairs in lexicographic order. The search succeeds.
-Indeed, take a common favourite $A$ of two noncutters. If its single
-contest fails, two of the agents who could remain have the same favourite
-$B$ outside $A$. In the contest $\{A,B\}$ these two mark $B$, and the
-two original claimants mark $A$.
-
-Keep the suffix beginning at the second-rightmost mark of each contested
-label. Order coincident marks by a fixed strict order of their makers.
-The proposed award gives each rightmost marker the suffix she won. If one
-agent is rightmost twice, she chooses her preferred retained suffix, using
-her label priority for an equal-value choice, and the runner-up on the
-other suffix receives it. Each other noncutter gets her favourite
-remaining whole label and the cutter gets the last whole label. The
-implementation tests this proposed assignment first. If required, it
-tries the 24 assignments of these same four pieces in label order. The
-test requires a bijection, envy-freeness in physical values, and a whole
-label for the cutter. With two contested labels it also requires each
-rightmost marker to receive a contested suffix. A permissible assignment
-exists. A noncutter who is not rightmost on a given label values its
-retained suffix at most at her fallback. The runner-up values it exactly
-at her fallback. Thus the usual award just described gives every
-noncutter at least her fallback and protects any suffix she values more.
-The cutter receives a whole quarter.
-
-\paragraph{Four snapshots.}
-Consider the agents in fixed order, skipping a cutter who already dominates
-two other agents. For the current cutter $c$, perform four Core calls in
-succession on the remaining cake. Write $R$ for the resulting residue and
-$u=V_c(R)$. Test the original four-snapshot assignment first. If necessary
-try, in order, the four choices of a snapshot and the 24 permutations of
-its actual awarded pieces. Keep every other snapshot fixed. A candidate
-passes if the cutter keeps a whole label in the selected snapshot, the
-four snapshots together are envy-free, and for two distinct noncutters
-$j$ the cutter's total advantage over $j$ in these snapshots is at least
-$u/2$. All these comparisons use values already recorded.
-
-To see why the test succeeds, call the cutter's missing value on a label
-its deficit. Its deficit equals the value of a cutter quarter less the
-value of the part awarded from that label. The sum of the four deficits
-is the cutter's value of the residue of the call, and at most two are
-positive. A largest deficit therefore covers half that residue. If
-different agents receive such labels in two of the four snapshots, the
-original assignment passes. If $u=0$ it passes as well.
-
-It remains to consider a common recipient $g$ of a largest deficit on
-every snapshot, with $u>0$. A noncutter has a directed edge to each
-other holder whose award she values at least as highly as every award
-other than her own. The cutter has an edge to each other whole holder.
-Each contested holder has an incoming edge from a different noncutter:
-one of its two leading markers did not receive it. To this marker it is
-worth at least her fallback. Any other suffix worth more than her
-fallback must have her as rightmost marker. She would then hold that
-other suffix herself. There is a directed cycle through $g$. Otherwise,
-among the agents reachable from $g$, those different from $g$ have all
-their outgoing edges within that set. There are at least two of them.
-Some agent is unreachable because $g$ has an incoming edge, so exactly
-two agents are reachable besides $g$. The fourth, unreachable agent
-points to $g$ and is a noncutter. If she holds a whole label, the cutter
-is one of the reachable pair and points to her. If she holds a contested
-label, its outside incoming edge must come from $g$. Both alternatives
-contradict unreachability.
-
-For noncutter $i$ in snapshot $t$, let $d_{ti}$ be her own value less
-her value for her most valuable rival award in that snapshot. In each
-noncutter's column set aside one row attaining the maximum. At least one
-of the four rows remains, say $r$, and
-$d_{ri}\leq\sum_{t\ne r}d_{ti}$ for every noncutter. Rotate the cycle
-through $g$ in row $r$. Each mover now values her award at least as highly
-as her former best rival. Her possible envy of any particular rival in
-row $r$ is at most $d_{ri}$, and her advantage over that rival on the
-other rows pays for it. The cutter keeps a whole and two distinct
-noncutters now receive labels with the required deficits. The scan
-therefore includes a permissible choice. Comparing only the surplus of
-an award over its trim target can miss this pairwise condition.
-
-Run a fifth Core with the same cutter on $R$. At least two whole quarters
-are allocated, so the cutter values its residue at most $u/2$. The two
-advantages just certified now give two dominations. Earlier dominations
-persist, since a rival's new share and the new residue are disjoint
-subsets of the previous residue. This uses at most five calls for each
-of the four cutters.
-
-\paragraph{Finishing and counting.}
-Use the post-double-domination cases of Algorithm~2 of~\cite{AzMa16a}.
-For an ordered tuple $(a,b,c,d)$ of the agents, the available cases are
-as follows. If $a,b$ each dominate $c,d$, let $c$ halve the residue and
-$d$ choose. If $a,b,c$ all dominate $d$, give it to $d$. If $b$ dominates
-$a$ and $c$ dominates $a,b$, let $d$ cut four equally valued pieces and
-let $a,b,c$ choose successively. With two outgoing dominations at every
-agent, at least one of these cases occurs. The implementation visits the
-tuples in lexicographic order and tests the three cases in the order
-given. Prior domination pays for every earlier pick that an agent might
-prefer to her own, and the final cutter values all her pieces equally.
-
-\begin{lemma}\label{lem:four-base}
-The four-agent procedure returns a complete envy-free allocation using at most
-$496$ Robertson--Webb queries.
-\end{lemma}
-\begin{proof}
-The three finishing cases allocate all remaining cake. It remains to count
-the queries. Begin with four evaluations of the unit cake. Store each agent's value
-on every component of the live residue. Each of the cutter's three new
-grid boundaries costs at most one Cut and three Evals: the cutter already
-knows her own prefix value. The noncutters make at most six tentative
-cuts. Their positions determine the two possible surviving boundaries
-before any other observer is queried. Record the other three values at
-each surviving boundary. Existing boundaries use the cache. Thus one
-Core costs at most $12+6+6=24$ queries. The three finishing cases use
-at most four, zero and twelve respectively when the full component table
-is returned. The total is at most $4+20\cdot24+12=496$.
-\end{proof}
 
 \end{document}
 	
