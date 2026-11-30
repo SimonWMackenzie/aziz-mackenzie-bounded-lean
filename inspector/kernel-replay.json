@@ -1,0 +1,3992 @@
+{
+  "audit": {
+    "declarations": 7334,
+    "failures": 0,
+    "kind": "summary",
+    "modules": 281,
+    "theorems": 3964
+  },
+  "audit_sha256": "6fb2847aba5bc7625300a6a6aa065b5e0ebfb5837774cd43a5a673955d873c77",
+  "axioms_seen_on_theorems": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Cli": "6b907cf12b2e445ccb7c24bc208ef04a1f39e84c",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c",
+    "aesop": "558915ae105bfd8074e22d597613d1961822adc2",
+    "batteries": "32dc18cde3684679f3c003de608743b57498c56f",
+    "importGraph": "515cf9d0c00ece5e661f6de4326a53dedc1e8ea1",
+    "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+    "plausible": "a456461b368b71d2accd95234832cd9c174b5437",
+    "proofwidgets": "a84b3e2475d5c5ab979567b1ad8aea21b764bcf8"
+  },
+  "lean": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "method": "One clean, serial proof-module replay; dependency-closed source projection and kernel audit in an isolated object directory.",
+  "modules": {
+    "AbsolutePartial": {
+      "closure_sha256": "ebe9034eaf83e2be122b8cda4ac3fd70c255224129cc894e69ae6f729d25e0f1",
+      "dependencies": [
+        "RelativeConnected",
+        "RelativeSweep"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "065861a109699d29ad3c132383f2dbbea770c058650cc4701518bd8b68bd8b77",
+      "olean_sha256": "3c97b693769505ec5717fb0fb28c09e30841576669f9a15abb19ec40494ea329",
+      "seconds": 12.83,
+      "source_sha256": "4561b1da5480c9d104405470f8b9d53fe84f544ea7d2f7f5c711831d70a13bb8",
+      "warnings": []
+    },
+    "Alternating": {
+      "closure_sha256": "5ac067b293ad4cc98bb10db44e7eaab3eafb8a9a97066ddac78484194eac6722",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "e04ac611fb670d08d4bd22d4a381034fab4544bd10df3cc5937e5085961c9d96",
+      "olean_sha256": "d183b7c9533396cd5887b91f26349446a71eeff395912596663636a73a63c0ee",
+      "seconds": 34.27,
+      "source_sha256": "d9fc0eabf8da6db58514871a86bb00d74b79e8bf1a64600011f0c1293bb21e55",
+      "warnings": []
+    },
+    "Atomless": {
+      "closure_sha256": "b4ec4b1f75f9cd47eff2bd84d32249f3e0cba2b29c38e165a5c7aead969ac5b4",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "b1001cfc3006d4f09de062f425a17f94dfc6cc240c74b724d357093ccb4c621b",
+      "olean_sha256": "3aa374d601e81115f8e6d564780336847d2ad44a0f24fd54e7aadc62e5bc3d6d",
+      "seconds": 58.75,
+      "source_sha256": "4d644f639f0163ce952ec3cdea1c7fa9fafb829b3948d13c8672bd548067a7e6",
+      "warnings": []
+    },
+    "BoundedCake": {
+      "closure_sha256": "820144047d68cb069e7453d436b19ec4ff000a892e262f82c91a7d95ffb93c24",
+      "dependencies": [
+        "FourCompactBase",
+        "GoLeftMain",
+        "MainCompact"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1f855e3b81198bcd4ef2324ae97e99a32bd05a8abf4c8d4d6cf1d4ec5e5c300d",
+      "olean_sha256": "a880a7d20b205d07b5b8787f8cbc285dad5ab8d0610bbd934cd19aff8dd96f6f",
+      "seconds": 12.86,
+      "source_sha256": "b10e151ec7572af8ce3645bd3954bb8bf3d02606acb1e557b628be10e674d431",
+      "warnings": []
+    },
+    "ChildExits": {
+      "closure_sha256": "943e821f27b62cf2509621d3e3061bdd5cce1004aa6e9c44a063545a60005344",
+      "dependencies": [
+        "ChildHoldings",
+        "ResidueProgram"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5c1a7e9b40e22d33bafe8773556b8e45835506fa336bf5272f88732ba38272c8",
+      "olean_sha256": "e1cf3bc7e449511d06f82328cb6bbda0f4ed5605ad46b88796a6f1749640192f",
+      "seconds": 8.24,
+      "source_sha256": "87614eaf0f10a1a684f20b10757ba638ad39aae2f35ce3453220d354d49e69d4",
+      "warnings": []
+    },
+    "ChildGroups": {
+      "closure_sha256": "0659783af0bb27841149ba3e9f1b53845cc422a7579c1426902435125e8f7590",
+      "dependencies": [
+        "ChildExits"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "54dc21a81786bd2b9aa972f5dd4026dbd15236b5c666d41635eb66202050da34",
+      "olean_sha256": "a66261933d4e073c51b3d6c9a2669bf8aa81b894e5167f9bd0e7cf68420b47da",
+      "seconds": 8.27,
+      "source_sha256": "3b846723477cf260a2628a3bcca1ee8ee9a056de643aa49496c4ae79166778a4",
+      "warnings": []
+    },
+    "ChildHoldings": {
+      "closure_sha256": "7017a3a9a8dc22d627888d378aa3af8e4af0e09e7f8058106ce7085099cb5401",
+      "dependencies": [
+        "ResidueLift"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "232d699021ef982b1889af3901279e0ebff19f490133b528018b21a49bebae68",
+      "olean_sha256": "41e0a769bc2fcf5f03268ff73fbf8ed1b9cfac6927a79ae8a23a7a8bc18d990d",
+      "seconds": 8.52,
+      "source_sha256": "0864c7bc8d5ec1a8f4260b441252d7ff5cc3ac2beb987605660b240994ca94a3",
+      "warnings": []
+    },
+    "CompileTrim": {
+      "closure_sha256": "9246a07064b1e2ff095cbc04910befe4c4468ed9c9e7c1d94cb321c62150c697",
+      "dependencies": [
+        "PhysicalTarget"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4a12daca3de77cc4dfcccd5c4f2e792ac8ef1eb7d713bd83615581240d9d147e",
+      "olean_sha256": "187b69be58a77f1eb4ea6f72dbe8667f4502da8ca85a12449e0efac3969cc2b5",
+      "seconds": 8.73,
+      "source_sha256": "993484fa53e1c69c5a5d2545607ae099cd1bf921fc592d832195fdeb2e708b49",
+      "warnings": []
+    },
+    "Complexity": {
+      "closure_sha256": "48c1a4c93b8ad71503a243c70a2846de8d73b356196c84742678c81b425ce7ee",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "c5fa5f252104914e8217dd119a8a67daac7de7df60d16b63ff3209bc8c167cbb",
+      "olean_sha256": "09fe76b1ae66c52764ad1a236dc60658a967e966d2c98378ad61db9784a8aa43",
+      "seconds": 46.63,
+      "source_sha256": "3924be15aeac31e6c93cd7f62c4485d0e411ac108fbd0db1710cb922e8fd7ae6",
+      "warnings": []
+    },
+    "Connected": {
+      "closure_sha256": "dd02e7bf7ecce60e74719f2b141f6129b3bac89207972fb3f9a51d0799d0f06b",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "ed9281825ea56cd8afd6b62ad680f751c54e7563b0bad4c0f9e28acda49d4ace",
+      "olean_sha256": "6c6cad59854bf68ebb6d27820a8bc65dee9531a0e1e77af25d1bd08bbec702e1",
+      "seconds": 46.16,
+      "source_sha256": "666739b48f3706ac43328da06b084c899938f5e93555a6262ff270da5bd2c52a",
+      "warnings": []
+    },
+    "ConnectedBudget": {
+      "closure_sha256": "5b78f5d056ae3e3b1cfd7737fb4b3062304d50a790c93b47ce6c2df34c0742ea",
+      "dependencies": [
+        "ConnectedRound",
+        "CoreQueryCeiling"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "57db3c416e9d501dd1325e19605d18b383df9174a2f4e171d64d23e2b4ed82c5",
+      "olean_sha256": "ce608767b9fb404286042aac4b09431c4b2852b37bd3b733a5f96f98b0c96e70",
+      "seconds": 9.97,
+      "source_sha256": "823ca28784d7bdf067dcb92f673e0ac9c01c4607643493a113ca0bd79f66df1e",
+      "warnings": []
+    },
+    "ConnectedCuts": {
+      "closure_sha256": "392226753fa1367f1b9a1dc84ef3faad63fb656c37447b9491eafad40b8921f1",
+      "dependencies": [
+        "Connected",
+        "ExtractionTables",
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "da0cb7c3714cd77dae31b1c002794cac7710228efe137490d4da5ae240716b1f",
+      "olean_sha256": "f5407fddd4d952f5be85bdb894b793d4d260e3f99929ce403567e7454dccabbf",
+      "seconds": 8.47,
+      "source_sha256": "34836e56abea257f3fd4b0a97481a051e216291b0c00b7ec5b66d8d22656747c",
+      "warnings": []
+    },
+    "ConnectedDriver": {
+      "closure_sha256": "a84d7919f1e63c78fcffebeef1ef8d302528049bf0e471c08e404294f8c5c27b",
+      "dependencies": [
+        "ConnectedRound"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "e809bbc868c44cb847baa11e1e79f2e7b99635c93f840e740538f309624f41de",
+      "olean_sha256": "706faf6b15d0cccf785bfa63e6abd553d875f03dc85112c13995ac801da45d6d",
+      "seconds": 8.71,
+      "source_sha256": "baa7726f3a7397e353635e798477a9648f51675f2b07775665aa1629e5b185dc",
+      "warnings": []
+    },
+    "ConnectedFinalAudit": {
+      "closure_sha256": "6f4c60d03b9a95d81332f6493f9c8b79232289927a6eae16a1e6b63eaf534a7c",
+      "dependencies": [
+        "ConnectedProtocol"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f165ebc62cdb92a6f3428b888a638aa28fb3c7fb0a3d6b86ca4b3c3e5efc487e",
+      "olean_sha256": "67095e6b772b1318804538ca2588eda06d0e40c3e49e8b50867b70de73fdb67a",
+      "seconds": 8.31,
+      "source_sha256": "8baa2461a4a4caeca994b5ee15c77ab49eec41832404bda6a8e9647417f03bd3",
+      "warnings": []
+    },
+    "ConnectedGapOrder": {
+      "closure_sha256": "49cce5bf7f1a11f950c53fceffd00fed47e38a5203bb25c1af3ad3996cbb09dd",
+      "dependencies": [
+        "ConnectedGaps"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fa0a80553aadb54bfdc392fe605a071ff13de9755b775a1df2900a744c19ec9b",
+      "olean_sha256": "128184087177ceeea89d95fd21584adcc35424f92cb4a96aa19fce9a30d70268",
+      "seconds": 27.74,
+      "source_sha256": "0c9620ee3cc8e3782108a485431e29a2ff65ba58d1d44a09ae2ea2c6e69174ab",
+      "warnings": []
+    },
+    "ConnectedGaps": {
+      "closure_sha256": "d70d19a3326060d586ebe944ede54d9355063fac9287bbbcf74e320deacc05cd",
+      "dependencies": [
+        "ConnectedCuts"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "7848d51254c233ceab0bc282bb8860c71e7f7baf284a01676d2ed8a264bfa4ff",
+      "olean_sha256": "6fb274790a30df2880e145824c1314565113592c9b772ed62cef48c91383a27a",
+      "seconds": 9.14,
+      "source_sha256": "a45d1616b44ef9a19ba477d6878f61c989275d1c4540e03043214fedd531cdc1",
+      "warnings": []
+    },
+    "ConnectedHoldings": {
+      "closure_sha256": "0f2b4bc7a79dda5cc767e1c78ec7dd8944f0dfc7b9e7fcb45fdf31ce47ef1cfa",
+      "dependencies": [
+        "Connected",
+        "ConnectedGapOrder",
+        "ConnectedOffer",
+        "CoreDistribution",
+        "PoolTables"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "59c043ec77fcabbc1e6b94fe941f90d8592c2249107f171c4b8ef052da2751d2",
+      "olean_sha256": "62803fce16076d030ad4c0bf0f6cd1b32caa6632cba6364abf21a74a651401b9",
+      "seconds": 8.38,
+      "source_sha256": "e4976c0a0548353a984161bb1ea4c2e4abdd12a419ee1a1624b96936fc8bd0a4",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ConnectedHoldings.lean:78:14: warning: This simp argument is unused:"
+      ]
+    },
+    "ConnectedLengths": {
+      "closure_sha256": "6e500048e98559470437a0ec5e5b27ba993f37a80fb564d6c7575c6cc6edcfdf",
+      "dependencies": [
+        "QueryPost",
+        "SubCoreProgram"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ccb412f313908a0b2bfc76837633c03fe35d9ca96c6bedff28c776f91140fc74",
+      "olean_sha256": "a4e8bef23afcd31ca584d2568b941eb3bbc611fb943aef4711b669770eca2cea",
+      "seconds": 40.46,
+      "source_sha256": "797331db5a3fbfbdc80a1e3176f62c67d600846f02052ba0c421b28c4d32c6e0",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ConnectedLengths.lean:72:28: warning: This simp argument is unused:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ConnectedLengths.lean:82:28: warning: This simp argument is unused:"
+      ]
+    },
+    "ConnectedOffer": {
+      "closure_sha256": "3a51a6b245e9f95b29eaa01aa47c6092b360887481f570c57dae7a50055a8ee4",
+      "dependencies": [
+        "ConnectedCuts",
+        "CoreBounded"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "35d5c226bc9ceb88a37556966e83961f54acf03519ae721374497853f1075570",
+      "olean_sha256": "4e758c7efdef95e60d5afa27993f8375203c51c6045b6b5d63f8018e0b75492a",
+      "seconds": 8.6,
+      "source_sha256": "01af65a480b1e1a6bd0fff42a9df44a0757a2cbdc2709d72094313fa6714239c",
+      "warnings": []
+    },
+    "ConnectedOffers": {
+      "closure_sha256": "a36e630e083c8e8ebccaed5d74fb9f2d3892db29279877289f5d354c7d5fac72",
+      "dependencies": [
+        "ConnectedOffer",
+        "ConnectedSurvey"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "3e06d6ee2e0bd14c47c888a687a82bbc0bcea80a21269e806b266284003604be",
+      "olean_sha256": "8b268dbfc6bd213c1397607d75e280eb3d46e2c32c0e1f1e6303ca67dc2f6a04",
+      "seconds": 8.36,
+      "source_sha256": "2050c3ed9f9d885082ac6a873a09c26f786c6f31cccb59150cc6a36f8fa4053e",
+      "warnings": []
+    },
+    "ConnectedPacking": {
+      "closure_sha256": "b69790685fb105cc5b51e3905ff4697f76eb5d19ccb04974c76435f8b121c951",
+      "dependencies": [
+        "ConnectedSurvey"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "01b0ce2f5e72cf6b83d33097b8b40aad32670b9f9d2530bc30b15a247937b344",
+      "olean_sha256": "35a9add7321689309e89a74573d938cfedf9a9d1977b0decd7af93c6a0e1d556",
+      "seconds": 8.59,
+      "source_sha256": "567ea4a23aef75f334fc44ac031e97f4877c108e69b1f72b9a8547eaa8be237f",
+      "warnings": []
+    },
+    "ConnectedPost": {
+      "closure_sha256": "9137d347392763dc15f650fed1f7687cf37aa0f5b6e56132cbceed3ea5d28e4c",
+      "dependencies": [
+        "ConnectedOffer",
+        "QueryPost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c283882887c81ce8afbd543aa6bdc306b536773e63bd4cd6f8c66a81bee51da5",
+      "olean_sha256": "b9db1d159f5c519ac22d20a9cad3dfd7dce7df6b4b73572ce339f220be5820d4",
+      "seconds": 8.33,
+      "source_sha256": "e63d3d6ad629046c342ead37ba3dc09a2d31756251f55e8497432cd1b2577132",
+      "warnings": []
+    },
+    "ConnectedProtocol": {
+      "closure_sha256": "ec508590871e5d139cc387a288f50302dcfa61be4b19785bd001b4e1dbde03e4",
+      "dependencies": [
+        "ConnectedBudget",
+        "ConnectedPost",
+        "ConnectedScale"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "37d4d29f040d3b46758a7ebf6b564aa582cb2ea4b7395d2d9588848f94fc77c3",
+      "olean_sha256": "a116e2903848df9e30eb6939aa5756a79341d598cdf048b3bd156a9ff3a3bdf6",
+      "seconds": 8.84,
+      "source_sha256": "587d878567a2d072d55faeb2d231d75e60813804a12d4774a4f3a98797de12f3",
+      "warnings": []
+    },
+    "ConnectedRound": {
+      "closure_sha256": "91b76ba7d1f21fa68b165ff9b606cf51cae85b66422b367db03bf48b35a75d48",
+      "dependencies": [
+        "ConnectedSupply"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "74fb1d536178bd160b6343c2c6285627e101eb39f25fc645ee3c5c692a10e391",
+      "olean_sha256": "956ec0e63d75fbc8577177c97d136f17b603b36e6916db509ab250eafd4016e2",
+      "seconds": 8.67,
+      "source_sha256": "c12594e03f6e7374b7c0d8b903b88372593af197331176370d4a3287b348ffbd",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ConnectedRound.lean:59:34: warning: This simp argument is unused:"
+      ]
+    },
+    "ConnectedScale": {
+      "closure_sha256": "95c94719b704fc5bd47fad55c18cbbffa549aef8c9b0ea989ce58e63531d88ec",
+      "dependencies": [
+        "ConnectedDriver",
+        "ConnectedLengths"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2cadeda64e182d702e8f6113624b242616292dccc121c86cf943a1e76970b62e",
+      "olean_sha256": "e756b7a715aa03b2fff694577194560d4ab25a823a94b96c74c6414493e97ddd",
+      "seconds": 9.07,
+      "source_sha256": "4ba77374e6aa23c1140d5d2a33bb40f780446177ea1933c2b44735941ea5ad39",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ConnectedScale.lean:26:139: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "ConnectedSupply": {
+      "closure_sha256": "1119c6f26487b0b77ca4986e7fb2a51eb2ee7a40e30f7fe7d987eebfeafbfb81",
+      "dependencies": [
+        "ConnectedHoldings",
+        "ConnectedOffers",
+        "ConnectedPacking"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "92c4492e216b28efecb2f99fecadc7c99292e1155cb6776b037ef41f5d4263b9",
+      "olean_sha256": "d8f6e8b1062e341865e8ea5dd1c3f1969de39da783c86c619bb9bdd2d7c67164",
+      "seconds": 8.44,
+      "source_sha256": "ca948dd36ffc00bcd081cc3d5f2a1f2e06eca326ff9c28447d9243f282bfd738",
+      "warnings": []
+    },
+    "ConnectedSurvey": {
+      "closure_sha256": "576e98ff37a3d6425de5df1c01ca8224c250af802b580e617adc181b5ef36e63",
+      "dependencies": [
+        "ConnectedGaps",
+        "ExtractionAttempt"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8746e05fcf0ce7164a9d20b2e3eaa368a3a5c735dfbcba0f538a43913aa01f1f",
+      "olean_sha256": "c7fd170a4cadaf48a8aa2e5878b5f7ca12f399ea1f431f0b601951dc9dde98ee",
+      "seconds": 48.51,
+      "source_sha256": "5423991f07a097e17dbbeb71abeb0f830f6df2bb276bdce43464fef637ede0ac",
+      "warnings": []
+    },
+    "ContestBatch": {
+      "closure_sha256": "6eb22f90802ae0bde92a17e7ff63286bfa59899c29acb060be083d36b870b44b",
+      "dependencies": [
+        "MarkWindow"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c0ac3ad5b294bea05e1bae5ffc94c7540375a5c99dbcad1fc1db431e66932d99",
+      "olean_sha256": "8a5178e217052e1ef414894649d5020d82da1a036a6683b027823444a3a4510c",
+      "seconds": 29.27,
+      "source_sha256": "ff90a1637813538c4443319cbe3963c684279213aa0183d13a8f117316d939de",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ContestBatch.lean:63:8: warning: automatically included section variable(s) unused in theorem `_private.ContestBatch.0.AzizMackenzie.Records.ContestBatch.last_mem`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ContestBatch.lean:132:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.Records.ContestBatch.skip_sound`:"
+      ]
+    },
+    "ContestQuery": {
+      "closure_sha256": "b47d693b215725bca26860398fe5fe8b1e8e03feededace6daad4e55021eacc6",
+      "dependencies": [
+        "ContestBatch",
+        "RecordQuery"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "61369f801e5ffb00d4d7894a8d93e301f65443f12b8dfacdf39f2d35aafca1ae",
+      "olean_sha256": "2d8c3bad8dd05346f90107019e793616fbc544dcc516b6da315f19a710dc3255",
+      "seconds": 8.36,
+      "source_sha256": "d1ddb1f3eea13ec7a02514fd6ba9d29ac81bed01c9fba9d96d86cba38be2dada",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\ContestQuery.lean:99:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.ContestQuery.height_eq`:"
+      ]
+    },
+    "CoreAssignment": {
+      "closure_sha256": "6de45467c6195c9398b1e84c1aa5558b2f59da671c9ff5ee6e014c75fd251bd6",
+      "dependencies": [
+        "SubCorePhysical",
+        "SubCoreRoster"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "38bcc793de004e69e8b69e127c5e891230d122f37b5b4f54b2e5da0dbe668ab2",
+      "olean_sha256": "4aa23b4485671ca3e4d470941c9111bdf5e9a47439d4b66ae30ca5648cb44ffc",
+      "seconds": 8.25,
+      "source_sha256": "8419907b24bf3aaf0a66f7b1a99628398d563d54236979d611021cb38eafeef9",
+      "warnings": []
+    },
+    "CoreAudit": {
+      "closure_sha256": "d1d95f06e77be8d2660dfe67d6fe7478899bc6acd034104e89add0666f17ac1b",
+      "dependencies": [
+        "CoreBounded"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5ed9e487b9e6fa5be7d4693722a5a7cf974ae3a28d900378f18adee0a01ed4f0",
+      "olean_sha256": "d2c5616bae5b1979d7eefdc95f6b6835c94b6710a5cd544aad710a45755b55c0",
+      "seconds": 8.23,
+      "source_sha256": "2be96d06f06064fd9fc358ce194bf85a650946ca239b3ae333b4d740829b1c1f",
+      "warnings": []
+    },
+    "CoreBounded": {
+      "closure_sha256": "a5298993caf27092458a961553606385141fa4e4352d952e7848dfe7ac9ae52f",
+      "dependencies": [
+        "CorePhysicalResult",
+        "CoreQueryCeiling"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "caf64bec98d9dacef73cb39d68197ff56ecaca123c15f7e669755043c58421ef",
+      "olean_sha256": "bb473aa968bb71ea772708de495065046395e16ecfbaf850059e4ab432b83822",
+      "seconds": 8.37,
+      "source_sha256": "9e5c186634eb12c2d1e1c0951669d6e0bbf171582266d7afffe0f4841340de9c",
+      "warnings": []
+    },
+    "CoreDistribution": {
+      "closure_sha256": "f7f6a8fd43644597034e85f8a54e9236e2da970a9b1f6c8017747688eb62d305",
+      "dependencies": [
+        "CoreGridFacts"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2c6518b048e9ba66cc991a9b7a8ccac135eaf8292f709c10fb3fdddc4393d09a",
+      "olean_sha256": "c3f609d5dbfb40d2aef20b7b186d24138f92876251c907c64b0f4bfa477724b3",
+      "seconds": 20.11,
+      "source_sha256": "c6c7924bd3c6bfd1e1d43d44c2aa72a6b2c94ce3a291f9bd0a77e32ea5aa3df9",
+      "warnings": []
+    },
+    "CoreGridFacts": {
+      "closure_sha256": "ec8246d299db6fa6cd7367e5b0264cd848df4b35e85fad6a7cbef0b3343b202b",
+      "dependencies": [
+        "CoreGridGeometry"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f1055aeb9802a43210cf7b48acd01b8b8f99553e89f73bf532bb674cb418be5e",
+      "olean_sha256": "b9df9f3da6616c234385fc02eb57b32cc01409c5c554c817574c8ce1140894a9",
+      "seconds": 9.14,
+      "source_sha256": "7d3efe7aefa2d7181e9cae1d39266dd27bb7a8618379b238b696b89a21584ef5",
+      "warnings": []
+    },
+    "CoreGridGeometry": {
+      "closure_sha256": "882e34babf28422dcedcbb2c9b023561258f9b2d22e23b39a97c5fb73dc64f3b",
+      "dependencies": [
+        "ExtractionTables",
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4092229667842d09a1b9eef4a57b21d6af679bd92ea64879d0ec386ccab22534",
+      "olean_sha256": "047e541d64aa992cf61a59f5be36893794516ff1098d8ed41306451bd98fdeb9",
+      "seconds": 8.21,
+      "source_sha256": "97c0924eab287dafb579894ef4dad19921c0dd0960be2460151a988c975bc99b",
+      "warnings": []
+    },
+    "CorePhysicalFacts": {
+      "closure_sha256": "89aa43ee6e5f802f180eb1430ab7b8ab9322e0a50ce1ea3245f8a53641f2c0b4",
+      "dependencies": [
+        "CoreAssignment",
+        "CoreDistribution",
+        "SubCoreEntry"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "87d0ab080ec9e0f5e654d1519b6b7c0e61a408e3a7e5fe98704643880c968629",
+      "olean_sha256": "948d2fc9cf6a364f35f520926ec4971dbb4f17679294815cc9d4bbaecb5351cf",
+      "seconds": 8.42,
+      "source_sha256": "2a60336ec8f6bd8ab45c7ef8f78889a47c11dcd1564b25d98bd45d039002d936",
+      "warnings": []
+    },
+    "CorePhysicalResult": {
+      "closure_sha256": "487b1206a559fbb1ea0c87a4d2510ba4123aa4fdf44403c8b17cad99320675f1",
+      "dependencies": [
+        "CorePhysicalFacts",
+        "SubCoreActual"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b32653756fe4b70163bdc00f2302c3442e541f01fb80a0a09f8f3f5ec540eec1",
+      "olean_sha256": "ab61f6d86f18bae0eb4876d504e6f07ff7d6b5f4fffda28bad939400fb9ca46b",
+      "seconds": 8.37,
+      "source_sha256": "a67abbe237c89d11f81bc550428cc5e73648627a5aac5d956c20c1bc15b2d534",
+      "warnings": []
+    },
+    "CoreQueryCeiling": {
+      "closure_sha256": "72494f204d84bb743f957d04409b33d14205af6254fc8df470ab00dc0081a15e",
+      "dependencies": [
+        "SubCoreProgram"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9c196bc110328e23d01017a28cf688e5eaa09c0c21822395d93254e84970673c",
+      "olean_sha256": "9c66f50dc10f87fcc047a50efdd3b53aca9f5af757acbf6c0e9c9f8c6b2b69c7",
+      "seconds": 29.63,
+      "source_sha256": "af18ce5a81749185f5dc1bf4c7bc91c5ca963bab0bbc70f07b2667211255256a",
+      "warnings": []
+    },
+    "CutterGap": {
+      "closure_sha256": "e72d645aed25c257831b7ab7fb6323e7c5d492de191906f43017f4945ce56b4b",
+      "dependencies": [
+        "Main",
+        "MainBounds"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9e98a6e3ec77d120cb6f726ba1c6e2574b086178a7fa66aa09f6781825d57fa4",
+      "olean_sha256": "feaf01405d859997e8d1f2462311b4622fc724f43f3247fc0bb5866f3964b54a",
+      "seconds": 8.62,
+      "source_sha256": "1c98f01c229aa7fe9087a85c969cab68f6fe0343fb1f69fd1bbbf562299efd2d",
+      "warnings": []
+    },
+    "CutterGrid": {
+      "closure_sha256": "a7fb9825483546cc836d6df60065119f795ea083800ef042cae21f0df316e9b7",
+      "dependencies": [
+        "Target"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8a87262e15f46010434f4f48b5108464d1038cdfd223f45680a5fc6ed5985616",
+      "olean_sha256": "cc64d81b3f72bbc03a474646da5273c0faf4658b694a99ae69f15ee79e95c3c9",
+      "seconds": 21.97,
+      "source_sha256": "14d4d9a505bae2026e1b151ddec45e951b372010fdae59133eeaf3bad7dd1ae6",
+      "warnings": []
+    },
+    "Discrepancy": {
+      "closure_sha256": "6143b636385c2cdfb723c7663bdc5c48f9c31651ee9b85fcef3b98a766044005",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "cef20af322290dc717ad200b15c534118c358b3b747913e00065d8479096e99a",
+      "olean_sha256": "48a8dd353b26c4c1ec28d77cf51d9d1783b5ac634078085d4e58be8b9d312fde",
+      "seconds": 43.86,
+      "source_sha256": "880904d3127d9699530ace0d6fc0769136b0484e3bff7a3664d562fb0f385eb3",
+      "warnings": []
+    },
+    "DiscrepancyHeight": {
+      "closure_sha256": "55628f6eeb6110541b805b784e0a3e6812332e9a78375a2a618b84a21fb9238e",
+      "dependencies": [
+        "MainControl",
+        "MainCoreChecked"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d3ce0e3491d53e1aa3f4100d59c16b89e75895e4546f4430207904d12415d9bb",
+      "olean_sha256": "bc3841bb97d71de323801faa2b9ee76efa2844d373d7f6c0e3881daec6619b79",
+      "seconds": 12.83,
+      "source_sha256": "edb575328f59581d77c5125a65951058cb7376392516ca803c89f07d7f1b8111",
+      "warnings": []
+    },
+    "Divisibility": {
+      "closure_sha256": "6a36c12003d3fdedf5e9bfaf6e6e960438a666d785479bd7e5acd60034a7ce76",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "de16e817e9656eb8282f203a36521161e5e413d8b4e58b2e1386db5b5b539946",
+      "olean_sha256": "804f5a6d41d1f21dcdbf52218f8aa81ec6543822a54d924f0957dfdc47d6f9c9",
+      "seconds": 52.11,
+      "source_sha256": "6a2e505436fd6aae238db35c7436c14975d173c65c757a80ee08255317fbcfd3",
+      "warnings": []
+    },
+    "ExitBranches": {
+      "closure_sha256": "173aeba276678cdb175a99b12cad94ebc961d9db9bac6df4254c2d1ea91b38ea",
+      "dependencies": [
+        "ExitTests"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ba342e96e7727a9ce95bc24d3c56ee68e41a33cdc08c7d34fbf8e1a62671186c",
+      "olean_sha256": "613ed12f63c0dc1c28a58e61ffe93484b4a39bb42133369c21968a0c1a6a0ac2",
+      "seconds": 33.23,
+      "source_sha256": "d4b35ee1db6fd16c7f0a126d9acab16e624846b24481c0a025fc7136412348fa",
+      "warnings": []
+    },
+    "ExitTests": {
+      "closure_sha256": "be4ad931b425e17c82e6551c0f30515c6153f11f2b93e736373b520a42325611",
+      "dependencies": [
+        "ChildGroups",
+        "Discrepancy",
+        "GoLeftPoolQuery"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d6614be45d3bbe831ec57e8c1d9ab80d2ade02c9787577f1a7d2ff6cd1a009ec",
+      "olean_sha256": "fa847660d016d347e542c177dccf2c0c4dd5b03fbbc8804d23881468a20fdd82",
+      "seconds": 33.69,
+      "source_sha256": "f71a4c4f06393dceaa4152d84c01706bdb7346e666153cb2bcaad654fa7451d1",
+      "warnings": []
+    },
+    "ExtractionAttempt": {
+      "closure_sha256": "291738aeccf9aee767d5e989a8b10e9c3147b9561c0bf94ae74ce767825b962e",
+      "dependencies": [
+        "ExtractionOrder",
+        "ExtractionScan"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ad35573605e532bda0eb3f1c6deb1d0496d1495214effdab558c5a65e795f8d9",
+      "olean_sha256": "44c06b4b73292a8b830769f3aff708739fba8b9a50869f8f098ca99169d9ceee",
+      "seconds": 29.07,
+      "source_sha256": "f1cbcd90df50fdda0bcb363882c7627862785fc58652c84ee6b01114f9d19e3a",
+      "warnings": []
+    },
+    "ExtractionBalances": {
+      "closure_sha256": "524de7550a3cf6eb93cb6077226646c631f3070d205db4b0f66d7adf2f19eed7",
+      "dependencies": [
+        "ExtractionScan"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "345d1be4d31cacc3bff5b56409d8b150f896470cd8e66a4486cbdb6511cbedc9",
+      "olean_sha256": "ea9854da46cfaf801c9a1d240ade1e37aacfba50170902e78395a84b90f29bba",
+      "seconds": 29.66,
+      "source_sha256": "5e543d456138a58b19f4ad2916cfbe58e326755038bca718cf6e128106b759ba",
+      "warnings": []
+    },
+    "ExtractionBatch": {
+      "closure_sha256": "0bf0bf9eb9021e43a4607f801503264321a71915f5814e4537a16d2ccf519d9d",
+      "dependencies": [
+        "ExtractionTables"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6c87c436ecee46fb2d300ca10062b7ca92f8449fab82643f89d32be413c06189",
+      "olean_sha256": "aba9efe562fcbf304548e021948bd1aaff7a00fae9fdfa23719b81f8bb6858bd",
+      "seconds": 8.24,
+      "source_sha256": "471a345300be38918fcd7c7a0dbf1b05a8e21257fc5aef8401cb4f27e0cfcebc",
+      "warnings": []
+    },
+    "ExtractionCustody": {
+      "closure_sha256": "7416954ff9ec9a79b8186eba7a282292e073480532c4b778201723e2e92115fd",
+      "dependencies": [
+        "ExtractionPassProof"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "aabeceffc0c0ccdfb88444e62351e4e5129fa14558b71d15761b32ad9baa9953",
+      "olean_sha256": "bc13d070e42138e5f2569ac42aed8037d44e25da67c057c7260885789685d5c8",
+      "seconds": 8.37,
+      "source_sha256": "008e7e48e7a44c807601d792dff92d2775b8d2cc4806f6e3e3376076e13a58f5",
+      "warnings": []
+    },
+    "ExtractionDeficient": {
+      "closure_sha256": "b80d9d611066e4f5dae7c7c0289ddb409af0d9dd8a3d10da8f1ffc27d245895d",
+      "dependencies": [
+        "CutterGap",
+        "GoLeftGroup"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "00dbed844b43da0dec3a145f6044619088ecd6df95705258e791a8091a7a275c",
+      "olean_sha256": "b4ccc76408da0d1840f6cb42a9fb3f2092c721331a209306e1a7bb4970c4dc99",
+      "seconds": 8.5,
+      "source_sha256": "30f6d5e1bd77f8ed1c55dd7da8efc6d905b5f520b3e90a335868e52c014597cd",
+      "warnings": []
+    },
+    "ExtractionDemand": {
+      "closure_sha256": "a47e1a53d18864928f02f5c6d3f3c87a2dbfd2707d54d1f7edb85ec0dcbce2ef",
+      "dependencies": [
+        "ExtractionDeficient",
+        "ExtractionRegions"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "34314d5d61b8b9a7c516283903e0f4147ac01f89aa2f0f0b2a7b462986daca6b",
+      "olean_sha256": "13234818546b31d0722a9229cac9786d6d75511e67a08efe9085d48d75a6f74c",
+      "seconds": 13.12,
+      "source_sha256": "d3cca0a71228caedb9a34b04c18e5ffc8111a2febd85063b525d2850cbae53e0",
+      "warnings": []
+    },
+    "ExtractionFacts": {
+      "closure_sha256": "8c711250e2e4053ef4aa654fc4e52210a4dfe5dd5e185d35fb7e48dacd5945b8",
+      "dependencies": [
+        "ExtractionCustody",
+        "ExtractionPrefix"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "054bd71951a4dc3b8985a3f8fa032ddf6335480a46146924a6582a0a69fad0c4",
+      "olean_sha256": "87ff4b2a838f5c73b883d9d94f1ff42c5ed0b99626087eff54f0cca191d6e4e2",
+      "seconds": 13.29,
+      "source_sha256": "bbf557c14b43cadaea05d8b938827aa2d513269604e2c94ba7d8651257d4b8c4",
+      "warnings": []
+    },
+    "ExtractionFamilies": {
+      "closure_sha256": "d5b881e481140cc6ae42010f312edf6d1775d5f04e71ed5ea07b29a233b994b3",
+      "dependencies": [
+        "ExtractionFacts",
+        "Isomorphic"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ffddbf66b35fbabe813953caa05bf79ab20d673a0466ca57459ee639990e1a42",
+      "olean_sha256": "3e22eed611fda01cc679113080ac58a2607c415b977848087890e83dcc8101ff",
+      "seconds": 12.72,
+      "source_sha256": "61f4adcc18902671649a1b9c31f4bfa0489adacf0b12638b9bdf85ae3fc55b4d",
+      "warnings": []
+    },
+    "ExtractionIndex": {
+      "closure_sha256": "821509c9ed1d910e76381f467df94f148ce280c8f298a840629946d8e2bc308f",
+      "dependencies": [
+        "ExtractionFamilies"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9750ac61cec08979ed32bfa1f90af2f3ebe55c724ee99d29bc78fe7a84a7204c",
+      "olean_sha256": "73fbbe432caa0191920492beaa3b24160ee954882d2df4ed26be2751cfdb752c",
+      "seconds": 12.9,
+      "source_sha256": "ed75ea6c1e402a4be1eb3c328743439630c41a4a127d6dd8fba021cd32e5ccdd",
+      "warnings": []
+    },
+    "ExtractionMarks": {
+      "closure_sha256": "9e9b07265adfa9df67e6974e2b152c1b9b5c505e7ba7b59f0e1373a1211b48d7",
+      "dependencies": [
+        "CompileTrim"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5538e8282ddd36a88a7fed58f1f75b0b3c5d64ff8013a8db34de297e3b05700b",
+      "olean_sha256": "d6f5dd95aea39c9ddfeb8e8a679c1764afa06a9c66c86b2fa692944be697da50",
+      "seconds": 8.33,
+      "source_sha256": "e6ac8ff863428e52a6e8499f385b3cbaa4540b0a4216ebafb561ce3d03918b6e",
+      "warnings": []
+    },
+    "ExtractionOrder": {
+      "closure_sha256": "1b33df31535e438fa7900e42dac45bcd1944b1a3ff2392ba6595c24a765ee7bc",
+      "dependencies": [
+        "ExtractionTables"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "61edb18efbb5665354321378c17a7996bd5b5736866cd1e24ddcfac3cd2154f0",
+      "olean_sha256": "47bd81d378a68c9603436bf297659b8cac2fc0660da17b30dfb1d4a9beabe55d",
+      "seconds": 8.17,
+      "source_sha256": "d723831cdef2167aa472e4d3f73c58fb997171938da313dab44be85c58b2a82a",
+      "warnings": []
+    },
+    "ExtractionPassProof": {
+      "closure_sha256": "8648b10ce06cc39777f7b784f21c48b7e7be5a4e936d444bdd4c11111b8b3e7e",
+      "dependencies": [
+        "ExtractionAttempt",
+        "ExtractionBalances"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f926a35d38a2cee63eabd058e4cb4a194ee372d71b4989afcdf8de3bbf0e185f",
+      "olean_sha256": "2698f2ab5fe905ce3653807c2b084dc58be97b5025acaf295440ad31f45df631",
+      "seconds": 50.24,
+      "source_sha256": "7037cd1a783cf371225f4d60e8f03cd1f8b92f67f869b4edc052ee6e6e3b1396",
+      "warnings": []
+    },
+    "ExtractionPrefix": {
+      "closure_sha256": "a4239b6955d6b4eccc2e8f0443dce81de86ab540a2fef2e21049e153c8dc1f9a",
+      "dependencies": [
+        "ExtractionPassProof",
+        "GoLeftPhysical"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c06f30338214fd7364b98f552c35d0f9c07618ea9b48cc814b207e0d4c825e3e",
+      "olean_sha256": "09c9acca18d94aeaf157d1120c5a338ac2b9a41a81a9603a2246d7f536f0a1b3",
+      "seconds": 12.48,
+      "source_sha256": "d086575f67e203381a6f0a823f4df4ca8f88666fcd192e5cd7dd99d51f93182b",
+      "warnings": []
+    },
+    "ExtractionRegions": {
+      "closure_sha256": "de3f75019e8b2b20e7f868b9edc7c9c7d59b808ffe3ccd3cb3747498dbc93070",
+      "dependencies": [
+        "ExtractionFamilies"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "25dce3ce0c6e639085c9aacf9a4a3eadbdc89dfe2319430a7131e1f81068bae7",
+      "olean_sha256": "45f1f1416ee5a25762d617bcbde547c3a203c6856a223b082fedb9e98f01bba0",
+      "seconds": 12.68,
+      "source_sha256": "f3e1c0b779026901e5bf8fd30292184d6611b3bcc350afbfc57c1c3988c66600",
+      "warnings": []
+    },
+    "ExtractionRestore": {
+      "closure_sha256": "a0a60138455319f5cdf8f07b7eedb9c4c6b37c52380f17b4241f166cb001a66b",
+      "dependencies": [
+        "ExtractionCustody",
+        "GoLeftPoolQuery"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "37819a5558127a93556f5838924699fcacbac7daf22b541baac755b1049c9920",
+      "olean_sha256": "543f3fb33b88912c0eb04f5690b8d7d552eef398cb97b326b9a726dd6a5be526",
+      "seconds": 31.44,
+      "source_sha256": "ac847dbcc472ccc0797a1eeabf885a5c7ddc6aaa51655b704c8881c45f05265f",
+      "warnings": []
+    },
+    "ExtractionRestoreSound": {
+      "closure_sha256": "277a793f0b5f6ecf4c92aeb2c3fea815345491b7aad7ae508cee04430a60dbb9",
+      "dependencies": [
+        "ExtractionRegions",
+        "ExtractionRestore"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ef7437e1828dd9890b3a3a8289332fd8c08fe2a7e413d9cbc6a86af3a57ab309",
+      "olean_sha256": "eff29b1ea15fe821f9a2f1d9c35b1a93f80b401bce58c2d35ddbead05afd705d",
+      "seconds": 26.67,
+      "source_sha256": "2ca8c11a5b28a8df108523edaa4cf3fd4d7f81b41261e592b50fcc45dfa3ae8d",
+      "warnings": []
+    },
+    "ExtractionScan": {
+      "closure_sha256": "dcf10d32a3bcd91466b31fcd5fea1ed6581828a55c3e2b913272daf09284467e",
+      "dependencies": [
+        "ExtractionBatch"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "91daa039b5a774587a83a7594a201542ad007e3bd22618761f04731cb3607884",
+      "olean_sha256": "47daa158f24c7b3b28e3ce3580fad860d1fee8bdb1310607b93bfe1a7f2e3150",
+      "seconds": 21.3,
+      "source_sha256": "ab487ba7280fe28beb3e06b3dd5dbbe69bbd9aef4adf02525ae7e9154820f58e",
+      "warnings": []
+    },
+    "ExtractionSnapshots": {
+      "closure_sha256": "e792e74e7fad24df4fce59531dadaea1186a663dc1533a2aba430ca707a913ff",
+      "dependencies": [
+        "ExtractionRegions",
+        "GoLeftTables"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "005397b63aaaaec990cf00ef52e7705b01681999ab74b6f5e649d1065605ee7e",
+      "olean_sha256": "725ef61dea70b728a78d4595e9699c3b41eaf9ebfe8c2ff94100c54d87e1c9a9",
+      "seconds": 12.82,
+      "source_sha256": "edd5760460a2be2aecba3d0d05a330ec4babb782b1b21ff61990a6aefa67c851",
+      "warnings": []
+    },
+    "ExtractionStrips": {
+      "closure_sha256": "2535e00eb688660b49ca5d90af0cb633245d3680fb77e8e636aa35166164e5ae",
+      "dependencies": [
+        "ExtractionMarks"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "449e4ec2fce6ce90f970b07138f45e273be1d2fd56df0b3761c8dac357ce1201",
+      "olean_sha256": "414b8e7c2a2adf1fb99206e11a7fb410bb795984cf15813d84279ee33a99d530",
+      "seconds": 8.76,
+      "source_sha256": "22e91260de0c99e0d2282b4bd0e663453cecdcf3342ae0606f4c5ba9e879cdcb",
+      "warnings": []
+    },
+    "ExtractionTables": {
+      "closure_sha256": "9beb1dd292a508b3dd803c0e4e49114aa820004d109e7143eb0d2d08f40ddf15",
+      "dependencies": [
+        "ExtractionStrips",
+        "MarkedGeometry"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c17453c705a02b55eacdc140f085d84af82e1994ecf86a0d66a6a3ddb9e98c88",
+      "olean_sha256": "4f8dd4df7305f98ecf3d9ecbcf3c9c5804ae3a87ffe304e6baa98b9cd9eec97e",
+      "seconds": 29.49,
+      "source_sha256": "23ece4cdba3cbae652ac8ff8312a48b06d8d4008ecb6cd591552bcfd61fb02bc",
+      "warnings": []
+    },
+    "FourAward": {
+      "closure_sha256": "5ecee9bd305b2bad1e84e101b27383eacd591f7aa088abd6038cccb567c90cbc",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "f31ad9c197ba3206320dc7373dc2d65f5b3c9fedecfde2a177c6649740e455dc",
+      "olean_sha256": "ac7ad171739f4c54e8a9b4531daa036592665bb7c0c8f29d5e621967067777ab",
+      "seconds": 28.33,
+      "source_sha256": "758425d095008ac580387c27b67544568e067fe0e5b41d5531a966cc3c1849ef",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourAward.lean:71:42: warning: This simp argument is unused:"
+      ]
+    },
+    "FourBatch": {
+      "closure_sha256": "650f70def2c858f949d0b01ebc996d2de69b6b0af684ab9023fd398c597eeba0",
+      "dependencies": [
+        "FourCommon",
+        "FourScan"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fa99c1ed36fd6dd4edf1a1aa64b0d153518f91db177356c75cc336815dddba6d",
+      "olean_sha256": "83bd4eeced19510e395f075efc6850492022a6501c590c27b84b57c116f9314d",
+      "seconds": 13.0,
+      "source_sha256": "709e4064121b7167875c8d6c7e32a3645cfc257bf7a805772ffa8933e5640784",
+      "warnings": []
+    },
+    "FourCheapGrid": {
+      "closure_sha256": "fc3513a11c26cd916b40c22d3aee8f7d2f53b0f685b88724f9817e2f735f156f",
+      "dependencies": [
+        "FourProbe",
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "202d67ab2d92630a725a06d82329ac74b6cf2cf9bc69b32cf36f07df647a2e60",
+      "olean_sha256": "21e95dbef445cd3a9d0ebf1dedd16ca7204e666881c38f8569274b8bcec60dff",
+      "seconds": 8.7,
+      "source_sha256": "055120a1e3023aa03a9af5d12c3b8ee483fe136639e594b088a46f2647be0d58",
+      "warnings": []
+    },
+    "FourCollect": {
+      "closure_sha256": "13a0d5f937056ad1f07f9455e02f86e4bdd3f6eff2f6c6b7df2049f7f644d105",
+      "dependencies": [
+        "FourProbe",
+        "FourRoundQueries"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6733ad867cbf764ef1f5db9c5ab5182b76bb93ba7bbfe28fa0833e2cc81ec392",
+      "olean_sha256": "499671b85e711645ec60947ad3823340e07ad47c89738666059087ead79f6ddd",
+      "seconds": 12.75,
+      "source_sha256": "1f4f41012e10b831a5d08427e1971389bbea857112d6df132ca3e1f469c68174",
+      "warnings": []
+    },
+    "FourCommon": {
+      "closure_sha256": "3482827cc01c1e940f06bee17d1e9965c39ca9bc5dabe21f41b9ddb4e6c2678c",
+      "dependencies": [
+        "FourRotation"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b4e884bbfd66224a7e29b321dc505cf68827e0798af15221cd27bc1ee57e27f1",
+      "olean_sha256": "a37c535d1da41c1d893a88aa0453a26458f6e7f088e22feed50b3082d2ef428b",
+      "seconds": 14.1,
+      "source_sha256": "7f310b48636243263a4e4ffdb6ce2d7feab6df5bbe7448d67529adfb43db86b1",
+      "warnings": []
+    },
+    "FourCompactBase": {
+      "closure_sha256": "b18f9358f5038413fe55b57ad6e7f5ea7886f1553577d7e61b656bbfe6d582bb",
+      "dependencies": [
+        "FourCompactFinish",
+        "FourGuarded",
+        "FourLeaf"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "7139808968c64025c1564ef3f866fe93c37ee6b510b6ad3789fc1e62814ed3ad",
+      "olean_sha256": "fc85501307a5694db8f87551cd9a2f2b6bd31bf748ed2fdd9b3d38b0bb9267f8",
+      "seconds": 12.6,
+      "source_sha256": "70f16606468b9d80225ca3e2b894545536eeaeb8e7035a24debf9fa56e35f7c6",
+      "warnings": []
+    },
+    "FourCompactCore": {
+      "closure_sha256": "6f1f6c53fd82c7361edc02f401a91d2243ec0fe61cce7de6c4d21d3f200b85c3",
+      "dependencies": [
+        "FourCheapGrid",
+        "FourCollect",
+        "FourView"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6f42af5aac4e849b807a8ade1dd298fea1d6e91faa1174ac42961b99b253986a",
+      "olean_sha256": "45cf9cf8cdada52f0cb2ba32518566cbd91c897fb2e9443c9506f4d22a302fb4",
+      "seconds": 13.3,
+      "source_sha256": "925505253d9276e0a19aa584cd2d6fd6a6ce0b5879adcdfe1a0d9f778649a2ba",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourCompactCore.lean:86:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "FourCompactFinish": {
+      "closure_sha256": "7dbaacb8393e8884bbd1f4256a9517b3eb1d8b5152cc591e489b9e9c5b7e22bc",
+      "dependencies": [
+        "FourCheapGrid",
+        "FourFinal"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "966d6b2238a9fa6b38f592028484307340b225194eebb623ceb36c2fc9a042e3",
+      "olean_sha256": "c261afed9d36a466d2133983cb613c2bcc0a993ed52991f401bfc1bd8832b504",
+      "seconds": 12.7,
+      "source_sha256": "45f11f49fc3d525d254a2e37db19c42cc39fba6aec28ba015cffcd59556af1fc",
+      "warnings": []
+    },
+    "FourCompactPhases": {
+      "closure_sha256": "048a4691959f72a240adeed594442eb0b262694b235b7e4f63b197da0a94e1a2",
+      "dependencies": [
+        "FourCompactCore",
+        "FourPhases"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "83ec20fc95339a03d972f21514650daa2f36d35553b1ff1913e577552ced630b",
+      "olean_sha256": "479540980ef9753c499c77f99a3825dec3caa2d22014f962c2677747fbc6935f",
+      "seconds": 12.74,
+      "source_sha256": "bb695c6c9e03c4bd50ca95afd51744fa7ec633b32425d231c6886962e5f04eb3",
+      "warnings": []
+    },
+    "FourCoordinates": {
+      "closure_sha256": "1ed721679fac979facb4243765a74d822bba75ad21b769bb5031690447fa648c",
+      "dependencies": [
+        "FourCrop"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "518453cacd9582ad83b2a5e4692bfff7cde4b8fcc439fc978a8057c4581d0137",
+      "olean_sha256": "65b5b9c4d854cccf05bb095e6d7a4c2b9b959f6dc09c382153c128179e302396",
+      "seconds": 12.77,
+      "source_sha256": "94011fbef5150cc0be85babab2b72697464f15a37c28726ad9cd99e368667843",
+      "warnings": []
+    },
+    "FourCorrection": {
+      "closure_sha256": "512a37e89e6240cc8f12182b715fce3f729aade61cbc0760f2ab6d76b358e103",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "37c8c174fd5b91e1e069e88cd63fb26dfbbcbe408365c994b3d876141d9727fc",
+      "olean_sha256": "0a6c5ddab73311e3569509fd3b8a5d4eae3648618926d7c1505f526f43e50808",
+      "seconds": 47.41,
+      "source_sha256": "796a366de85d7710b4ca3011e87ceacef40a3fc9195083090e4cb2d59b991b07",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourCorrection.lean:88:5: warning: unused variable `out2`"
+      ]
+    },
+    "FourCrop": {
+      "closure_sha256": "364b7039e73e23aef33ae7308c9e82805df9ea5bef433ceef24e2896ed9ad52c",
+      "dependencies": [
+        "FourTrace"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "7f2844e58e6efdc8872b1f6f14a30153fdba7428a8f85e4d4fd63ec3f0ee9192",
+      "olean_sha256": "c4378a8a794453a41595db5179827fabc4ee2778e39dad0702bd9bc956dfd4c9",
+      "seconds": 46.69,
+      "source_sha256": "44d4d47ba14bdc3132dfce19a568a3462255c9d0574cea36602ec5d56c64dbaf",
+      "warnings": []
+    },
+    "FourDecision": {
+      "closure_sha256": "e96ca667fda910bd896f5b4cd53c35af4401c9d7e90bca0e6b0f0e3825e34232",
+      "dependencies": [
+        "FourAward",
+        "FourScan",
+        "FourShape"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2993c8b5fcd8c70ff580dd900392d99d8df72932f007d0f1cf626aea50bc9edc",
+      "olean_sha256": "29c0f6df988c20caa0e7d7939df7b6e0677ee5b94fd0d0286de5996b9dfb6c67",
+      "seconds": 24.76,
+      "source_sha256": "cbb874ebf43e307816ed262ece473a36b5cc4501942745a0dea24411c6798ded",
+      "warnings": []
+    },
+    "FourEndValues": {
+      "closure_sha256": "145847ff0bd307b8ac7141b552b2c1213ff276287003b945c2af6bc8412e732b",
+      "dependencies": [
+        "FourFinishChoice",
+        "FourTerminalGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "08ef2be19d941990bded4702d271f9cc9f35bccc00b024806e4105c8e6b71aa1",
+      "olean_sha256": "6076fe19f2b28d51dcd29ffc32af3e45db3582bf061dbe07e3a68d6238fb191e",
+      "seconds": 13.1,
+      "source_sha256": "a4360b40f834c6fcb3ae111c456c04a3a1b03eae07d8f147dec3a04b5ec1f357",
+      "warnings": []
+    },
+    "FourExternal": {
+      "closure_sha256": "c0525e110f4859f06a6ca060c744c192b16a4e1b187712358a01efe6181ec536",
+      "dependencies": [
+        "FourRotation",
+        "FourSelect"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "3f3f73aaaa140ffa753f1f727879d664657f3cae6f955b487bc577e36146488c",
+      "olean_sha256": "58cc9486d70bc63c1d45736665e192bbd463a9bc66f906919b34f9e5001446ec",
+      "seconds": 13.14,
+      "source_sha256": "557ee814ac785da1b7fb329f040ac23fbb68e72d3e42f5dda702767a2f5b8533",
+      "warnings": []
+    },
+    "FourFinal": {
+      "closure_sha256": "211e13a74be2e3108f43e1c2bde3f96efc164f61d625a50825314c8bf11ade74",
+      "dependencies": [
+        "CutterGrid",
+        "FourEndValues",
+        "FourPhases"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "22ebe9c422228abc5e610a68fb286c5b2591baae679eccf88acf082a2d42751d",
+      "olean_sha256": "41b954b3dbb5e03328cd19ba53b6550cac85e1ec495f513d2c721d1c27ff529b",
+      "seconds": 16.4,
+      "source_sha256": "72fca5b74772b3352fd797d3d037158eebdf3b738ecc0220247dd1487cf0a5b2",
+      "warnings": []
+    },
+    "FourFinishChoice": {
+      "closure_sha256": "e6d33ebf880b32f2067adbe3a12ff4b13e8430ba527830ff5023e1e6af98cda9",
+      "dependencies": [
+        "FourFinishGraph",
+        "FourOrder",
+        "FourScan",
+        "FourSupport"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4145024b8f16c823082017b35fff3508f1709f84c195017b74a93bc464f7ab0b",
+      "olean_sha256": "a53c524e6e94f015f84e428a273699cd85ce4d6b2c66d67af4d9f57ba08794c2",
+      "seconds": 12.3,
+      "source_sha256": "274b001e89768f6efc9d7373b3a3479a335b7ba9c9e49b296a2c7cd7451cca6d",
+      "warnings": []
+    },
+    "FourFinishGraph": {
+      "closure_sha256": "f77b0f459674aa47e14127a5f738f9f3753b906c51a432f05fe07274a2bf9d79",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "52a096e058913f6cb327cfdb51868af304aeda323396726a23273abfd4783490",
+      "olean_sha256": "3565e0135f71413ffe1c331365f92d1176dfb976a8ba67d7b26510c09c962750",
+      "seconds": 8.0,
+      "source_sha256": "28406d1d623f3fe39266201e887ff0f61f032bebaa8c08796bd8597493d0a084",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourFinishGraph.lean:32:47: warning: unused variable `hac`"
+      ]
+    },
+    "FourGaps": {
+      "closure_sha256": "e507beb9bcff98c1dcb3189f51633b3e62798655a9851596ca4b9b9bbd60b161",
+      "dependencies": [
+        "FourExternal",
+        "FourInventory"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c1de0d1de0ad931b659be07ee07b86475b8b4713152ee369d3eb7e1c5cb62c22",
+      "olean_sha256": "b2acb5bad11871a19c004755b039b920ad9970fc03472bba722a3e225faa98b2",
+      "seconds": 12.87,
+      "source_sha256": "c5b283573f68ca2b23efc0309b62aa45e6bc760a8ddcd701d03ff6756d8ac8cf",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourGaps.lean:44:6: warning: This simp argument is unused:"
+      ]
+    },
+    "FourGuarded": {
+      "closure_sha256": "056ed0407ea14ac52a82386d6f5b902669ba3ec589da46d7987bd9a410ac85f5",
+      "dependencies": [
+        "FourCompactPhases"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "a20ad4d6593faaa8b6fde7333445fe9c859759b9e483ebfaf946e5e515882a92",
+      "olean_sha256": "d901e8a2fc0f26e7adcadb621117c41d11ca8a39ad2b9d907a07a7d2ec2ec834",
+      "seconds": 12.57,
+      "source_sha256": "4808678e974cf736c87df0f3b5661852c808f540d04df9562986eacbeb3b6ae6",
+      "warnings": []
+    },
+    "FourInventory": {
+      "closure_sha256": "85a77ce86426879c2247039b00b2018ab3f62d4efab11f853dbe74bae7191931",
+      "dependencies": [
+        "FourPieces",
+        "FourSelect",
+        "FourSets",
+        "FourSupport"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5eed502b54c76d9082a8478f46c9c26869747a1e442db5c7fff8f5dc12fe7178",
+      "olean_sha256": "718c8bac00727bba48d9616e7506d111c78e40355fb4cd4b0831a4239218b0bd",
+      "seconds": 13.25,
+      "source_sha256": "314c53e09cfeb57a95e01d112d8f9f3685395e44781eb774f8cd48e2fa6a52ae",
+      "warnings": []
+    },
+    "FourLeaf": {
+      "closure_sha256": "4987011d133b731ef62151d59a0c58315857e73023f1b051f92a02d4ebc888db",
+      "dependencies": [
+        "FourSets",
+        "Main"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "882d4eb4b9405566958a2421529bf682fc4f305fb2afd8f0ca478f58da772452",
+      "olean_sha256": "376830fa28ec9317a9b8b2193c9102aa60a0741cb9081ceb22edfecedd811a8e",
+      "seconds": 27.99,
+      "source_sha256": "9812eeb79b2772a285411d22b2d46523c2b7b9606ffb26b22f78310260588608",
+      "warnings": []
+    },
+    "FourLedger": {
+      "closure_sha256": "f86a1d2238d8e5190d8e4bd517f841b30369d7bbfab87440e415444af08b9ff3",
+      "dependencies": [
+        "FourBatch",
+        "FourSequence"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fe8323d7470adb657446aeceb859c72e496392571197c24a087f1d9ad38af40b",
+      "olean_sha256": "1c1f5e38187261c27a7fd83520c62aec8002fa0bf8e72762f07078fdb202199c",
+      "seconds": 13.0,
+      "source_sha256": "9d6a54d852a3c7914c8407cf3bcbd86ff144ed27657125f7fbefc391cf67f089",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourLedger.lean:67:6: warning: this tactic is never executed",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourLedger.lean:67:6: warning: 'ring' tactic does nothing"
+      ]
+    },
+    "FourMarks": {
+      "closure_sha256": "eabfe8b93c4e2da798b1813994f5d5b84181e45439664e8f61ddae0169f593f6",
+      "dependencies": [
+        "SuffixCut"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5f83368d726c722e47a8d89b9343a04acaeb04146e8c458d8b112d0583890e7d",
+      "olean_sha256": "93d9f728affd714d38c6ca08fe4f572ecff48ba30fa1ded5c152d583ffbc9027",
+      "seconds": 8.57,
+      "source_sha256": "d00bccaa6b47d9ca849327c7cdc03b4bd938e50c8bf7d8b135d137b64b5f7641",
+      "warnings": []
+    },
+    "FourOrder": {
+      "closure_sha256": "309e8b9aef9997058825e60542f8cb6f45eefdcfa001dcf414b909001aacfb2c",
+      "dependencies": [
+        "Main"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c306643a4973d8a465598076b0946678557616c183cc786291c7c6ac4f9e66ac",
+      "olean_sha256": "2bd3d94ff2ded7a005ac91f4b4359ec2648e28aefcb074a0915ecf943c0cd7c9",
+      "seconds": 8.49,
+      "source_sha256": "8190b723fd6fba02821d0f5cc69919c0155ac8bde38a108eb921f25588a100c9",
+      "warnings": []
+    },
+    "FourPartition": {
+      "closure_sha256": "e97c632b704de4d009d5a87fd9a976933b1c2b85057f38734c01bdf0ec9798a5",
+      "dependencies": [
+        "FourInventory",
+        "Main"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8e4a6d61866eb2fe3f1b18e7a915f7b7e99212dc0b56d2097f67f9b350de1b49",
+      "olean_sha256": "58265fd9a98a9b08d236c6b4fe1f79d80805b3dfdb7b90f67062f8741a670890",
+      "seconds": 12.71,
+      "source_sha256": "728841c89525df7198e22c2ef5e3882e0451469def6da978b39d1ccf72aecff1",
+      "warnings": []
+    },
+    "FourPhase": {
+      "closure_sha256": "89ae636d43e15684137a0f3550b4e174fb621faaf7f834448119d096a120b8ee",
+      "dependencies": [
+        "FourLedger"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1f50046f8affd1abd8b245f810a3547cb9b7deacc3c96a6983f4a93a489892c0",
+      "olean_sha256": "711d33226c4532162626b0c5b464514f4f929f96cde632aced7fdd0023cb7657",
+      "seconds": 13.14,
+      "source_sha256": "b926a7d67d0490d31320cf1e9943b7f43f0db5bc65b7003995b2d4d8a24c2341",
+      "warnings": []
+    },
+    "FourPhases": {
+      "closure_sha256": "fc957b4e1b2e96f9851287a703ca70ebfe98015c1f2b3621956912bf4db3cae6",
+      "dependencies": [
+        "FourPhase"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "84d798133414bfbcc9ca3c74d4aa9948a4ef65fc95148c0a7e32221c240dc35c",
+      "olean_sha256": "5e5d5895d9954c62504c159df623ab8cbcc0d7cde628cfa84c8961de70d39bf4",
+      "seconds": 12.82,
+      "source_sha256": "b307394f6bd6a47eb6ea340685b687302502887dfa53bcca27de50ae2ffcc61c",
+      "warnings": []
+    },
+    "FourPieces": {
+      "closure_sha256": "2a3b7947171ab125844a26681b494bf75ea866cd30086d24f653a7c95b14ae6d",
+      "dependencies": [
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "dbd66bd8be2634ef4dccb011784190d8054f02e65451eb5b84fdbfad4e2a8524",
+      "olean_sha256": "346f5a0a95dba3c9f5ab335a1c272e6d145a862b64e9f6feb215f3874764c4a3",
+      "seconds": 8.52,
+      "source_sha256": "c8d638b27617be4211927ef586939ee7a99275a5073d5ffeed74da6828cf3273",
+      "warnings": []
+    },
+    "FourProbe": {
+      "closure_sha256": "76ca26fe10c8ff6a5ddf457b59fbda2e2fe7d3ac9e88b1c53e48058e4ca972d2",
+      "dependencies": [
+        "CutterGrid",
+        "FourMarks"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "35bb4c3a9a691ed0dc86dc6ba845ad447b1b7a2180c916833ff4bc24e68c7adc",
+      "olean_sha256": "7112d84d4ad54241c0641c788d3835f8fc6ef23ff7958948592ef9d33e34174d",
+      "seconds": 8.38,
+      "source_sha256": "7647034d3250060f794ee863436ef3f7e253b8733f0a93521a363af117b00bf6",
+      "warnings": []
+    },
+    "FourRotation": {
+      "closure_sha256": "21771f2131d9a9c9bd676103a8657aeabbf78c8c35204bbe7572f17df325c986",
+      "dependencies": [
+        "FourSupport"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4a1cf8de469087116434435f884281038dfd72b45d598230f079519ebfc02763",
+      "olean_sha256": "504adf5d140b7a88d1c0724363bec00b0a7c1ce0728552e8c297cf8119fbfc94",
+      "seconds": 12.96,
+      "source_sha256": "f9754947a190ae12e63da5f3e54d5ad6d9f9a5d61f6f49ba243c91122a8878fa",
+      "warnings": []
+    },
+    "FourRoundQueries": {
+      "closure_sha256": "b1c3ecf303a3284a3dd44127833b6f952fe3a6f20a99f030a3fc5953719f4b4e",
+      "dependencies": [
+        "FourMarks",
+        "FourShape",
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0ad5b8d15865cffe3b62c4b25d75ee60fae881c509ccd757dc405b3f613b15f1",
+      "olean_sha256": "b5ebccd1d546344e1b9bacbcef8651678918ba5ad3b09572d26df3522d2c4f43",
+      "seconds": 12.75,
+      "source_sha256": "dc199605ce0dfc6f9f123e6426ce653241508009bd0d108f41ee93bac856804a",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourRoundQueries.lean:130:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "FourRunner": {
+      "closure_sha256": "c64063c5f45fa6bf58aa4ac475472aeb6b56bf2a29f253450b7e8a37b8cc149f",
+      "dependencies": [
+        "FourAward",
+        "FourMarks",
+        "FourShape"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8d69a6f5a7618b0077c0274ec6acf0008997669b12277f4d9368601e7b9464ff",
+      "olean_sha256": "97a7ef7452af4c4c47167a561bf0e4f9f93a0775c67e5bd88cb3f5fe2212bd48",
+      "seconds": 12.59,
+      "source_sha256": "3ac97f2ac9360faf641bf9fa4a18d2260ee766258798b212ea4a889528da5224",
+      "warnings": []
+    },
+    "FourScan": {
+      "closure_sha256": "51eb13392da528b61655d003458a6b3d2d9ae29370c85c6dd7bd5b7dcf1dbe2d",
+      "dependencies": [
+        "FourCorrection"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f4ddecec052ba2a30ac32f791d173bac4d3e0ec94c078d3035efe9ec8f32d364",
+      "olean_sha256": "88cb11f8d29f5d8f3078b7b560e1343900c696377fdc9836c3a0a70e7b18a410",
+      "seconds": 14.79,
+      "source_sha256": "54078c7bb1de5cf315d2417621be8a5a311d69ed96226fa3e853c785c264b8fb",
+      "warnings": []
+    },
+    "FourSelect": {
+      "closure_sha256": "04c278dbff8f9e00e90a68c4e4bb23e95a671f6b86fa866183648131017d88ce",
+      "dependencies": [
+        "FourSnapshot"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fe3d3677d6a8c9cf884f20cf7939edce47e51b7ec0f71c8ea6bdfe044de6c50d",
+      "olean_sha256": "4318e7ff10a7de584ceed42f3056e95352eb15d79a12fd74401fd8c471f6c868",
+      "seconds": 12.99,
+      "source_sha256": "238628a7df4990fd18efa785518b4862d3f651e526a89b4795e025179c5ada4c",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourSelect.lean:80:4: warning: Try `simp at mem` instead of `simpa using mem`",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourSelect.lean:113:4: warning: Try `simp at full` instead of `simpa using full`",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourSelect.lean:117:4: warning: Try `simp at full` instead of `simpa using full`"
+      ]
+    },
+    "FourSequence": {
+      "closure_sha256": "572a3131295fc49102807f5b9e4e5bef70f2e11f64e50badf9aa71edabc59870",
+      "dependencies": [
+        "FourGaps",
+        "FourPartition",
+        "FourStage"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "bff4584f45c155a41720e830768e16804a7a1e89486e17b4afb67b8999b9654d",
+      "olean_sha256": "0ade17c59bfb416eb4d1830c6c032c66d5cfe84aa51b3d7c4cfdf571443da239",
+      "seconds": 12.9,
+      "source_sha256": "6cb3f68c98539b129a14360f89cb5fa7ae8a09a2ce152d462b81eae25bc0ad04",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourSequence.lean:38:6: warning: try 'simp' instead of 'simpa'"
+      ]
+    },
+    "FourSets": {
+      "closure_sha256": "f213500ff2dda13a3b6d9996269ee73a26ffa06c8c5d528ca7a2620c6189272e",
+      "dependencies": [
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2c0719796d3116e71cc928a1701175ec0792c27dfee1f899123ee35a9365f1b4",
+      "olean_sha256": "308da41fef369a791856ff7cc57bbbb1177fc5c96721cb1895faace963259e0b",
+      "seconds": 8.65,
+      "source_sha256": "b9c00a85ea7d5ec96aecbeaa616b5f3d0fd700a8ca4d4c8f2b729500c90afa7d",
+      "warnings": []
+    },
+    "FourShape": {
+      "closure_sha256": "ff8b82a704e095316f3e86489ac89d35c227e6f37e3760b95c68ee835b16f7bc",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "235d0170c742b3c7e45cbdde2c8acbe67f9498e2022f9e03be6987ef6adb4e5b",
+      "olean_sha256": "4681b176736aa3f69a40135fbd2f3928db8080fe78466a6df888dea66cb9655c",
+      "seconds": 13.14,
+      "source_sha256": "0867e90b76f5e62d438ae9ede39f0784208124571a4c794db7df15e3d66367fc",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourShape.lean:160:6: warning: try 'simp' instead of 'simpa'"
+      ]
+    },
+    "FourSnapshot": {
+      "closure_sha256": "43561291578d3e919f6e6b0c4d17c66c83cc9a9d4b1cf6755b70157a2edc73ae",
+      "dependencies": [
+        "FourCoordinates",
+        "FourDecision"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1f79c5487c8892d2a4f7800f916e5c94bc7d49a43fc8ba73e20b625ffe3454a3",
+      "olean_sha256": "9da38b773f4a3ff456ae1fabf80125a529a2ce310254efc04ae2dfc849c080a5",
+      "seconds": 33.82,
+      "source_sha256": "9e5852ea8dfa8cf7f1db7116d64b9535e03a17535e79fc7bf1a68c619a8ebbac",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourSnapshot.lean:53:4: warning: try 'simp' instead of 'simpa'"
+      ]
+    },
+    "FourStage": {
+      "closure_sha256": "986f6188b80ceb675a47ebbdca2ef49b173e0481bf87c96a286c8aabc445df75",
+      "dependencies": [
+        "FourSets",
+        "Main"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2eddb5b8c9fa6f5723efc52c3bd1b388bb8dd9e8d4e4ae8413d6cad69d40ee8c",
+      "olean_sha256": "84b748a4ce9d682155ea289f31d706cd888cb4733a14a0da7d7c63f6860cab99",
+      "seconds": 8.45,
+      "source_sha256": "4dff73dbb406c75cad614c5998c1716d0d83c2675c70b2a31b464b52430f2c57",
+      "warnings": []
+    },
+    "FourSupport": {
+      "closure_sha256": "b9a2e486e918e3fb8a7c29815b1dd9c7d2a56447caf3d5941d84b04200dc6055",
+      "dependencies": [
+        "FourAward",
+        "FourCorrection"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0e2ff94337484d8a034bd308939bd04b89fe969f6a4293fe616f8c7bbefaea74",
+      "olean_sha256": "901a1060846d97d5375bac9e806feec6f6eef9c6b565ce1193059ec7c6e586c2",
+      "seconds": 13.22,
+      "source_sha256": "0f866f4fbd0ee1e96ab9f3586fc64cc4e44904f2a323da58c811dabc526a2011",
+      "warnings": []
+    },
+    "FourTerminalGrid": {
+      "closure_sha256": "8a163d32bc240235cccdd969e133827956afb2b1f7a8c6fccae1c5cdd6b8b0f5",
+      "dependencies": [
+        "FourStage",
+        "ResidueGrid"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b02a3329a34e14cf23a568b4541672ac4e3bc72166837fb0d8d183ebf7fe40e7",
+      "olean_sha256": "2e6f0defac1a3c7a5a6dd400bb16a8a36b6178c9f7d916291d3ee092956f633a",
+      "seconds": 8.29,
+      "source_sha256": "6af16700a39bf4ec3b0ebe84ecf35cb3e328078cac43e405be17d44ec9a2499d",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourTerminalGrid.lean:15:2: warning: try 'simp' instead of 'simpa'"
+      ]
+    },
+    "FourTrace": {
+      "closure_sha256": "b9d8ee418f19198bc8d693acda2351efaeccace837b3015c4d1a1e7595b3e797",
+      "dependencies": [
+        "FourRoundQueries",
+        "FourRunner"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b8765c3d20a1b28f9b1a548717a1096a837f77d36d6d959cc818e927fd463e6e",
+      "olean_sha256": "0d242c00a09d91e19f2b6e65ba00a9ebbbda92d3467f85af9f81f2dadad676f3",
+      "seconds": 13.05,
+      "source_sha256": "eb54ca2761bd0ccf80d12c5b62f100d3af792f61a157f76292ec12e674d929da",
+      "warnings": []
+    },
+    "FourView": {
+      "closure_sha256": "7e2d8eeab7039945125264d62587cec51dd7261a138c6b1f7b9d8f3dfbf90957",
+      "dependencies": [
+        "FourPhase"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "e23fc02e666600f298b223662bb16683422c23765dac4240a8722fb256abe971",
+      "olean_sha256": "a7715fddcfe345441095f2e80edfc441b228673de6cf8192c4403d6376ed3395",
+      "seconds": 12.58,
+      "source_sha256": "8b6a9712625adb5228c7202949cd5d476d919af2bdd406f974e376c2e04bdb52",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\FourView.lean:70:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "FourWitness": {
+      "closure_sha256": "0308be39301a9b02160cfde214cede2d9f31b63deea4d2babe9e4bcc24fd0d52",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "7d5431c2a3487282e0ba430d99f645fa17d420918516b9ed9c7b9c208c184c9f",
+      "olean_sha256": "e6cd2955e3d5b3232841e7ac018749437f22ad33afadf4e6f7d03ce011f35ad3",
+      "seconds": 13.0,
+      "source_sha256": "d83f8bbe65ac64a2d392be6b8952a8bbc5e3ba7e3ec6a764c267d2083743a873",
+      "warnings": []
+    },
+    "GapCount": {
+      "closure_sha256": "c00c93408cf2525eb09deac99f6645ac759641d89d542b2e5b0bc8bb3c4d837e",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "c551f2a067bf2b05e237c7cf3b15c9fc473553f43f4b20a0613ecfcce90ed2c0",
+      "olean_sha256": "1b7eff3e66a040b9a9dd4ab40064ae706a2e01fe603304267982dc2088698abe",
+      "seconds": 8.26,
+      "source_sha256": "992cf608d33b2b12e377cd1467f7f1d8385449c8bdc4466cee5fa80cf5360092",
+      "warnings": []
+    },
+    "GapScan": {
+      "closure_sha256": "7f7b09e2397fce023895bf8ceaf227b8b92ae887ef28f9262e7a43339b7c7229",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "84af0fa82cdf1c40b46556195abb2ab8387cebcb221d63f9c18c9a397411e688",
+      "olean_sha256": "40bdb5dede58e4f85dd97e42df97434e31bc03631fa2a84cc8c6a55ca99b8361",
+      "seconds": 16.52,
+      "source_sha256": "7f05c2e0e9b7ad4a9b53088d4e374e7b28bca3897aabfb4e07c3080353871eb4",
+      "warnings": []
+    },
+    "GoLeft": {
+      "closure_sha256": "ce73a0a21d078e39b3cc97da1609c0a77eea2a4631c84dbb25a7f00fe8845c1c",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "e0c450a46872a8b2416d38ce328284fed13bff6fb67e48ab92ae5bc9e94e641a",
+      "olean_sha256": "ebc5f2a974334882272f5a144a3decc825026d13cbdf8808538cc6518760b3a1",
+      "seconds": 8.13,
+      "source_sha256": "d2421948dd5b1bfc8e09e8d52f6198b29c2b034d91d47fd7051555088de8985c",
+      "warnings": []
+    },
+    "GoLeftAnchors": {
+      "closure_sha256": "218a92be0f632e73e9ca9cf6687d412f6b09970a1e1616361097e974583b887d",
+      "dependencies": [
+        "GoLeftLaunch"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c336f803b71507872f9292d894514501cd4894d4d8ffa3b7648b6d19ed91abd3",
+      "olean_sha256": "ba23226b43edb0546230d80a3f0dd6ce08b5b1568f32bc1ad357b754fe1a8b30",
+      "seconds": 13.7,
+      "source_sha256": "5864f1dbc38c2d66a8f504ccf3dc415775ba4ceb3cb72623c2c5b52b4216fa37",
+      "warnings": []
+    },
+    "GoLeftBank": {
+      "closure_sha256": "9bf4c2f41a281a055c65f4bef41a76b055c8e356fcb7c808169767600391bb63",
+      "dependencies": [
+        "GoLeftCustody"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "59c08f151908cdb1908a5bab4a23d02ad2671bddc43f791ff12f319cbebaae2e",
+      "olean_sha256": "31013a27fc0a554c50fd7d53afe0083209bb1f1170c0b1d843c225d9b777203b",
+      "seconds": 12.79,
+      "source_sha256": "f748a0ab309aeb3120e7bec8939d1d76645416c3b6421fa3b6932ad06cffbf71",
+      "warnings": []
+    },
+    "GoLeftChoose": {
+      "closure_sha256": "cab32545734ab0775b018e4752e0f03cb8121c75005283f7e705c5419cdec8cb",
+      "dependencies": [
+        "GoLeft",
+        "GoLeftSums"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ef989581c924ddebfc744e8871e61a120a353a8d212f2c4458647027db4685ea",
+      "olean_sha256": "cf12264a3f832cba9d120109268917e5f9d63dac8ee795892caf559f274f4f01",
+      "seconds": 8.31,
+      "source_sha256": "d58f724a64e529b228d0a6e8c018eedb78d8a4c3c065f8589318be0c825d4f46",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftChoose.lean:156:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.RoundPlan.second_partition`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftChoose.lean:167:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.RoundPlan.disjoint_second`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftChoose.lean:178:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.RoundPlan.phaseTwo_witness`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftChoose.lean:189:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.survivor_stock`:"
+      ]
+    },
+    "GoLeftClose": {
+      "closure_sha256": "88d831114baf7ec1eb1a016f2c4f0f4d83285f046950b8dc6cedeaadb1ad6c35",
+      "dependencies": [
+        "GoLeftFinal",
+        "GoLeftFreeState"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b54193d9e86460bee456000634f402dad0e89b782794225fd60a793a0b33ed41",
+      "olean_sha256": "f2a6fec67f29d0a64a110d6e1442f114c6adaabd015a20dac2854a87c02c336d",
+      "seconds": 15.68,
+      "source_sha256": "74c0f8d7fd994ef7c134fced35208ee8c2ee6aeb4a54d2d97e8fbd5884e58a67",
+      "warnings": []
+    },
+    "GoLeftCommit": {
+      "closure_sha256": "ddc1b19554b55121f5ea10155dfe997b68afc01efba12e4c02cc4fe6d9d6babb",
+      "dependencies": [
+        "GoLeftFreeze"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "501bff3a070522bfa78147233ec83b0c33976c83ad0ea7a93099a0f22fe0a33f",
+      "olean_sha256": "6d2f2278b56b381f664f3aceb04f579b89af1bbe08add9b188bf985c3e100a1d",
+      "seconds": 13.06,
+      "source_sha256": "d1e39ebc05e837e5173249708159b96b8694b0b304a522a7ccfcd163870e5e52",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftCommit.lean:10:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Holdings.agree`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftCommit.lean:13:8: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "GoLeftControl": {
+      "closure_sha256": "60e7cbd09015973ec132486c32c26891f6483b0aa98804e4c23e44e329efbb96",
+      "dependencies": [
+        "GraphExchange",
+        "Isomorphic"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "75a681a4960be110f6be4488dbe06329b1481ba67bfe1e78fa7292a39f16057d",
+      "olean_sha256": "cd5f1137858240d6986a3d6dd9e359ed2e902d084885d6df0795a7e897adf44e",
+      "seconds": 8.05,
+      "source_sha256": "f26347eb67a4d9873396af31c9e611b2b4fac0be5954af8230827c76032f2016",
+      "warnings": []
+    },
+    "GoLeftCoverage": {
+      "closure_sha256": "02b03edb95433105963ff5d763863ecfd9eb5c466e19715b3269a2de8dacb8cd",
+      "dependencies": [
+        "GoLeftBank",
+        "GoLeftTransaction"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "65bd57252576cadd1d4ec3fb63b1e40319448752fd5f6a8d2b5176d9f19b43ff",
+      "olean_sha256": "23c4bcaffb7a844fc3f48b00799ae1b1160be3acb1f2969c84bdbc7365459fd8",
+      "seconds": 16.51,
+      "source_sha256": "8de4cb6b95b57d5c81f7ebc047e92bc77ce73e090e4ab4de275d47a88b8e3da6",
+      "warnings": []
+    },
+    "GoLeftCustody": {
+      "closure_sha256": "f31a3f4f578200eadf3acfb0b8b9c2018b2b9c866eed5fdc8e0798d72e0febbb",
+      "dependencies": [
+        "GoLeftLand"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4433fcad9f4a6943bb6b6d92cec3fe3c5f80a916713ad1cb672852b8c32c6930",
+      "olean_sha256": "6e3d8ce8105460b3a8d1c676497a10044d4117a3d6d38ea91a6cd2cc162daa3a",
+      "seconds": 13.14,
+      "source_sha256": "824529ba4f91657b25ea3e8bf724f8abcc83d8b5a658960378eef8c17102bc0f",
+      "warnings": []
+    },
+    "GoLeftDriver": {
+      "closure_sha256": "ab0e91dd2675e1a7e9b7f2ec302783d3401be277f17dd20ce7dfa83395149e58",
+      "dependencies": [
+        "GoLeftAnchors",
+        "GoLeftExecution",
+        "GoLeftStart"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "215bc38df8235c193bbfc3c8e7ed1b9e66f1db6b80f2a07de7804b5b5c1f3aa9",
+      "olean_sha256": "16e68b1218bff7b4ec1b5d0fc1bcc1887531095de78a5a39c9e2bb745f6e3fda",
+      "seconds": 12.91,
+      "source_sha256": "5420503161f38f85127fefec9057154d6f0f0085c79626c3765f60164ee6935b",
+      "warnings": []
+    },
+    "GoLeftExecution": {
+      "closure_sha256": "16fc1129f8787cf950fec75ea0f02d231e67bf231e3a154a11f9c1f2364bb869",
+      "dependencies": [
+        "GoLeftSolvent"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8496150bfe74241e1df17af3deefb2f0530651014f86946fc3c7852897b52f20",
+      "olean_sha256": "fd98db6f525282ba69210fa85b31efc8ffe8afb644a9ba5852e647f5da7d8730",
+      "seconds": 21.4,
+      "source_sha256": "56844f5719851c35c6995726a09b1eea4c5829d58db18739574605bc40fc0255",
+      "warnings": []
+    },
+    "GoLeftFinal": {
+      "closure_sha256": "4048561daa45f273d3e37ddc43011742821358588dc0f3ef9e52390aedd745ad",
+      "dependencies": [
+        "GoLeftTransaction",
+        "ReserveExit"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "e1cd8a489725b33574c0b77af8987d61d61c765ae5bb88d1b164023b73ad580d",
+      "olean_sha256": "4413d36103e8ac090ed5bc63b99a6baeead0a2fcb01dfdbb9fa948a1805811e5",
+      "seconds": 25.79,
+      "source_sha256": "b2f206620a0c45affde2d068bb8c5e3376cbdcb495a77ef900e0aa4e15f099c6",
+      "warnings": []
+    },
+    "GoLeftFreeState": {
+      "closure_sha256": "90b7cb4a6afa6a5fd2e278fcc3f7cc7529d5bce4682ff140043f34feffcbff8f",
+      "dependencies": [
+        "GoLeftRefund"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "28d130bb3b5c2a29ed6eedbefb88d6dbc140af568d23a953d832741fef865c90",
+      "olean_sha256": "4ed5a3d292e8faf58e8861b33a7334313df38a6dc684f24f7c5549d55db6d7e2",
+      "seconds": 12.62,
+      "source_sha256": "aa8e479a98ce3fef3bb6925374d0083d7e216eaed04ac330bb4a49984f0c88a1",
+      "warnings": []
+    },
+    "GoLeftFreeTable": {
+      "closure_sha256": "6644d0a4007087d9bc4a010e1b54f0e2c863ecc8b4d18d40d4fe1547b77a4d82",
+      "dependencies": [
+        "ExtractionRestoreSound",
+        "GoLeftRun"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "76dd1d89a7ddf8206ea5ef406d5f1d1aa75f3df87941fa976628ce054faf2fd4",
+      "olean_sha256": "77cd3a55183939b0d5be6d689b11e4eb8999d46f031b2c3efc6326b00f34f1b3",
+      "seconds": 12.93,
+      "source_sha256": "9706d1839cac5365b96a6f042df05c3a7c4f3dce8cc93d5c02ea0dc30f5434ed",
+      "warnings": []
+    },
+    "GoLeftFreeze": {
+      "closure_sha256": "9517d170c1aca5f5a18f5510b4e6c6677850b6d041596ed353e48a8231b88c51",
+      "dependencies": [
+        "GoLeftCustody",
+        "GoLeftRun"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8d9ba443954181e89bf72920df9319823b785b04bc0ca4d691b45e8b50a491e5",
+      "olean_sha256": "f59463c2a40ede3bbbbb45937c6491c2e0383fc602335910584ff6a36617f6ca",
+      "seconds": 12.73,
+      "source_sha256": "5e1926d1947ab91b1f006fc11e87c79882c7bafbe7ffc8db6fe266df81f8c4b8",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftFreeze.lean:26:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Tables.holding_valid`:"
+      ]
+    },
+    "GoLeftGroup": {
+      "closure_sha256": "b4e8ca45941e97e2bd016957cf86052da16530ec8b1f96299c1e55ac8552262d",
+      "dependencies": [
+        "GoLeftControl"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8949c0bb69a863edd0852eadf385eb8941d96e3e027fdfb016c327cdac5ed3cb",
+      "olean_sha256": "befbdb205835a7f4db2673f5e54ad1cae1ff65cc5ba00495c5fd2008f08f43e4",
+      "seconds": 28.09,
+      "source_sha256": "1af2319eebf7df45a49af3b0b45154d4c758f47eaae2308fbf7d2da2b8da94d5",
+      "warnings": []
+    },
+    "GoLeftLand": {
+      "closure_sha256": "b3528bb982c32301ad7d212369db2d6386b2e2805f983a7666738fa05da8fd09",
+      "dependencies": [
+        "GoLeftMove"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ee4a1f8449f2e98ef3bb55e8854f7a31f96103fbd211fd159a60ba5632a7044d",
+      "olean_sha256": "bc5c9acf80f5298744ebc8afe70ee10f2a287eb7b67406fbcdcbec5aa1d1a740",
+      "seconds": 12.97,
+      "source_sha256": "dabc3ac63b37869ed431d878295e54468366120a6a0cfbbe226579f6a57c49da",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftLand.lean:17:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.released_within`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftLand.lean:23:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.strip_within`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftLand.lean:24:38: warning: unused variable `z`",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftLand.lean:26:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.land_in_row`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftLand.lean:28:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.row_separation`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftLand.lean:36:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.held_disjoint_next`:"
+      ]
+    },
+    "GoLeftLaunch": {
+      "closure_sha256": "867a72afb83b44fa2a2275d68553fec0c2eba65f8ee9e02db7015a5009ab5006",
+      "dependencies": [
+        "ExtractionIndex",
+        "ExtractionSnapshots",
+        "GoLeftFreeTable",
+        "GoLeftStock"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "64024dd1509209991e3ac0599e93380b0d7c315f632781326ec924a5aac9c7b2",
+      "olean_sha256": "bd6f22c43534af17232c80a5636dafdc6d7ff5112290062f883ac3e6de1e2c89",
+      "seconds": 18.88,
+      "source_sha256": "e800be1b19ec0d611b0f0dc3065194e15e0a229ccb0552d20334c60fb12a40c7",
+      "warnings": []
+    },
+    "GoLeftLayout": {
+      "closure_sha256": "08ef094c1acac03abefcd4b18ca6d30c030fab89b93a02476a0b0f71c1d61120",
+      "dependencies": [
+        "GoLeftChoose",
+        "GoLeftRanks"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "e4d18894a73554455cb753d075267c869dff97c4b813e5366e9d2c616ade7b4b",
+      "olean_sha256": "a7409aa6ef7b553208fc26e020664c104560b13c68a7b0316ff57e11109ad9fd",
+      "seconds": 27.97,
+      "source_sha256": "f0c46e5d55b3d6034c3f45760a90d5d4a8998085871db74234f00bb79a53f53f",
+      "warnings": []
+    },
+    "GoLeftLedgerInventory": {
+      "closure_sha256": "41dd7e0a670bb3950dd6c3db4a9ab217b9cb309adbf3e6ccf02664f3531638f4",
+      "dependencies": [
+        "GoLeftCommit",
+        "GoLeftFreeState"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1b6687ad3f51f8547bc589ac520f0709e6748bbeb2596b8907711fce30ccb567",
+      "olean_sha256": "245d9fb267b03b41a8a6f7b3bb087f08ceded090c2fb0e213a98e74e3156a34a",
+      "seconds": 12.88,
+      "source_sha256": "b5c895c03246b649b290749d2531bde5b907be2177fddc40c253783629d73459",
+      "warnings": []
+    },
+    "GoLeftMain": {
+      "closure_sha256": "fc52797c3a41e403234937f98a341b321b2265fae5c1e4e4beffa98fd831256d",
+      "dependencies": [
+        "GoLeftTrace",
+        "MainCutterMemory",
+        "MainFinalSweep",
+        "MainInactive"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4b8b6a28ea8133a0e7b85dac03f0daeab3830f06380bb384845ade9bf81c6b3a",
+      "olean_sha256": "d05fd392ac28ec50a1092226483c3650b8241e38cd20359ca3c005787d15caa6",
+      "seconds": 13.39,
+      "source_sha256": "9fa5a95dada2ddc65a914626a248e40ad377df00d695312f60af3de843c67490",
+      "warnings": []
+    },
+    "GoLeftMove": {
+      "closure_sha256": "7a9684a278e29debf918063398edc1695a20b61b31ee522a9806cbf69445c01f",
+      "dependencies": [
+        "GoLeftChoose",
+        "GoLeftPhysical",
+        "GoLeftPool"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2d99f7fb11293fa14d561124c336a0f87e78d9c9e68186c72547eb973429a190",
+      "olean_sha256": "e0ddc2623d11e36275fded430cccee6a5e1d2710b283434a1c1a75bbf0e6c826",
+      "seconds": 34.06,
+      "source_sha256": "4ebe4fba585988903606c83baf54479a493a3cb1bd6879778b5e7d3a3d993723",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftMove.lean:134:4: warning: 'change _ - _ \u2264 _ - _' tactic does nothing"
+      ]
+    },
+    "GoLeftPhysical": {
+      "closure_sha256": "863246b29c1bfcc24837c917d23b0048ebb8294d59812c16c5058358d5be417d",
+      "dependencies": [
+        "ReserveTable"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "701bc2329763a722c42280ea3a1c0657b0e9a6f6749ed8bef02906629a0cd660",
+      "olean_sha256": "1276b97fb2c695bc3d5d26b016c5d1266210ca976cd0563c65e5098a65e2685f",
+      "seconds": 25.3,
+      "source_sha256": "613fe01de9d86e1603baa4584f8ae87c2ec1fe903d23429780e9c7971aecd08b",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPhysical.lean:22:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.mem_prefix`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPhysical.lean:96:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Snapshots.base_disjoint_prefix`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPhysical.lean:146:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Snapshots.own_prefix`:"
+      ]
+    },
+    "GoLeftPool": {
+      "closure_sha256": "c230d4c2626146c053d85d2d34e1229e1c7b14b7d98ff6ecf8afc6549a6f6f01",
+      "dependencies": [
+        "Main"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "49e0b693aef200be83cbff548f7804ca65e307f083f1ab65bdb7deae66c08f35",
+      "olean_sha256": "22d057d83f10378e720ac6e18d76728c5de6a8d6eedb04510ed8e29529160899",
+      "seconds": 8.48,
+      "source_sha256": "ce661d5d8394f892b36204b815564dafcf4518910bea589632dbf13d5b1398a5",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPool.lean:31:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.mem_pool`:"
+      ]
+    },
+    "GoLeftPoolQuery": {
+      "closure_sha256": "ac4b802ed338c54145bbfadead208c77e30ffbbfe2397ee19fea2d2e731e6532",
+      "dependencies": [
+        "GoLeftPool",
+        "PoolTables",
+        "ResidueTable"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fc0a2642a12a82e94c9474214ccbd52b26c89b8f0bb2d4585d91f01a519b6dd3",
+      "olean_sha256": "caa51db22fe62ff2d0f69a0484bab07670c4cfca7da944865e652f034d5ee724",
+      "seconds": 8.25,
+      "source_sha256": "b61f2d7e398eb9dfb76d3ce6935d611db37ea2f8084af9b7e8db20b37865ad3d",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPoolQuery.lean:20:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.rawPool_separate`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPoolQuery.lean:42:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.poolTable_area`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftPoolQuery.lean:55:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.poolTable_valid`:"
+      ]
+    },
+    "GoLeftRanks": {
+      "closure_sha256": "49f47a270488aae2d8df7324f3d421dc76e1df26003a6c305e8b64bbd24a73e6",
+      "dependencies": [
+        "GoLeftGroup"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "64c9cba13030364dbe141da1832f72046b25e4a12af974db4988a252966fd0bf",
+      "olean_sha256": "8c148a56c3eb9bb7eb6d82764cfb4254f915494034c1c582a7a06ee0db7efb6c",
+      "seconds": 27.9,
+      "source_sha256": "d5d155e702a95c4b5ac97e25f35bc070a645be23c539f57242d35e5e97f3fb7d",
+      "warnings": []
+    },
+    "GoLeftRefund": {
+      "closure_sha256": "3ad6ef4f863fbc46f4388836b1063e2ce2deb4ea8fb85b63ce31e7d0787a2d6a",
+      "dependencies": [
+        "GoLeftCoverage",
+        "GoLeftFreeze"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "348f5bde0dfa5d5b57630f6b50f0f636698d82d7f25e40956d6fff1fab218800",
+      "olean_sha256": "160f21bd10e8f827a97fd374d1a3913534ac7786d8fbdda6c823b11ad856100e",
+      "seconds": 12.79,
+      "source_sha256": "977adba666fd19d407164fcc40fe3c75a2b97ee7bbb01ab3d25f0039e997dc2c",
+      "warnings": []
+    },
+    "GoLeftRun": {
+      "closure_sha256": "3ae49ed22371efd4897afac5c54f81dd73886d331086da2df6faddb06d2399d3",
+      "dependencies": [
+        "GoLeftTables"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c28ceff76ce290aee5364c91a7d5cebd947c16c295208e4d37d4cb08e4f4baef",
+      "olean_sha256": "be9e0314532365455dccf1d9a6f76d842185219ce0e8aa57137b7e5ad3f55d8a",
+      "seconds": 33.37,
+      "source_sha256": "c0f49c60e1ff2af0a278416a377bb125b58dccfba5b6a0204b4d6ee75dd10c87",
+      "warnings": []
+    },
+    "GoLeftSolvent": {
+      "closure_sha256": "5d29e51882079bb9ce0e3e37f78e6810ce15a9308ff21651bb0c330f1458dbfc",
+      "dependencies": [
+        "GoLeftBank",
+        "GoLeftCommit"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c4132fa2af0c2cc4a487831d6ab5c868f14668bf8a4d64dd3ffa43b02664a7e6",
+      "olean_sha256": "d546e8d09d99293c4a73adda87c33f0d04fec071d669653f92a711e06c4dcc6c",
+      "seconds": 12.57,
+      "source_sha256": "073200d893af4155bfc20f39115106fea2858ce74bd7b47c78af1c59695d709e",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftSolvent.lean:20:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.opening_accounted`:"
+      ]
+    },
+    "GoLeftStart": {
+      "closure_sha256": "90fd34f77b91a8eb286d6b3cd277a8de60d764ef75a198547bb4b448a95aaf8f",
+      "dependencies": [
+        "GoLeftFreeState",
+        "GoLeftLaunch",
+        "GoLeftSolvent"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "adec47fcc13c2f06c84d36e210d2ee0f3ff3749dbd6d927e1ce27cd92711408c",
+      "olean_sha256": "1a3cea10577c3e706e52a42f3d5c4c576c868cf40da631de5d36263ed2a3850f",
+      "seconds": 13.26,
+      "source_sha256": "9c67c764fcd2b52b1a8b8122e4a680fa5681748617ca31060c162670b82b3638",
+      "warnings": []
+    },
+    "GoLeftStock": {
+      "closure_sha256": "f0bf878c60560b51dc3715ffc8258888fbcc433e3afedf9a10a8ada611e76d2d",
+      "dependencies": [
+        "ExtractionFamilies",
+        "GoLeftLayout"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9acbb8c9a4ca2c6bc8e192016c95d22d6e67bdc823ff06036733a2774dc3406e",
+      "olean_sha256": "62f379b2f7a83f1d573c8efd46a5cd8e4be7694c14437e98c324f058c1dfe6b0",
+      "seconds": 33.15,
+      "source_sha256": "9ae7262645ab4a000a9b8da08379a23546e9962e49d1674ad3929cda6f87646d",
+      "warnings": []
+    },
+    "GoLeftSums": {
+      "closure_sha256": "00a4c818f73ceb619810a8fd2396799aad1e355976fb421f6570a73e734492e0",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "75216d6d25b4bb9b41d2bf578bf5055959668a878a7eeaa7ef53c3e8639424c0",
+      "olean_sha256": "f7827beb21123cd349c690a29369c9a494f51df03484b17f6352cf30e6c64c29",
+      "seconds": 27.91,
+      "source_sha256": "d1a743448d8ee00899df622d40d538c78c1f1185b7916506cfcf5f3d24922e1c",
+      "warnings": []
+    },
+    "GoLeftTables": {
+      "closure_sha256": "871d5523c88b21e1723e577bcca508868328fce51eaf1ffd10ce580b3aebb84b",
+      "dependencies": [
+        "GoLeftPoolQuery",
+        "GoLeftTransaction"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5f1876ff4bfd6330a3a829c15f5e667ef5c1c037cca468a2552fd69f7be31eb6",
+      "olean_sha256": "519f52782e97ea7920f48ff934006fb15fdf444b7035153f706687c70815ec19",
+      "seconds": 54.07,
+      "source_sha256": "13db55e30c9270bf64d3bb8a42aa164491d497c6917f5a946ea01429813b80ca",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftTables.lean:47:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Tables.front_geometry`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftTables.lean:53:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Tables.front_value`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftTables.lean:76:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Tables.new_correct`:"
+      ]
+    },
+    "GoLeftTerminal": {
+      "closure_sha256": "8365eec86612ef937d2146791eee35a9ad261fa70250ea8b9346908215b205b6",
+      "dependencies": [
+        "GoLeftClose",
+        "GoLeftExecution",
+        "GoLeftFreeTable"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "051149e1452b51a363a8eba21785f058faa91da5d1b2a2fae1799022d3f6e18f",
+      "olean_sha256": "17b6bcf8f6c0dcc609d8efc4875e2b7cd68a76351812f959d5adb22eaf5903e1",
+      "seconds": 13.57,
+      "source_sha256": "e527c585f2d374971958a797df93da9ba0573c3a5878346887f0071a798c1279",
+      "warnings": []
+    },
+    "GoLeftTrace": {
+      "closure_sha256": "b07e42bfa2357de823bb2ce06e15027454a95f1aacf27f5e43c93d23b1281f96",
+      "dependencies": [
+        "ExtractionDemand",
+        "GoLeftDriver",
+        "GoLeftLedgerInventory",
+        "GoLeftTerminal"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5fdbfb026e2a727c60232524299f5ae7b374b47fcafa636e7229808dcf356b03",
+      "olean_sha256": "7f59df83fc08cda125a34da334139d2a8bd657491e3b8cf123e73e26c3eac166",
+      "seconds": 12.91,
+      "source_sha256": "ec6d83a2f550f3d0618a92f281e76540761a7335f5b2b68739612989580dd105",
+      "warnings": []
+    },
+    "GoLeftTransaction": {
+      "closure_sha256": "c479671cfaccf91d8728f342c9d81e06accc69160836a74f29730df30f4c9178",
+      "dependencies": [
+        "GoLeftLand",
+        "GoLeftLayout"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "e5d5a4c0b66386208e78fd8b5092ebda6659fa3d8ed6bc135e06dd46d4376d60",
+      "olean_sha256": "631c3442ce698e5032ec403da6c7d257fa063e81e2e42abbe958c57012ef3dce",
+      "seconds": 12.86,
+      "source_sha256": "2712f0706da427ebc663e4286d31f5e7dd374c9847de1e7a1eea400696cf9d48",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftTransaction.lean:43:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Turn.rank_agrees`:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\GoLeftTransaction.lean:76:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.GoLeftPhysical.Turn.plan_from_cache`:"
+      ]
+    },
+    "Graph": {
+      "closure_sha256": "4f2c519bbb8a50a83eb521567437969ed60989333ced7ff4bbfa6eb75b2a518b",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "5dc7f37e478256dccb0e50992475a13f7958a1d48e9763a22bafe340b118cc1b",
+      "olean_sha256": "fa7086fc1e279f52e646a784cd39444bd6003fbfd983490107983eeb7c9aa60f",
+      "seconds": 8.09,
+      "source_sha256": "f23ef06aa7c3d04d9a637f2e9deb7eeb3815a7dc167f5016ea1c3589f52e3300",
+      "warnings": []
+    },
+    "GraphExchange": {
+      "closure_sha256": "355bdfee66b55f1bef60fd9a3362dd0bce6cc7ec4a6efdf300d12302f1e71379",
+      "dependencies": [
+        "Graph"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "e7b1d40391075dc03845c0d00cfaf403d7f7dba4dc2439ebe2cab5e0a5a58294",
+      "olean_sha256": "6adbba8e3a825deb82250315b37b900f4ea62395cf457e07223c52f50f9e421a",
+      "seconds": 7.88,
+      "source_sha256": "b41eaf90d18f576511ffeea4cb31735f838debfad4b9afbcce25366a3bc9227c",
+      "warnings": []
+    },
+    "InsertRecord": {
+      "closure_sha256": "f2991d32ac4c772359b810ec802889548c70680a7f11f5b831a9a2563f4cd495",
+      "dependencies": [
+        "RecordState"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9e01e45363648e6ce669118e270d7d7aec52b2135ccace647835bf9b39d4ae01",
+      "olean_sha256": "b22b7fd5f21ea02d1a43039ebb96bd5075143eb3e2d6fca74c628dd649ef8d44",
+      "seconds": 8.03,
+      "source_sha256": "76b76747acecd8f65f9390f4fec444faee45270f5e5762fc98de0df332136bce",
+      "warnings": []
+    },
+    "InterpolateRule": {
+      "closure_sha256": "1892dff3ccb7ba0e6d5ed1cb0dee9a3e69b4b8ca696533898a92cf5f3f207997",
+      "dependencies": [
+        "Trimming"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9991cb0c0b130fd7e91d1d43f27d57794be600910a3fee7ad4045e3170ea2109",
+      "olean_sha256": "d5026390672712bf400065dda42e69d8685a0b16043b7d0fd1a26ad269186f89",
+      "seconds": 8.59,
+      "source_sha256": "063fc6ddf78a0d8d378c6147af61bd9fdb3e73528f921841d08f8126354a71cc",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\InterpolateRule.lean:36:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "IntervalLists": {
+      "closure_sha256": "59125977c3193bf34b315e75b6faa4668334ce0452f62575b44ca895362d6efa",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "c7cba3079468274fa6c872d3034a22d475bbcc82304a75b9b500df941c319a64",
+      "olean_sha256": "33d3d8148bba001eccdc640e2266f9d189f7515f4987e8252794bea27b032cbb",
+      "seconds": 52.36,
+      "source_sha256": "b7b973e715a2dfafe5da933881fc7e6473d3c609672644e5879df2b0d59622b1",
+      "warnings": []
+    },
+    "Isomorphic": {
+      "closure_sha256": "0e5c58f0bab34d5ac4df33f574b97967d0443d754e2503cdad41200cb655aed1",
+      "dependencies": [
+        "GoLeft",
+        "MainBounds"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b2757eea050594666438fa770247faf45e0b6160d435d2a6ac1a49525ca90f9a",
+      "olean_sha256": "5a8ced525c487a2a4b4f301c1d319342fe3823583be87158d471161be82e2f89",
+      "seconds": 8.46,
+      "source_sha256": "7c7831aa0bd143ad0f89449653ec4a1c0dcae443e5538abfbf5c63fbf1eadf47",
+      "warnings": []
+    },
+    "Liabilities": {
+      "closure_sha256": "91d50c7440886eb0cc03937995df66714f1db91a9a3c36c059603e1604e659fb",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "e42c5d41763e34a4ece65a67c9569fb7ef0e38ce71326203f84babc8c4cc917b",
+      "olean_sha256": "af4f19ffb89355c69954dc17fe2412f898b35c976e0fc9e377deb1e874065f26",
+      "seconds": 27.66,
+      "source_sha256": "0c74c454433ade29c17026dfae7de4c31b1fff3e246810be5d1202db5b79f503",
+      "warnings": []
+    },
+    "LiftScan": {
+      "closure_sha256": "87c1c4fb362306c6ca34dbb328eab3282965d25633ee12bf3c40b5db2d66ca5e",
+      "dependencies": [
+        "GapScan",
+        "RecordState"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8079a93e836b4ecf21357ff2c943389025694516cfd550363cf7ae2a24f658e7",
+      "olean_sha256": "943147d9d2433341c081d3f30e8c710d21c281edae302f8dfc95b1ae2d76d2ce",
+      "seconds": 7.95,
+      "source_sha256": "f0a7a0305c8561437deff32ef2ea8833c092287578c348fca9376334acb61c52",
+      "warnings": []
+    },
+    "LiveMarks": {
+      "closure_sha256": "ef5d77fdb90f8d4e3454b925c2e9a9abe6de00ae21145a3e23bcd8ff44086565",
+      "dependencies": [
+        "Ownership",
+        "Trimming"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2f0b165ecce078c0adc3586ce33b3adbbee18b19f119e7766a2722848c7b9b9f",
+      "olean_sha256": "b0acb262451dabcf513a944013425770770ce5a4d2ffb239e35f05f35b11ddd6",
+      "seconds": 8.6,
+      "source_sha256": "2ad289b91655798b3f82f46e0a2de6dd966e7de32a743731a0177606d6092a99",
+      "warnings": []
+    },
+    "Main": {
+      "closure_sha256": "8345f4a23881bcc592da9c9f33148351bb0288012decbb264de3634f61d6b9bd",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "fced4145e0a17f6432b388ab8c35b592f530003dafef673718fe5fe05e1ad77a",
+      "olean_sha256": "4302f550e8167e6fc8c022ca2ff45b7884ed5d1e65a00de2bb6af2b9a6dd174c",
+      "seconds": 62.41,
+      "source_sha256": "e565ce15f553d847476471eb7a4281837c387c6a08c9241dd4b2a3f87a0cb126",
+      "warnings": []
+    },
+    "MainArchive": {
+      "closure_sha256": "01dbd7d8be2d484878a86f1a2cb509c11121d75944bfb557779a31d263ae20d1",
+      "dependencies": [
+        "ExtractionSnapshots",
+        "MainRounds"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "004c20cde442f76092a2ba46e5cf4620048c8b2a0460bd7193119643f6ff2169",
+      "olean_sha256": "75f77107350f3b4d707540218f94de40ba40c3311011011769fb07a8bd146809",
+      "seconds": 12.73,
+      "source_sha256": "7d172ca0b9cadeaaf7763592fc973f23ff26cb5d9e61ca8b70ec31bbab1288b1",
+      "warnings": []
+    },
+    "MainBaseBook": {
+      "closure_sha256": "8f9a12ea1b2dfc016333160925f24f8a45e8f7ae4feb41c091cecdd3957169d3",
+      "dependencies": [
+        "MainSnapshots"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "a4f3e47b9b4e830eea2788aa69cb2453a215c4e74cec54a24151f8c156e00fa8",
+      "olean_sha256": "a5aa13df1afaf37299f0c2eb7ab9b5ff9bbb857b53d0eb17ec1e9dcaad574228",
+      "seconds": 12.73,
+      "source_sha256": "399a9e87cfab7a26af4cc1ab8787d4ce22fa71c699da9a9cb0f17daae33e26da",
+      "warnings": []
+    },
+    "MainBounds": {
+      "closure_sha256": "6b8faab35bcd25277a1db91f4bcbdaf8b906a5e0b8a22704cb8d1eab7f35703b",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "f8298d37adee64306733481493e378c13410836fa8ef530bdf1f485c82889cf6",
+      "olean_sha256": "2d31a37e9793dabebc78f5e06e043feb0bc96cbe9acca9425f60148b934ee897",
+      "seconds": 38.32,
+      "source_sha256": "484314a84049783241975a46f621cec02490508a488108187db2b7b1f6a34735",
+      "warnings": []
+    },
+    "MainBranchProof": {
+      "closure_sha256": "86a196edd78e776b02334d73388dfe965b8a55a742f3e3816dabdfd4155ca2b5",
+      "dependencies": [
+        "MainArchive",
+        "MainBounds",
+        "MainCharge",
+        "MainControl",
+        "MainSweepAll"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "14264b66b4fcd20c1a4912014f2590ab05c1432f0c3204f0fb2317ac968fb180",
+      "olean_sha256": "a1c0366bcbae426f14eff6b412fdec80ec9a3a63c5eba7a4a11ee6a3d1c41da8",
+      "seconds": 13.97,
+      "source_sha256": "ba25f019ea510f919252b0fccc4a5ac762e40c790abd8970eb43fe9fc27d28db",
+      "warnings": []
+    },
+    "MainCharge": {
+      "closure_sha256": "55ae97b69c4dd7368c69a9b0600465399a0dd44ef72d47245fcdcf466cf1d8a9",
+      "dependencies": [
+        "MainGap",
+        "MainWitness"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8fb530199d43d2de67a9f80b508f3c51a802f05a2780e5fc643fff85807ab73e",
+      "olean_sha256": "963a9a453ebe84dd62dbc9db7dc1778a092f26a5f15cc63dcef58c632954df72",
+      "seconds": 13.0,
+      "source_sha256": "c4b111156e25be6645c9f45af72de289a408a5f7210e0b2d31c9479cd5601872",
+      "warnings": []
+    },
+    "MainCompact": {
+      "closure_sha256": "9d5d3958cc68df89b008ef639bf04747a7786d01182f11774e5938042cbfe3ad",
+      "dependencies": [
+        "MainCompactBudget",
+        "MainComplete",
+        "SelfridgeVerified"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "70ed5210d8b80d73df942f715f65d384986b629b51bfdb43b9ab26b8a5de95e4",
+      "olean_sha256": "f319d5b92cb474088346212158f3544284155c3070113047383f044248093fea",
+      "seconds": 13.22,
+      "source_sha256": "0bb1baf7ecb933dce447ac107f44932e3725ed3cf262ee53410fb0ad8a309a47",
+      "warnings": []
+    },
+    "MainCompactBudget": {
+      "closure_sha256": "f1846cc9426b8e185e50433973c7b319c8f8b3eba3eae15de453c27333ed82a9",
+      "dependencies": [
+        "MainHeadroom",
+        "MainScheduleCost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1f6ddb5b5d620d1b74db76660ee97b6fc8f68418eb22d412707a182bc03f9508",
+      "olean_sha256": "15ae18fc89c4dd2b42d0ec2bffbc93c2b51eb6ff321b081494e8fd918d067bcc",
+      "seconds": 13.85,
+      "source_sha256": "51a0639802e9e9cd696e3f48190fb7825dd872d2f3b0c05c040daf4a456554f8",
+      "warnings": []
+    },
+    "MainComplete": {
+      "closure_sha256": "53adba00a5b5128581047551bd8620335140950a8e57fae7d5b654f800295799",
+      "dependencies": [
+        "MainFinalSweep",
+        "MainScheduleCost",
+        "MainScheduleProof",
+        "MainUnit"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c67790f9cc60043671e79b6011b27fa462d218c44ba5980634c8696a740a5440",
+      "olean_sha256": "6683f878735e77ad22944c16ccc5e489933480751515baa9075ecf1b7c16f932",
+      "seconds": 12.96,
+      "source_sha256": "4f6574039b7d9c705410238c89cb72b80a478f407b24569729c316e490ed0d30",
+      "warnings": []
+    },
+    "MainControl": {
+      "closure_sha256": "be254ff39d99505e2997b1e03ba21d090e4e06214d3226eefd9f806f0c2fe3fb",
+      "dependencies": [
+        "ExtractionRestoreSound",
+        "MainGap",
+        "MainHeld"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "823386f74b2eae5fc4f1030cb15f69ddb07c54de28cc443acf1b1598d18c43f4",
+      "olean_sha256": "a97724694cd675c8edba9f30467279df12d5ba2893cfa4efd945b62297980f88",
+      "seconds": 12.72,
+      "source_sha256": "94dd3e11a759c71f0b2e77e473322ef43ef265d788cd9528abb36f10fdc5985d",
+      "warnings": []
+    },
+    "MainCore": {
+      "closure_sha256": "f28e4c85a9f4703ddee1d92c80085795cbc6641c2376782d0114174a4e8ac389",
+      "dependencies": [
+        "MainState",
+        "SubCorePhysical"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "375346ea01aeffe0604864b69c67c442bc677928fede1ecbe72151ef2316d11e",
+      "olean_sha256": "d69d06546beee114bc0f3fa85aab863279ae47c65801a4f848d2922d8a8e2bec",
+      "seconds": 13.33,
+      "source_sha256": "d863af6adfb0b61739dde3bee7fe095f602e8a11b6b7b16829d8469a66d78700",
+      "warnings": []
+    },
+    "MainCoreChecked": {
+      "closure_sha256": "2fb8eb5d7f76e3c78ab4a94c9d1a0a0d1314828111e8bc4ada36542e743a43bf",
+      "dependencies": [
+        "CoreBounded",
+        "MainCore"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f3d52e28e6925d8558799d71d463fcd91cffd6fd6e2aa2c7db4c07485b2b5cd8",
+      "olean_sha256": "8cd88f74235a10ad2416392a50cddac5941bfd8f1827656685d70eafa8c5f4da",
+      "seconds": 12.56,
+      "source_sha256": "f8be40bbb4c723af64299679e0205b898a84ad7346d6882343ae046896528343",
+      "warnings": []
+    },
+    "MainCutterMemory": {
+      "closure_sha256": "d8f4cdff7b2d9998a37654cf6cbcadccbf6d8e57a86a3b9e308a84b1b1034875",
+      "dependencies": [
+        "CutterGap",
+        "MainSnapshots"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8d7830dbc0753d0f6b6f259aad6789fc428eb07dc86fd9d378e2aaf8186c99f8",
+      "olean_sha256": "3818ff9164bfab1c34d52b511009d8e47db6f942ad08fcb9355cd39c317a1881",
+      "seconds": 13.26,
+      "source_sha256": "0ae490112f5b927f475c7649313f171b22b1144e9f6cd1d11f4993a5a2146124",
+      "warnings": []
+    },
+    "MainDispute": {
+      "closure_sha256": "eb04052afa1a9866593bf0a1a9567f709a013e755f8595bb5e09b223996e0700",
+      "dependencies": [
+        "Discrepancy",
+        "MainTests"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ca3540dab2a3da946fddce8e5960ec1ac0073b3b895db77709c0fbd0501d4286",
+      "olean_sha256": "bbdac247dc7e22d93cd4b7919fe3a754f5362de0f08dd06b0271653e78885111",
+      "seconds": 13.09,
+      "source_sha256": "ced13a00efe72cab7565eea59b3f4c5fcd75f89eb963d8cd46bdd010ae40d2d3",
+      "warnings": []
+    },
+    "MainFinalSweep": {
+      "closure_sha256": "b9581cf137388484a9721c87ab4af4ca6720a08efbb5998e00a8a38cda31c7f5",
+      "dependencies": [
+        "MainGoLeftAPI"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5d0b6a0461f15f8e2067b8f8bb1807ec536408f60aa66187cd5c9ba3b71e1d40",
+      "olean_sha256": "4300803e5b38bea7591e75b0c96938bb5e950257eb1932caa7717c7ef85f63d2",
+      "seconds": 13.41,
+      "source_sha256": "19ca91e0c9be4dc9e071c9350bfb021b42ee3ab17bf88653e7f8e4d9d93ad9e3",
+      "warnings": []
+    },
+    "MainGap": {
+      "closure_sha256": "0424cd9352c68c00875f1d201ed21174f4993c4691db3f9d8f853bc1688109d7",
+      "dependencies": [
+        "MainDispute",
+        "MainGapLog"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d6bf2a30fca1b024676d67e649015235e6ba729d899c7a136cebf0ad5719de6b",
+      "olean_sha256": "a664d33f4ff3062d5d317a6b33d506f506c35b4e77c4bc3a4eafd551ddc42d2c",
+      "seconds": 12.62,
+      "source_sha256": "bee44c4a6d7cb5bd5e98cb2dad1dd433da8647115c2418523f758d87cf06fb57",
+      "warnings": []
+    },
+    "MainGapLog": {
+      "closure_sha256": "c83821ef97f9cfb9e470b2db4f0fe4de4e53baec74adc2916f9fc865b9b040d2",
+      "dependencies": [
+        "MainTests"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0e1e34639b86c0f972323fd560ee217729df0c46f0216f966049fa2454accd35",
+      "olean_sha256": "ac537295e86c3d639bc46bba5f12f2f9de4b8fa96028b3bb44ecb044fc0f9c47",
+      "seconds": 13.44,
+      "source_sha256": "35b0f55df30e80ed8cbae3793d3d2d1673ba53d2b2276250ac8f78ed453c3074",
+      "warnings": []
+    },
+    "MainGoLeftAPI": {
+      "closure_sha256": "31e2baaf3449f275d27871cd16a6f218926a17a600df725cf611d2b239a0e611",
+      "dependencies": [
+        "MainBranchProof"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "22a0f32ce2cd7fd0e83de8c9944509ff8c2e1ca7a30f5ea735387198ac8bc66e",
+      "olean_sha256": "9971a91ff9d658f7e8629d836b9adc314c22a2c4d033d1c98a23bf266abf5256",
+      "seconds": 12.72,
+      "source_sha256": "baaa275b3a85dd08350f37a9c303809812d40d5b7aef6e0ec0302892efbe5b60",
+      "warnings": []
+    },
+    "MainHeadroom": {
+      "closure_sha256": "a0342dff6340a8270a12dc48568668dcea4343fe8d7c1c85750fd62914234441",
+      "dependencies": [
+        "MainBounds"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9e9dfa79f64e693fc1f4897a7f6799df8feb2ab4bc4525bf52c8129e9f6916e2",
+      "olean_sha256": "26240cca30363378c669744fe5f529d3fdf771d716249f5edf24867ed68cfea5",
+      "seconds": 8.06,
+      "source_sha256": "d2b96ee7ae14ce5d0c02e7f57a6b08f5ea905030a533e466acaded01c26a8f9a",
+      "warnings": []
+    },
+    "MainHeld": {
+      "closure_sha256": "e1ac25bf08aa074519fcf2a6d27654b5c471fd328bb5e2ef518242c27ed9129f",
+      "dependencies": [
+        "ExtractionRestore",
+        "GoLeftTables",
+        "MainRounds"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "30f1fa8fca2eaf2b7251ce67d33890a3d4eb96e3dc33c9d6c5f4e096df10303b",
+      "olean_sha256": "a925b6ebba1f5915c3353b8d86cc4d3716529bebf172578caf229fa94c96558a",
+      "seconds": 13.24,
+      "source_sha256": "a121881e821b5d8b089db754c86f2e491c6ec44d54ef469ab1ea57e09d128365",
+      "warnings": []
+    },
+    "MainInactive": {
+      "closure_sha256": "899020f847a5154bf8158fc34cd7e8b592ff28cd2fb4832cbfbd6e259d18881b",
+      "dependencies": [
+        "MainBaseBook",
+        "MainGoLeftAPI",
+        "MainPermanent"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0589213a1a82c14eeb5bd256179fe4d72247a6f206d960b8d6b80135965546f7",
+      "olean_sha256": "68fceccbdffb4055c131bbf07694adf83a5811c2987dd8a10f4e4859f0524f1c",
+      "seconds": 13.24,
+      "source_sha256": "8dc6fc2dddb9d02f21dcd794b44cb4dc81f9c186507ecdae708a2335938551e7",
+      "warnings": []
+    },
+    "MainPermanent": {
+      "closure_sha256": "7955e164d49fdd458e93914eff0de2c78f8338aaa925418846394f1053c9427b",
+      "dependencies": [
+        "MainSnapshots"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6bfa17bab73b7cddef3662cb8635514491ea0841bf945535077670e3e178dd2b",
+      "olean_sha256": "3ae3d210f2cd61791dc784ed11c6b876871bcf9267d39712294237b81be0e883",
+      "seconds": 12.44,
+      "source_sha256": "bde5333be2ad0f5d1b5a01875e00fa99cc583ca4d8c6a92df9901777e9030f84",
+      "warnings": []
+    },
+    "MainPrefix": {
+      "closure_sha256": "6e92a745fa8fd716e27a66e1d073641b964eb1164592ca2d1a378ce147e24764",
+      "dependencies": [
+        "MainCoreChecked",
+        "MainRounds",
+        "MainUnit",
+        "QueryPost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ed8069b852cfaa2b8736c60896760337105f65b3124b9870512d237219fcd53f",
+      "olean_sha256": "5886ea57a2d9d54a5fff3e8700df43c8e7044a0db904912b9363d745a6cfd706",
+      "seconds": 12.88,
+      "source_sha256": "12a9c39e3c2cdbe2c793bc7f44bb84e47815ba2a1f77f8811c68d5ec3e7799ef",
+      "warnings": []
+    },
+    "MainPrefixTree": {
+      "closure_sha256": "37f6e54b87f12d26866a8825aba7e77706d77dc8087ed7e7616961c160d5647f",
+      "dependencies": [
+        "ConnectedProtocol",
+        "MainPrefix"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fc9238208d58daec1531fe9401178d0edea7d00e68772c374da39f9b8aca0612",
+      "olean_sha256": "fda391c32a91ba5ced073d9e4dbdf8c132a46ca32dcbda568bb4b8db0a0b6717",
+      "seconds": 12.67,
+      "source_sha256": "f2192782f0ecadc2ccf3dcbf86615feddd5cb709d667ea8c711cf2c861908ff7",
+      "warnings": []
+    },
+    "MainRestart": {
+      "closure_sha256": "d5ccbfdb45004c9fc23a3c5f48ebe810a2734f102b03fa51ffa6e86a12e73ad7",
+      "dependencies": [
+        "MainBranchProof"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0c50759f40854840c289df94c38a735342f8f32590e7d379a8cf33c95aabaa63",
+      "olean_sha256": "0f556d31e118a60a64718e701830d96b281d74182ae900fbcf6a1b55a1382c38",
+      "seconds": 13.78,
+      "source_sha256": "d6985440eb742f7097d4e8e9a0829d2d880531f2d6ebd0e3ce2256d103b8f548",
+      "warnings": []
+    },
+    "MainRounds": {
+      "closure_sha256": "5b24df6d551bf6754e1f95a04c5e5412bc6a39f006676db764f18cfeb0cd2598",
+      "dependencies": [
+        "MainState"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "95c8bbbc2d1f18db4dadcade0a451b5f9d3dce3f332fd26d6368d2bac2ef9ac2",
+      "olean_sha256": "bf01f6ec7ab92348164d919ccdefe932000c38c09b172914de12a51ba0aaf1c4",
+      "seconds": 12.81,
+      "source_sha256": "55eac00d71dccfac40ef0f7fc701973913907afff94f8726bcfb7b433b5f132d",
+      "warnings": []
+    },
+    "MainScheduleCost": {
+      "closure_sha256": "d505fe0e75e9a838ce7b47511958060bdad2036be8bfa5d64619c349542592d5",
+      "dependencies": [
+        "MainBounds",
+        "MainControl"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ede690fb582536257d97113587d6952173b82a0edd60ac31673cd2cf6bfa2d0e",
+      "olean_sha256": "77fb4ae510e58b8e0360831e10975a136475e33c1b481f6c6787a0480ed47c3e",
+      "seconds": 13.29,
+      "source_sha256": "7295fcaff41b406fcca579538d1a0f3d3b50208666456a00a4ef14e23c0e1196",
+      "warnings": []
+    },
+    "MainScheduleProof": {
+      "closure_sha256": "2fc543457919508b723865ecfb9bb3f9593658b46d690172da49ee2635b242de",
+      "dependencies": [
+        "MainCoreChecked",
+        "MainRestart"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c6ff00f76b9721b88e30dd072c4e6438bd3f05ee55369c097ef45c7abf46e878",
+      "olean_sha256": "b86325b626e1621f490c64ad367813f742069d40ee9bc32ded8f942faa9cfee5",
+      "seconds": 12.74,
+      "source_sha256": "d21caf5a73d9390007d98be4d91209cb00b530653a7906b44ccd3de6b0261b8f",
+      "warnings": []
+    },
+    "MainSnapshots": {
+      "closure_sha256": "3d9c5aec7dfb8e010de32596ad42a6ba2c4b75241d6587a220941a70ce5c613d",
+      "dependencies": [
+        "MainArchive"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "06cbd989d2a4883f9083a9afbf1bf52c4e21285fb08aa802e044cce314a447cf",
+      "olean_sha256": "0aaff5e39bd4d50005bd95a9d1f32a82996fcfc0a717d2f2f7316f4d30d233a3",
+      "seconds": 13.08,
+      "source_sha256": "ab22d3be0d82fa41281f74eb324e4fea0e4c8eb2cd1ab7e06dfe0f383e1b3df6",
+      "warnings": []
+    },
+    "MainState": {
+      "closure_sha256": "17a7d0f339523d6c8d37bcc822634f101a091683a316cc15f3d1bbbcefd9cbc0",
+      "dependencies": [
+        "ExitBranches",
+        "ExtractionFamilies"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0529b21dd7c11cd593eae0bbb804cdde73c8907310d9db56d6699d2d9722cfee",
+      "olean_sha256": "63b147175496ea663d3f0d5e86c0bf52aae2432d0dcd784fe02dc94d0d24231c",
+      "seconds": 12.71,
+      "source_sha256": "7101120628a29a017eacdc38669cad778628bd69fd1ae16870ab2412143a33fd",
+      "warnings": []
+    },
+    "MainSweep": {
+      "closure_sha256": "966071ae7d7299fb97edf5c72c359fd98842865ae518a80c51f4630e019c09bc",
+      "dependencies": [
+        "Main",
+        "Proportional"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c0b1da93020a4821696aee00103abd808819deb7f90f062e6a720d39fe5019a7",
+      "olean_sha256": "da2056c2ea467dfd39d8b44a528155a9098a182df6791c6a3accb9e7a305cada",
+      "seconds": 8.64,
+      "source_sha256": "7dd043ca3df78f718759fac3ac729c8fd0f6e449d1dd217c5dccda86e994853d",
+      "warnings": []
+    },
+    "MainSweepAll": {
+      "closure_sha256": "3d88a182ebf28a24415c4ee11dccff233ff0bd5494d5be1324c59b6995f4fb7f",
+      "dependencies": [
+        "MainDispute",
+        "MainWitness"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "859a0e84c25226f64652189343f0b382808a9faf99f5e4a5283ba2700f7f9437",
+      "olean_sha256": "58f12cd5e5ea1f303f720c12ef7f193c40e0fc933e6c204eddab0c0920363131",
+      "seconds": 13.06,
+      "source_sha256": "ea69d6514941978a4daa2427b1c7caa4747ce773bbb2c86cee49c6c29840d2fc",
+      "warnings": []
+    },
+    "MainTests": {
+      "closure_sha256": "a6fb73e63c6f2301cd553c1bdcae63fad39ef3ee0e16cf3e30c5836b267e4418",
+      "dependencies": [
+        "GapCount",
+        "MainRounds"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "322850bd59deab3bfe3d05e8e62fb7a793738bd7b0ea377f955d80a9c9a096d8",
+      "olean_sha256": "384a3d10318db4ab9023bb356e5bd2195c6e46544c1bf53fd1dfa54c76cf8fcd",
+      "seconds": 12.88,
+      "source_sha256": "5336cb38bd2b2ac17979bd91e5ebb8b6fb464a1be572c5998ca10ec96b599591",
+      "warnings": []
+    },
+    "MainUnit": {
+      "closure_sha256": "d8b8675d0ef1c5decefc53f7fcc813a0b73948b903fc64efa5c5f0c2fd98b28a",
+      "dependencies": [
+        "MainState"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f1f408e76f66e25302ce88e7f9e94c5268494b97d4acc23321ede9fa7b7060ed",
+      "olean_sha256": "b2fe3f1ce36241025dd01448ad103f05dd989b0e915d6a13277efe245aa62c48",
+      "seconds": 12.83,
+      "source_sha256": "8e52fb108c04b37c1eb84d5360dcf631c51609d49df9a901b7ac8bdb6358142b",
+      "warnings": []
+    },
+    "MainWitness": {
+      "closure_sha256": "b79297ccc136d306f1dbc4f8b528437651fbf2ce7fde7e97d8f6f1f3c7648218",
+      "dependencies": [
+        "MainDispute",
+        "MainTests"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2949e9191e05bb47fb60a59b31e23c80f0d762d51b8f715eb12deb07adf1d031",
+      "olean_sha256": "dd257412a6606e77af6d88f9a842c815ebc456bf6b46d096aaa4076f0dcd98d6",
+      "seconds": 12.94,
+      "source_sha256": "55863b92a9d739a3f83717ab5e2db902aa1f67e74b6fc24a532b313a4d700dbd",
+      "warnings": []
+    },
+    "MarkWindow": {
+      "closure_sha256": "07783e279ecc5fbc577bfb4e17ac6f3e857ebf388611dbada86e3a6982275c2d",
+      "dependencies": [
+        "RecordTrim",
+        "RootRecords"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1d8ece6c646a14f396eaf79579bf1ae0b5e8da8c6f26a9f302302c02bff62681",
+      "olean_sha256": "e5f3754e37c3e87ad70df0339b717f5b4f4d9d9ad8ed9d72175d993dc299edc7",
+      "seconds": 20.01,
+      "source_sha256": "968122b04ffc886c5eb7f644e2d6299aeb6958e58db23c29f71c2e2e034885b3",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\MarkWindow.lean:63:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\MarkWindow.lean:167:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "MarkedGeometry": {
+      "closure_sha256": "794bea388da158c72aa338016f793263b47478df42306d9422e3a8587718735a",
+      "dependencies": [
+        "SuffixCut"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6b4f3b81c8a5ce5ae4f344442feb9ccb31b1e2372beef9c017b3582865ec5f7f",
+      "olean_sha256": "9a52ec73599f4fd532ee6802bb9365cb5c604824c4a50db6b78406440a2bbae2",
+      "seconds": 8.72,
+      "source_sha256": "6219a557fdf1162853782a2502ad7eb09efd9aa492c7c3c8f5957a42ccfc0f1a",
+      "warnings": []
+    },
+    "Obstructions": {
+      "closure_sha256": "2b31e829d4df943cdd25d12dd33d8e8620bec2119208ea77e2fcf470cf37ffd5",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "fa995b09ca9babfc7736405ba8da0464ce654bde1436489fc0b8b4c5afa47165",
+      "olean_sha256": "f4eef7ae63604608c0bfbcc6f608bef23054ec95d58e28ed3b73fc7a6253cc5e",
+      "seconds": 33.59,
+      "source_sha256": "fc7ac2fa22b15bdcbcb0d6f15c9ef801337e5a0c72f22e4580d6a5842a5c9e13",
+      "warnings": []
+    },
+    "OperationalConnected": {
+      "closure_sha256": "9df0139df50beaad05ce6b8be8bc164f4a7bc11c259042536f964c022cececd8",
+      "dependencies": [
+        "OperationalCost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9de09b9714032d9fe0372affa18a08777316489213714be5a51b79c8864d4ffb",
+      "olean_sha256": "54a15cea886396ada36ae87e885f9d2f14abfba96e26457d8893c237dc254f3b",
+      "seconds": 13.12,
+      "source_sha256": "2bf81fc3ca2bd8519b2a2e0ea2289e2a0a6ce4ea58d199906f013c0389c2a460",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\OperationalConnected.lean:52:34: warning: This simp argument is unused:"
+      ]
+    },
+    "OperationalCost": {
+      "closure_sha256": "899514bc4202573d6bdb250ae5736a2be08211ecb1797da475ab5fca3b38697c",
+      "dependencies": [
+        "ConnectedProtocol",
+        "RelativeCore"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c296fa69ea7cbe906f2a3ba3983158cbd66f43bdcb487a1ec22a9d2c48bba740",
+      "olean_sha256": "02c192a7fde13b4821df569cf9fcd094e04e71a5d478173f385a4f69806812ac",
+      "seconds": 12.39,
+      "source_sha256": "cd9e0752e685d61cd82c473d6ee0d211b2419e871c97befdb930beba25086128",
+      "warnings": []
+    },
+    "OperationalSharp": {
+      "closure_sha256": "8b0b04a54c356e0d197bfc103e15a56b3a7d3dffc97c23032f78ab12e8ab00c8",
+      "dependencies": [
+        "OperationalConnected",
+        "OperationalSweep",
+        "OperationalTrace",
+        "SubCoreContinuation",
+        "WitnessComplete"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "08d858f72286c89925fd782a80559e5d6cc9245f57f7c5cd1b56d8094e4a0e5d",
+      "olean_sha256": "a3f44c8832c1b1e5cfcec90b51e7844a65e5f32102ec96a20e2a1f9ffb2e5db0",
+      "seconds": 13.26,
+      "source_sha256": "8a672bfa053faf01f14de3d974cb6f2c10df7da2bfbafe16182a245cf9b07f8e",
+      "warnings": []
+    },
+    "OperationalSweep": {
+      "closure_sha256": "cc8235ab96914a489606a36fc3b826101cedadeddab9460ce72393be00aecb33",
+      "dependencies": [
+        "MainPrefixTree",
+        "OperationalCost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d2bd3734ffae6529f47e495130f41b790f44b096e1338ecb51c5f2feedbf4565",
+      "olean_sha256": "5032f4d79b7a663ca095195562e9a41a5d8e13c7577a88ad87cf28674d5d075a",
+      "seconds": 12.96,
+      "source_sha256": "c031cd5c458f50348a6762411888acdea8b3358ca594def013761e778d6cc59f",
+      "warnings": []
+    },
+    "OperationalTrace": {
+      "closure_sha256": "8f8d54da53869f2aef084f9f361e9f0dc82b707ff3374573b35f1c6e4dcd2d10",
+      "dependencies": [
+        "OperationalCost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "429e3c57a4599b4afd11761c3a1f394f138176cda0aaa30530aed52364672365",
+      "olean_sha256": "2b06b7a2872f58842c68eb2066c1adb431811b212909c216e50798ba2c87a4e5",
+      "seconds": 12.64,
+      "source_sha256": "3b24efe5b84dfcc14a97b6b1522efd048633eae5502d64c8bb3157bcd4693bc3",
+      "warnings": []
+    },
+    "Ownership": {
+      "closure_sha256": "f59004b3d7922e22f2cfade01bf88e36d8b9abc76bb028a4ea55a1a041bf49ed",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "48d53da9db028472c5e1a9ae08b9745d591a8de64a296ebb35c5ae235a285923",
+      "olean_sha256": "251dccb8275a48d13f9a4f08591f660a45f8ce4f874b06642240fab83e8090db",
+      "seconds": 76.44,
+      "source_sha256": "146fa7b63cab41d0b382baa276863f0ad3337f502fe0c6e15228cab7c8967131",
+      "warnings": []
+    },
+    "PaperCounting": {
+      "closure_sha256": "76d6ddaa07672f73b17d6f6dd0e5d5e931317c42e5d9a71d768bf7811ff6fb1f",
+      "dependencies": [
+        "AbsolutePartial",
+        "MainCompactBudget"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "7c111e97fdf8d7db290f43704af2727cd6fec2af43f7f156e8eb512bd2db9628",
+      "olean_sha256": "96dd02db11540ba517dc800558dba9e54c299dd66a465e4581fc9cd84f9c10db",
+      "seconds": 13.07,
+      "source_sha256": "9eff19de7d37e51979eb0940f3ff6efb693663033ead12fbb52996de1464e788",
+      "warnings": []
+    },
+    "Physical": {
+      "closure_sha256": "bdb0ef6f66cef124d913594209a00c93292e9d66233ce24d1f7c103b4393e3ef",
+      "dependencies": [
+        "IntervalLists"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d7cfce3340e69308b417fc2f634c6f2df927885386bb82e2cb455feb204c044e",
+      "olean_sha256": "7dd3835c0111761ae5986daff64af7a63125dfb5ae880fcb35c4b067e1801274",
+      "seconds": 8.77,
+      "source_sha256": "6a52959324afff59ba2e251d935eecaf148b6c3622396e3899dd141eb1d15025",
+      "warnings": []
+    },
+    "PhysicalTarget": {
+      "closure_sha256": "ea44bc257aae578bba2c016c59ac73d5c18fae36b02ea327e32439e41213f27f",
+      "dependencies": [
+        "Physical",
+        "RawValuation",
+        "Target"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "bb888bba725c8f3a228f57dad1d4772e93fdffe835d369f65014b3dfb2694150",
+      "olean_sha256": "0db7463dad2a8e89b379d6bb23e5948b191837b8064046d8ecbf4a43eb331535",
+      "seconds": 20.79,
+      "source_sha256": "fcfb19d883cbb9ceca0962f19fc7e85f6693e5a8d0fb6dc40b2a6757a557a43b",
+      "warnings": []
+    },
+    "PoolTables": {
+      "closure_sha256": "dc30d0daba36b00702f0171cbcd73363b17a6139f3c0498f1d8a4204571669f0",
+      "dependencies": [
+        "ExtractionTables"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2217083e2d23969221c80e7a7ca338d0f286a2e159137ca792381e0233fe08d8",
+      "olean_sha256": "3ccd1226cd70e688e50515dfa1de8d02dd22e0369ca3f29f56825dc09caa3d48",
+      "seconds": 27.88,
+      "source_sha256": "85ff2fd2fb2b8f0e6969202f0803f8cedb2ebf74483517563a10b11dc875334f",
+      "warnings": []
+    },
+    "Proportional": {
+      "closure_sha256": "ce258ca8ef75f9957bd300a2cc30869f5632f15f95569943583d906b0c6ed668",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "686bb4b87ee1c6672ba32af8474bca3e1cec6a8513a05e45badde2924b889c33",
+      "olean_sha256": "76b86dda20e8b19ecdfa84a5fe56a805dde79b9fc499a684f0e4d038cacc48d0",
+      "seconds": 42.07,
+      "source_sha256": "69b8315d08a00ce778601ebe364af7782ba42ba3e8396806bab8ec9ae8843300",
+      "warnings": []
+    },
+    "QueryContinuation": {
+      "closure_sha256": "b1c6caed86fb62f3205ad7d893de2479336ccb2c39bc7a9d749b8756fe997e4c",
+      "dependencies": [
+        "RelativeCosts"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6d4b7d3249bad4f272c0689e90d2e743e1c9f1ed5e82a8c6ecc5caabc3664a00",
+      "olean_sha256": "f3a8dbdc95ae73d4c618b3c227f5d4f43957253ec6e3c5fa8c1a2290a82e1be7",
+      "seconds": 8.48,
+      "source_sha256": "c011e7e1cdf5edc5cba1579fbd1ce96e3b9d7cce6e5eae982a525d7ca2fa8729",
+      "warnings": []
+    },
+    "QueryPost": {
+      "closure_sha256": "61ae05c19723d6ee337eacf41811416cc56687f4e86c2ba9d7352d76aa4922f3",
+      "dependencies": [
+        "Target"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "8201c9bce2b359c0665b512fc5c4fedd25fdee835955b4c9f37c5a2b620d27cf",
+      "olean_sha256": "51fc4341876003c8f527dec8a964cfa4df8ce95f88ab65a8d9e0118c65a7bc33",
+      "seconds": 8.53,
+      "source_sha256": "2c1ac952a04551bf298ee02e5e5d84992694516994c2d42b81bc0a92a162bbb7",
+      "warnings": []
+    },
+    "RawValuation": {
+      "closure_sha256": "dc8e2541ce0f3cb1b99ca9532f52ac2a9b98676d3799dc79074b2df75ba5786b",
+      "dependencies": [
+        "Divisibility",
+        "Physical"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "395771303fea48495a6f0f8fce08517826b072ea830e9500e944cf71b8dff09d",
+      "olean_sha256": "292199f27a5da70cecfe4186fbc1d0af4bee68d6a8b8507500bafad0416b83d5",
+      "seconds": 8.76,
+      "source_sha256": "229925daafd4918790bce0a76559c9455d0f568bb2e5702a4ccbb08ebc09bc1d",
+      "warnings": []
+    },
+    "RecordQuery": {
+      "closure_sha256": "aba27465fd125cf370fff5d5197fa308591db7c63ee64e7d237ac5482922a88b",
+      "dependencies": [
+        "RecordTree",
+        "SuffixCut"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5d0db5bf8e176bb7fc5b1f0ac457ba189ae0185e59e4cc7b460c158f2d74f126",
+      "olean_sha256": "b4fc8e57559d23eb70c9b20a50a8f31f4e0aa2758391ba165accc646e01ef06f",
+      "seconds": 8.51,
+      "source_sha256": "8729b4fe1ee6108e54f92e420b06e653b2c8cd4ae9971a9ac10ccca6c2d967d7",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\RecordQuery.lean:23:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.RecordQuery.reader_ok`:"
+      ]
+    },
+    "RecordState": {
+      "closure_sha256": "0acf364653a94f42cb197a2b3cfed6fb172b5bf6c2ebd7edb67625dc3fcce513",
+      "dependencies": [
+        "Ownership",
+        "Trimming"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9af85afc6ce72293863ec081730ffdbd253bd4624eb5e068561923822320f331",
+      "olean_sha256": "9d8805de84106135f7625dae7ab963a504d43c0050bf23247e8c06acd8ee6339",
+      "seconds": 8.32,
+      "source_sha256": "0dbb5ac53a509eb7ac80368b52438877fddfba11c8634b8b2cf05b02f1801ec9",
+      "warnings": []
+    },
+    "RecordTree": {
+      "closure_sha256": "736ba5d238c5c28f4859a85e815cf5095fe3737f753c737757abebad67e13e19",
+      "dependencies": [
+        "CompileTrim",
+        "RecordTrim"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fc1157d297d4495e241e9c9fa2b807dd859189feefc26e1767a7c84257575738",
+      "olean_sha256": "a79e240a271b9eac4e78f0cbc2c2be589ea879a8bc688f58439adeb6a67c1cc6",
+      "seconds": 8.56,
+      "source_sha256": "7b7405bca1b4ef49b2cc4e288d144b99f4e14039ff2f54bc9d57ca6e6d9012f5",
+      "warnings": []
+    },
+    "RecordTrim": {
+      "closure_sha256": "3e0f6e7f2c81775dd4aa9cab4c90e3fc737e5351d80ce96644199f16e8db4438",
+      "dependencies": [
+        "InsertRecord",
+        "InterpolateRule",
+        "LiftScan"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "bb89ab127c32cf1f451b874552562c469fcdceca3bb26a97c06f3dbcdd4ee4eb",
+      "olean_sha256": "618f6e5db0b2419fe01903c18d41a732365e914417a7e156db2e001bbe7e3ba0",
+      "seconds": 19.88,
+      "source_sha256": "5f51b43466a7a04867947fa2ca1bd6af18ebd412c60036c9dfc8b7fd51de92f1",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\RecordTrim.lean:108:0: warning: automatically included section variable(s) unused in theorem `AzizMackenzie.Records.hidden_above`:"
+      ]
+    },
+    "RelativeConnected": {
+      "closure_sha256": "4389f8cd2b974609d72d8e2e542b2d8c4d9cc5397e565282678efe60577b99e1",
+      "dependencies": [
+        "ConnectedProtocol",
+        "RelativeCosts"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "a21ce718bd1e7134028802815f91c6743e3611d1411604a5d1729ada37a892be",
+      "olean_sha256": "c84676f4d49fe17dc7592e9f8f1239277d4889d32075616436a756dbe4518183",
+      "seconds": 8.14,
+      "source_sha256": "a4e7c9756cce3bee0ddce242c04022382ae4d45cd7004e77736f00a56358f608",
+      "warnings": []
+    },
+    "RelativeCore": {
+      "closure_sha256": "6f542e68e7151a31164710cedde702bd119c11e5e54920953ca740850351c669",
+      "dependencies": [
+        "MainCoreChecked",
+        "RelativeCosts"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "639e529c065471a3d278438c287cbfa7ecb8873cecca51a594d2cd5756e0e99d",
+      "olean_sha256": "8e5ee3acd240ac4c880cefe482b610668a79f341a56a77389aae44294678b175",
+      "seconds": 12.96,
+      "source_sha256": "f603e6d3f61c04def764237e7dea16ab7412022a67b601da76e39c94d62141fe",
+      "warnings": []
+    },
+    "RelativeCosts": {
+      "closure_sha256": "aefcbf5e110d6d9f9457e6ce34760a7a0c3aa0cd3cc60c844a716a061c988212",
+      "dependencies": [
+        "ConnectedBudget",
+        "ConnectedDriver"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f09da4f2ae7fcb937ca01689fefee2d049f3561c0102562f64f6f3a54352e641",
+      "olean_sha256": "0cd8b9309ac36a8dd7d57720d7fb5fe411d7145e830222ac24c1978f27493753",
+      "seconds": 9.03,
+      "source_sha256": "c600063f5cc4d023303f23cf1ea09a53497001445ca374cf29b5ace854737647",
+      "warnings": []
+    },
+    "RelativeSweep": {
+      "closure_sha256": "e47af2f2a14c55daf4a223bd8ea2a0e3ba8bcf35a777fe502b1588cb594c1896",
+      "dependencies": [
+        "MainPrefixTree",
+        "RelativeCore"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "84d93fc0edeec0f1fc6b907620920030e79cdbe11434ab542ab23cd09b2c80af",
+      "olean_sha256": "cb0608a1aa5d71210d44373cc78abd86774f981e288edff6199406a5df17f83b",
+      "seconds": 12.37,
+      "source_sha256": "5373539d716ba6b0d9634753e79153508d88e58ffed0d35892fedbf361faeaa5",
+      "warnings": []
+    },
+    "Reserve": {
+      "closure_sha256": "57e4f78f8bc689b56c6b110bb389e4b26a1b1243791c4d18ba5ad0e0a12afaf5",
+      "dependencies": [
+        "GoLeftSums",
+        "Liabilities"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "15c0d2c9daae012378942e9351d46dc680baf4473fe46a0d0764b706333a6b7b",
+      "olean_sha256": "eb7c719fd0c136dd1c3ed335b510cc626ca40af75b600357c972514cd5571424",
+      "seconds": 13.68,
+      "source_sha256": "5b889467dfa7aaeb9f51e8bcdfe48c1c04e00a4a179e19fdc38ff97753170cfc",
+      "warnings": []
+    },
+    "ReserveExit": {
+      "closure_sha256": "fdaee5860ebb6d0e844ec69a911c57794a6b260be5f9aabcf98729495299be5f",
+      "dependencies": [
+        "Reserve"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1d5582fa1865118f559091178ef8e1d1b125d0caad99204e8daddd57d5b2f3ca",
+      "olean_sha256": "af7b0686e7e8ef5137ddbc76f5d6482ae06e2135cd5a6cbe6664b9f04afa70a6",
+      "seconds": 25.47,
+      "source_sha256": "ca2f9e2a63bdf3a2ffab3e7d60e1b188db189cafd31c645c871fcc4dae5a201b",
+      "warnings": []
+    },
+    "ReserveTable": {
+      "closure_sha256": "c414feaef0ce2253056fc1a3e7941d1d1bbe4d3c4875596222b261b2b4d7134b",
+      "dependencies": [
+        "Reserve"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "eff0d6a9393114d8e74c2a7c9d011f1fab088b8800f5ff0cbecc210e15a35e98",
+      "olean_sha256": "bb2c1d138259ed2c8044aac8f46228011b523416868ebee8532adce0ef63bd8d",
+      "seconds": 12.93,
+      "source_sha256": "7634a3320d6d288d3e0c83a0cf760fc0093d5ebdb635adc7f6ea71d67e63ede9",
+      "warnings": []
+    },
+    "ResidueGrid": {
+      "closure_sha256": "1f975c9c9d656e611a67246fb984e80d3c1052c3b275af6b8ffeccf49d70f4d3",
+      "dependencies": [
+        "CompileTrim"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "00e8b8778b35f1c9010975af9f17dc9203b07dea280f12d8b73c11fdf145f668",
+      "olean_sha256": "b94f8276ff8a6645d9cb4320801a1db6a3dc0ef30c034f6090d3e9e507cfbc63",
+      "seconds": 8.92,
+      "source_sha256": "0b30c9c8ab10ed3f5cd189df8cad7f885eb85dc3720cc5ac848e793c3d49398d",
+      "warnings": []
+    },
+    "ResidueLift": {
+      "closure_sha256": "28a741ba624ec224d94dadc25ad93d4042e4cb84af4667bc13864eb2428e7f37",
+      "dependencies": [
+        "Main",
+        "Target"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "dbc888a19bdbf9b78f10cf7ebac334b118e784b22cb7e53f9ff8bd67aec4a843",
+      "olean_sha256": "6154839ee09ccf4ab3aebe8f61e29b95f25ab9c94152fd4b1aa2d5b96db4a320",
+      "seconds": 8.57,
+      "source_sha256": "77c4a6eaf013aea9c0165a606897c55a2ef20f676c4bd794dd1ae6a22e54c8b3",
+      "warnings": []
+    },
+    "ResidueMass": {
+      "closure_sha256": "6fbce9278c6d38679ad2edc50439f581842b1144f18004921c5816732851b0bd",
+      "dependencies": [
+        "PhysicalTarget",
+        "ResidueLift",
+        "SelfridgeBlocks"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4698e2ced1b399e524bfe7beafaec2d694def47c4fdad1a188bb0a542ddf5f7e",
+      "olean_sha256": "0f92e704c93482f5e108945d9f6c184c1db3f56554fd63a0f8768f6b69c233af",
+      "seconds": 8.68,
+      "source_sha256": "c34370d471ee3c22a16971107eaef87759cfe16270801f6f4834f051c4ecac02",
+      "warnings": []
+    },
+    "ResidueProgram": {
+      "closure_sha256": "360b8e7d08c4f747a2f9f959edee13fc7b2d8bc25571a081b0d39865eb0672c2",
+      "dependencies": [
+        "ResidueQueries",
+        "SelfridgeVerified"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "bed4e333227ad2b8b1ca32ecd37f61679e79e09d2db722659dd425990cd7d9ca",
+      "olean_sha256": "3f542615fe7706f2f0693c176b7a44d423681c0f51b43c420bef2e8f3609b161",
+      "seconds": 8.37,
+      "source_sha256": "24279823ed42101747c7bdbfbd2b27d781dbdba789f8259357cfe2c7106817be",
+      "warnings": []
+    },
+    "ResidueQueries": {
+      "closure_sha256": "7b0b00cb569a2cdb1a6b62071ff58b7fed619954ac0f32dedf4411ef8af358ab",
+      "dependencies": [
+        "CompileTrim",
+        "ResidueMass"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f3b750d01e82cf5b936da4f82cedb92c9c2228aa035382f9e97aa5e03a4cba9a",
+      "olean_sha256": "f1980e4778eed9c9abd359c3f2e6160dbd5ca2db2e6fd175480e7ec8815403ab",
+      "seconds": 8.54,
+      "source_sha256": "531c1b659a8780b9c515e52f53c381972effcc3fc9dc5cec798ed68646ab479b",
+      "warnings": []
+    },
+    "ResidueTable": {
+      "closure_sha256": "8c1e80bd1f0239bb5e80191c4c25560777adb12a1947d687a166f02da5138e0d",
+      "dependencies": [
+        "ResidueProgram"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "a905d7374d58f19f9ab8e077be447511cebf471a2015281dc06d63ae29a69559",
+      "olean_sha256": "74363a2c9f10ba84a78a7ae4f02225be48e85b4b72d6f468a6a4a1727babb985",
+      "seconds": 8.22,
+      "source_sha256": "caf1a2cdfcb5f1e34b978565ce58537c625077cf033a6c0ab1757fc9134abc4e",
+      "warnings": []
+    },
+    "RootMeasured": {
+      "closure_sha256": "0376b89d386827d308eb1a565395dd07993d63c0faab648e8dda1767790f9dd0",
+      "dependencies": [
+        "RootRecords",
+        "SuffixCut"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6fb5b3beb89a1fe05ee7e42b129bb6e16c958c72c00143b37cacda0c7a743022",
+      "olean_sha256": "44853ef1b8d2ad8f376ce24f6b3f71d0cd8a1e7da96ee6d408bf79a5db3b0644",
+      "seconds": 8.99,
+      "source_sha256": "aca4d1795003ca74df5c09d34965e98a9ac6e0f7ad005df8e60092e3c58bb4af",
+      "warnings": []
+    },
+    "RootRecords": {
+      "closure_sha256": "63d41c155a2a29e9544fddcc6479eda7cf4c2226ba783e644cb383c8f35d2804",
+      "dependencies": [
+        "InsertRecord"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "34b19b55baf75c418e44dc17eb35eb0535e5d9a16892f1a596629df4160e79ad",
+      "olean_sha256": "72044c023d725b0a19c12ec643789dc3ea7138fed78fd3a10642925a1dda0391",
+      "seconds": 8.04,
+      "source_sha256": "f8ece2cdd1a4f032835592f803736f3246e9e98df11a425a7d872cb34e7e7f9f",
+      "warnings": []
+    },
+    "Selfridge": {
+      "closure_sha256": "39a0d84912cf1f66ab545317bd5b80af5299d69ba5410a8da6f1bd3095c743ad",
+      "dependencies": [
+        "SelfridgeQueries"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c68bc022fcfa79946f2db0942720e76192b326c7f90daa2919b9dcd854474706",
+      "olean_sha256": "b9912bbc687957f2eafdd9a780913a616e51db2c828e3dafe77810051a92f4e7",
+      "seconds": 28.16,
+      "source_sha256": "1bd057557c9537f45cefe5f27126e2044b88fa8ea435d7b7b81dd309927850ee",
+      "warnings": []
+    },
+    "SelfridgeAlloc": {
+      "closure_sha256": "dfd3c3b40ce875e3d7fbb08702e43f04ac61c3ba496b259c3414ced5bc2fff66",
+      "dependencies": [
+        "Selfridge",
+        "SelfridgeGeometry"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5b11b6449156fa344f41084387d4a8e45564646c390c37ad7a305d522ebec590",
+      "olean_sha256": "950c5c9b9f82b5e431263d0d80434123b3cdacb6bb4c17341723dea76132773d",
+      "seconds": 28.36,
+      "source_sha256": "b14bf79db30d3d6e3dddb29b5f1f0344ab28a27cb845ec1817e420e7c2175521",
+      "warnings": []
+    },
+    "SelfridgeBlocks": {
+      "closure_sha256": "120bfb66a9bdba4c9777f4c992f288c6fe0e98411ae6439f48cff331cb1d7363",
+      "dependencies": [
+        "Target"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "889af12e9761acc35cf1bc1c31e7eb7a0dafb7f248599126646f31f9100fccc2",
+      "olean_sha256": "b8f0f9bdc557a7d4598d5b6e0b1f94d0b492fb1b2d7a3a18e6a0921486f620e8",
+      "seconds": 8.79,
+      "source_sha256": "eb9e62a0f8060b003ae6f6fa563b1cc0742f0ae611ef156410545a9fe40aa412",
+      "warnings": []
+    },
+    "SelfridgeChoiceProof": {
+      "closure_sha256": "141f5af3d1af5b60c7c88c16b4ed7a1a2990d76d0e95db9c47de633d01188927",
+      "dependencies": [
+        "Selfridge"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "de677e6f7f95360f829bc0db22defdac8d885a18f7c9a39b61397f23202332ad",
+      "olean_sha256": "2568af13ac31d491ae3991345cf68804194de1311ecb5e5afd5250179c8d2ec2",
+      "seconds": 21.62,
+      "source_sha256": "3e2814daea2abc083dc3df9fd82cca0c8b77129c81ffc3bfdc004f255a2bfbbc",
+      "warnings": []
+    },
+    "SelfridgeGeometry": {
+      "closure_sha256": "66fb4309b27f414a59c62cd79e4ef6d53a70528940e940fbd9ad02d852b5111b",
+      "dependencies": [
+        "Main",
+        "SelfridgeQueries"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f018cf1c8d73b904b3d5a3038553091a020756cc9b32cee3eb0382ce63f144c3",
+      "olean_sha256": "6d48044b2df1b6ba90eedd70f20fdd987c97dd6666862a1f5b8acc6183850bfb",
+      "seconds": 9.18,
+      "source_sha256": "4f134794c9d9ab01a92d7add0ed8a7a5f92d78db3d6ce5c67ff4346de47331b6",
+      "warnings": []
+    },
+    "SelfridgeLeaf": {
+      "closure_sha256": "a555c33e87a49fb47a4486fb1475d35cf2c85530eeb5004685aa7a6b32e9b886",
+      "dependencies": [
+        "SelfridgeBlocks",
+        "SelfridgeValues"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "780b9f8026d122af37fd892a876d89eb40a06940c2d16725228c34c9baf3ef15",
+      "olean_sha256": "6d177fc5e7fb8690932580e15d6bfd97240e3df03146ac439a0bfc98a8ebcaf4",
+      "seconds": 8.23,
+      "source_sha256": "c679edf1c000ea4b8a6a48698312633f2b647275861dc9b7bcbf878fd2c3d560",
+      "warnings": []
+    },
+    "SelfridgeQueries": {
+      "closure_sha256": "df62fa1af1096798c26b59ee0450df2f7843ba81e3fd7e610c1e565ba3906b59",
+      "dependencies": [
+        "SelfridgeBlocks"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "3b4a8413c61b8762ffa44d078278249a83db90cce417d343c533c498939397a6",
+      "olean_sha256": "c559dd7cb87ef833c11392fdc50f5c6febf0516842d8fcba6741418d27663f39",
+      "seconds": 8.91,
+      "source_sha256": "e75cd93de68cd036870fe94ec9387aadbb17ca253125f350224391f94e93c056",
+      "warnings": []
+    },
+    "SelfridgeScraps": {
+      "closure_sha256": "a9236b9278b2080793b85fc7e86733704e54de7afceadec5e00212a10a0bd660",
+      "dependencies": [
+        "Selfridge",
+        "SelfridgeGeometry",
+        "SelfridgeLeaf"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "028164aa2a302cea13cfdda2b1f58ab52644434b65c019059747446c5bf1145e",
+      "olean_sha256": "d4f715b09ff975b56a682561df976d472795bad6403808278762ed97fd6074b6",
+      "seconds": 8.89,
+      "source_sha256": "4a7d0d17a236302ab6d87f4210046761af90caffa03cf589985d9e6e55a7a126",
+      "warnings": []
+    },
+    "SelfridgeValues": {
+      "closure_sha256": "e60589ff4e3147f82ae6fed3469cb2115295f8e69537d14ce6f5f4fc6968dfd9",
+      "dependencies": [
+        "Main"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0b387884f22332d62bf146605ce4dfbf4d2761fc6593d9e4ee3199cd81f8d5cf",
+      "olean_sha256": "a7e7a4ff5b491c0a3b02f695323e9ce41a7ef49de4b35338b88bbd1012827e07",
+      "seconds": 8.41,
+      "source_sha256": "0aaf24e4a0ff754f5916838f4252e7c32c9e997bc84351000e8eab7c6f962d46",
+      "warnings": []
+    },
+    "SelfridgeVerified": {
+      "closure_sha256": "91f5571df206f64b2f088f39490ead2744e647b384c11d93a7eccaa86ff22ca0",
+      "dependencies": [
+        "SelfridgeAlloc",
+        "SelfridgeChoiceProof",
+        "SelfridgeScraps"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "fb7b50035a327ab8eb482f92fdae225756cdb6b1010dfff2f950de860b0afb9a",
+      "olean_sha256": "eaa6a5357f70de73e7abbe26a8c1e07cf98b33cf78f793cca12f8cad7f263df3",
+      "seconds": 8.52,
+      "source_sha256": "301bc3e69ecfcc461b453fc8f0be8558edaf9f99a44e6c90be23903a42d80c24",
+      "warnings": []
+    },
+    "SubCoreActual": {
+      "closure_sha256": "824ac1544f69c2d5c873e6bb640f3bc1011588ab2105e741db4d1017b4357618",
+      "dependencies": [
+        "SubCoreAdvance",
+        "SubCoreLoopStart"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "009d2191bfff17f652f364f71e87f9cbb77e521d9c09f6935bbb533d66da084e",
+      "olean_sha256": "6a2b6ef5076f3290a567acd3731b322ddec946af644f8e04a47852203024b9d2",
+      "seconds": 8.26,
+      "source_sha256": "684016006537f8a9290c78d8049bb390e6f815ad264e0e1b2248d9f1e5dcd3d6",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\SubCoreActual.lean:39:45: warning: This simp argument is unused:"
+      ]
+    },
+    "SubCoreAdmission": {
+      "closure_sha256": "77311779b4befce77601db631a3375844f58370f668f38a3bd6aab5b86c606f9",
+      "dependencies": [
+        "SubCoreRound"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "91a5e5091dae5d10435e87447cf18aa88dd68a9abdeb72b375d57bf80cde707c",
+      "olean_sha256": "d8b6faff00aceadee3eb7be2531787c6ac446511bdd5a582029daa89236f167b",
+      "seconds": 8.64,
+      "source_sha256": "7fea5fc63b99560cd3fccfaebbf2a00ff01256874ecf4d2396cb6240033bcc06",
+      "warnings": []
+    },
+    "SubCoreAdvance": {
+      "closure_sha256": "d8b0d553ed100ca13e10dcbe33c784179767b295b39379f2685474347dd02566",
+      "dependencies": [
+        "SubCoreLast",
+        "SubCoreTransfer"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "7ebf7e8b28dd09100f89370a812be6421e3e22b4e8dac343bdfb0567c90d2b62",
+      "olean_sha256": "a66614bf441fcf044073a4b58acc85ff446881cfbe67363e34c2c1009d515d83",
+      "seconds": 8.31,
+      "source_sha256": "5677f8eeffd26c4e6714a79ab59d245271b2a8b9529a447370ca4907a06ed262",
+      "warnings": []
+    },
+    "SubCoreBinding": {
+      "closure_sha256": "85563ba4ae0a167f3f9b8c0f95f109e0bae65d17b51a23644273a7264d0967c5",
+      "dependencies": [
+        "SubCoreSigned"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "148b2d17d86171fe8b3eed9fcc05ffef13fbb3d34fce344c33575845f8995122",
+      "olean_sha256": "1ae6f0a434b73cae4e37414cbeb8f9a3918e9436e31a49de497e5c8edebe1394",
+      "seconds": 8.15,
+      "source_sha256": "91f4008b476f23532c67c6dbbe29e324bc59936c24e6860b4de28854cd62d954",
+      "warnings": []
+    },
+    "SubCoreBudget": {
+      "closure_sha256": "021ce6a3e7882f489dcd62425ab983500516c08f4b9d18053398a420a99e41c4",
+      "dependencies": [
+        "SubCoreProgram"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "42b20a0371e1d1be844bb4ff9da024f5924712b53b14b540afb8300114a713bb",
+      "olean_sha256": "bd543e707622a8642a30e4194f36e3eb2a5b8fe9be5818d8daa0678286fbf01b",
+      "seconds": 48.84,
+      "source_sha256": "d7d0490548c2dc48113094bf24a3c12f7ba67848a55a333a375fb4f07fd79ad1",
+      "warnings": []
+    },
+    "SubCoreChanges": {
+      "closure_sha256": "45e7b8ad2d0f23b2f809c9e52ee17b41cde083ea3d32589eac6b7c10aa6ad0a6",
+      "dependencies": [
+        "SubCoreMachine"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1a67d3d4c65eefdf768fed5c0bf3498705b994b483b43ffa2b475694bec93633",
+      "olean_sha256": "cb951f246aebff048581c05993ac85a0b752f567f11e214d4bc1ecdbadd2fd4c",
+      "seconds": 8.24,
+      "source_sha256": "8281c69e05514c59d1e65eda3d6217945d06ba522331b37dea464c9807fdd92d",
+      "warnings": []
+    },
+    "SubCoreChild": {
+      "closure_sha256": "57dca53106b437168353cc0c2d987fd3218897b83450bc55355cf750f73ebe5c",
+      "dependencies": [
+        "SubCoreLoop"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5a24f916401defc9a383a1c673fe29722020e1481744a21bbc3b6ef470af18ab",
+      "olean_sha256": "d2de8e4d67b25b5ea8aaa4d6b47d0477912015fb4caa690c11079d6d19179fc2",
+      "seconds": 8.45,
+      "source_sha256": "6a9c5fbb4033dc9c573697dc609828f5e56a7d04cd4b8fd5db681d18b8e6c577",
+      "warnings": []
+    },
+    "SubCoreConfig": {
+      "closure_sha256": "468da649094a441c6ba50cd4539e2a4c71d2e556444a3a5e7941b40002209917",
+      "dependencies": [
+        "SubCoreAdmission"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "691c0242cf6ee83026c2c9b4295389a5f9521c55117fb8604747fde860ac6c28",
+      "olean_sha256": "f4c6058fedbb191055ed7e9d3b315e32fc785131d373046beb9d850153d91441",
+      "seconds": 8.35,
+      "source_sha256": "011d73603476da83a4ac2e19a26346f60c9583a8f604d87dae484ceca9938db6",
+      "warnings": []
+    },
+    "SubCoreContinuation": {
+      "closure_sha256": "809bac12704e1c22bd1264831c4234b8742b14efe1a113535ceb313b26539a4d",
+      "dependencies": [
+        "OperationalCost",
+        "QueryContinuation"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0f9cb032608812b411b73b1b5c7616294f3898cee4c1d8461cccc0eee8c2726a",
+      "olean_sha256": "d44f3a7c7dbb1d41034068be9cf9812569150b72145548b8776989c19b4ffdb7",
+      "seconds": 12.59,
+      "source_sha256": "d2fcd36d06452f73d8b1a3e37923fe616a7b9bc1565b9a21533df6564e708d8b",
+      "warnings": []
+    },
+    "SubCoreEntry": {
+      "closure_sha256": "f34d789f9706ce68e0a67f60cfbded4cbf3678ee99d7aa2eef0c55c0c831ac4f",
+      "dependencies": [
+        "SubCoreChanges",
+        "SubCoreGood",
+        "SubCorePhysical"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ccf9e94c27a54965d3d804c1d224cd8cfb6274f7d1603089f10997ae6a97b8dd",
+      "olean_sha256": "4300e05c2eb2a1ea8963ff203f6f34311a40aa500a312e3089695b56fdb5e14d",
+      "seconds": 8.31,
+      "source_sha256": "4131f2949e536f9012b3c92f6708505eeb00b98d0268e5edee6a8c604b0c5f73",
+      "warnings": []
+    },
+    "SubCoreExpand": {
+      "closure_sha256": "94632e756258ca025ac5d4a650e295bbef314aa57054082de238cd423314495f",
+      "dependencies": [
+        "Alternating",
+        "SubCorePositions"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0905802edf05dca558711d9ea220f56e461bb5a321bef3bb4dffffb5629a59be",
+      "olean_sha256": "2cd5316ea5c9b14cb48313cb84cdeb7c7976d7a8eeac222a68cca58cd7a0e700",
+      "seconds": 22.26,
+      "source_sha256": "f768c09c31d4a12f4e7c9d1434520985ecc0362a5665f32ebb7d3b4039c0c3d3",
+      "warnings": []
+    },
+    "SubCoreFinish": {
+      "closure_sha256": "155d4e8c65f0506911ec7974962c6a10dd996bf18dbf70fcb78e77bb998a3111",
+      "dependencies": [
+        "SubCorePrices"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9afe0f999ae248128c7d99ae139b78b89ce54b3254c8fc4b9b05136e9ba3b5eb",
+      "olean_sha256": "af7365b1bdf7f454c503ea0b1206fe82c055c32f0c590760edea830320d5f72f",
+      "seconds": 8.45,
+      "source_sha256": "eb43aaeadc1b4fc553cbe4df38d53c207a71bec1c16eabafaae4bbbefc6964bc",
+      "warnings": []
+    },
+    "SubCoreFirst": {
+      "closure_sha256": "c5a32cc98ae96160a400e5a8f96a69f1058f5a3e9fab5b912cd0181875bb3ec5",
+      "dependencies": [
+        "SubCoreChanges",
+        "SubCoreScan"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ed7562bd225929a68dd4e7021a65914d5787fe8127e229c9809251aec23dc0a8",
+      "olean_sha256": "6223cdab6286b98e5f9948da1ea9b499abfd943d50a8dd47e978d9ddd5b6e851",
+      "seconds": 8.28,
+      "source_sha256": "bdaea7c46b1684be6901a843d40f061d5a3a381af7ccb52a6b5e5c3a60ffdb7b",
+      "warnings": []
+    },
+    "SubCoreGood": {
+      "closure_sha256": "e3b28c6ee47d6898e2b848ebd694e60727ee1ccdc2189c27b704dbbf913367fa",
+      "dependencies": [
+        "SubCoreMachine"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b2de4c4c69638c15a9fa12dd1b855f2a04e15e9e1f0f84599fdd8aef8cb7cf2c",
+      "olean_sha256": "cc764845ba91353f4aaf128c2a7c334fdc63d6d147050d56ca11e56fe5347659",
+      "seconds": 8.32,
+      "source_sha256": "a93ab8ce234fc0cb0c1ba6134efc077dbf9714beb6493ab3c90a9bc3152fe1c0",
+      "warnings": []
+    },
+    "SubCoreGuard": {
+      "closure_sha256": "9133ad22952e2e699c9480063bbf4e06331a7a440907031ba3f346f2504bd6bf",
+      "dependencies": [
+        "SubCoreBinding",
+        "SubCoreConfig",
+        "SubCoreMargins",
+        "SubCoreRoster"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "ac47303609b559628753659c89e86095d80cbdc951334f1b4145410a6ea68345",
+      "olean_sha256": "6eb21657550b2b4d24213ab065b08c3978cf2ee4cd1977c52e28a317b2250ead",
+      "seconds": 8.41,
+      "source_sha256": "c018a96adb28ffb6614f42216305d6e0197b9abb3f0020f96e1ab552732df01c",
+      "warnings": []
+    },
+    "SubCoreLast": {
+      "closure_sha256": "ecbb6457fc63441a74caa5cbc82eb9d9ccb82e93022f421f398ab3dd3e5a8a6c",
+      "dependencies": [
+        "SubCoreChild"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6783fa35aad0aa8fe6d6096b3aca1049c3f6b6922a025332427a42dfe967f571",
+      "olean_sha256": "31ffea6c9a1180e76e18396868a64d847640a60981e2503a8330016bbbfc0cd2",
+      "seconds": 8.4,
+      "source_sha256": "7039da6a0c1c0983ba1fc9eb1ae9ffcfdd4774b4cffd50eeefa535edab7eed29",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\SubCoreLast.lean:81:6: warning: try 'simp' instead of 'simpa'"
+      ]
+    },
+    "SubCoreLoop": {
+      "closure_sha256": "13eedb44789125ff50e3779a1afe501c1cbe478c2c7b34b8cf934cde8a852790",
+      "dependencies": [
+        "SubCoreProgress"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "70efe8c48ee201d662fc3c5da5aee7b3842157defe4c0b906a51823be5d1de11",
+      "olean_sha256": "10d1377b1b257c3c26017a268975334cfb77db5f351c2e4691189824d96bdc9b",
+      "seconds": 8.77,
+      "source_sha256": "6ea70a0bd6c6734198c3241e8a3c7bd22687a46d44f543bfe917e958981e4f61",
+      "warnings": []
+    },
+    "SubCoreLoopStart": {
+      "closure_sha256": "e9503fedd1782afc29f2cfa475e7f9d04f9eed6976096d0e2d8f942dd354baa2",
+      "dependencies": [
+        "SubCoreStageShape"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d3114199742accf07bc4136ed824c890d21428468315edc04aca49007591eed0",
+      "olean_sha256": "9003c269933dbcf329544069e34ec40a1908fa6265982d0e8a60e809542d2b8e",
+      "seconds": 8.37,
+      "source_sha256": "5490ada083c407165ad6fdb398aeaed4ad591abbffdbbdbf67321d04e25ee736",
+      "warnings": []
+    },
+    "SubCoreMachine": {
+      "closure_sha256": "5c7fe520727088036116232db21bac62783f931d05d6aaddff00c5554d89e6b6",
+      "dependencies": [
+        "ContestQuery",
+        "LiveMarks"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "9b21050e0a663fd7400f283b5eee977b45bc3aced786ed2ff9e01abf4165266b",
+      "olean_sha256": "cf068e9cdeb2072020faca4c1fd7b08f34dc2fa2b4acf4a96fbc362213c475a3",
+      "seconds": 23.15,
+      "source_sha256": "d3ccf0d0f2ac497475508612e2932058bc71f4a5499549647fbd52784b41c225",
+      "warnings": []
+    },
+    "SubCoreMargins": {
+      "closure_sha256": "fd63a9962b7884d1cd9f13d38f73458d1383bd80800c4a6820b37d640cae6165",
+      "dependencies": [
+        "SubCoreExpand"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "cfcc63658d35d5181be540a77c166f74ba327cd622e5fd2c5bd5aac84b6cc864",
+      "olean_sha256": "33d05783dca1b5dd78a7801ae99b9a81df02bc5a79014fe5d332e25b75bab7f8",
+      "seconds": 8.19,
+      "source_sha256": "bc26e54e2ce85eae44ade83e6e3d15c01b79b777c5a328c7d12299096a8c6565",
+      "warnings": []
+    },
+    "SubCoreOutsider": {
+      "closure_sha256": "b1d0017c0fb8a87c59a3443d534eca48132a73a5b2fcd1be8e812f25d12d1cc4",
+      "dependencies": [
+        "SubCoreGuard"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "288bc61e5689d3a8cdbf801cbd306d25202697bcddbc010267d50b21fc51adf0",
+      "olean_sha256": "a17b2fe33b6660cb462d2a0c585442e3e7f64c3f773edaa13560b34fd91ceaea",
+      "seconds": 8.55,
+      "source_sha256": "051d5f1b72c26302a7250ccf1773b31079496870b0fda4fde2ea09b6451a37e7",
+      "warnings": []
+    },
+    "SubCorePhysical": {
+      "closure_sha256": "58feef47d4eb353bbd516e6831e87bcf4db7ebd4337330ffb2f41eef49988e24",
+      "dependencies": [
+        "MarkedGeometry",
+        "ResidueGrid",
+        "SubCoreProgram"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "c88b558a5f57f149c04db8a808e2bb97d04b05a83b5058e926e5b430f6fffae3",
+      "olean_sha256": "28f84200228d8c05937213b7918dd9c2a9968538187cbc368031aad807f26052",
+      "seconds": 48.26,
+      "source_sha256": "60bbdfa22c56a9637e21f05cc55aceefc3ba78da04a0cf869a9e509865a4bc2c",
+      "warnings": []
+    },
+    "SubCorePositions": {
+      "closure_sha256": "0dfce8d9a17a55acadf41f01310cff20ce8118d743b3bc719f916256ae23b2cc",
+      "dependencies": [
+        "SubCoreFirst"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "cae7ffc81be5e4b991c4632d478987f5baa78e2f80f4a5c04c1f4255a4243e14",
+      "olean_sha256": "0dc31cf890e82243997b401bafb8eea0a011a4df7b13c426979ca627ee12a3e8",
+      "seconds": 8.56,
+      "source_sha256": "da18117610fad5891ab023d3b08904099a27edff7f491339c19a9d2b46480aa2",
+      "warnings": []
+    },
+    "SubCorePrices": {
+      "closure_sha256": "bce1b11342eddbc06097624d7dc6c7a6ad0b69de7015208fd09af73857b6dff0",
+      "dependencies": [
+        "SubCoreOutsider"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "760c72a6573c428aa02c03842e5238d9959dba94fa4984ada26f0227eb178517",
+      "olean_sha256": "4ca84c1329f1b3ce33aeddb30004fb5a8cd4ded09019e4d2c2a5185ed20ba240",
+      "seconds": 8.5,
+      "source_sha256": "14faeed0d96cde85cbc80efa20f4ff404a97067f973d9d7014c7499ac0921af1",
+      "warnings": []
+    },
+    "SubCoreProgram": {
+      "closure_sha256": "919764fa24bef68cfeb9ab8e63e0cbc74ea4d4bb20ab963a21b911a86178bc76",
+      "dependencies": [
+        "RootMeasured",
+        "SubCoreMachine"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "2adf85c224a43a70a467ca695e43579e22c2fe169a9fd909a8ec8f7071cf0f4d",
+      "olean_sha256": "c7b4cfc36067cfd94b0ad9694ac5ccd4c44d627403a077da930820fce01964b1",
+      "seconds": 8.33,
+      "source_sha256": "bfd1dadbd557f32ec790b25a15e2c05bedb6552b658f04a965ea3dc9d1d1e0c1",
+      "warnings": []
+    },
+    "SubCoreProgress": {
+      "closure_sha256": "6995bd51e6502f1d91653c9b5bb4bccffc0f39e22ef19c261e69b6ef0284b885",
+      "dependencies": [
+        "SubCoreFinish",
+        "SubCoreSemantics"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "b8984cb4f762191714106e5211d7488890349c0348e6507fc4a4166d92071d18",
+      "olean_sha256": "1afd9e4899c7773f6e798d93fedb9d685caf145568ffeffa7b8fa4965151e7a0",
+      "seconds": 8.19,
+      "source_sha256": "9b6093bc6f139b27bc4d50efc98f2f6b21284235bce8c6e258a90f8d4d046e18",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\SubCoreProgress.lean:33:33: warning: This simp argument is unused:"
+      ]
+    },
+    "SubCoreRoster": {
+      "closure_sha256": "7f518654bf6f73fc42fdbabfb9553a5083ea4962c3af69f3d8489598458c1171",
+      "dependencies": [
+        "SubCoreSigned"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1299f06cef62d4128c4c0025febf4e43eb185da2d06cdaa369258bd091d3d351",
+      "olean_sha256": "5a92fe9107fac4d5187a4b2488080285bbd1710cc3beffca83967992041151fc",
+      "seconds": 8.16,
+      "source_sha256": "b0b2d1681d190f6d4777a099d658113a4ca2509d1635acf6f9c4c8d5e9a41afd",
+      "warnings": []
+    },
+    "SubCoreRound": {
+      "closure_sha256": "b653a8e857f7f60c04fea7ec3406685fb799cbc99baf375639634a5bae7d9e86",
+      "dependencies": [
+        "SubCoreEntry",
+        "SubCoreExpand",
+        "SubCoreSigned"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0c1d8c73ae8bc1af7431daa517212aa5acbae539469f6a8cfc19d74df5873faa",
+      "olean_sha256": "a8950bc151b38d91c6a059664643e87048d47bb787a66a2e22708e1bc235b6b9",
+      "seconds": 8.32,
+      "source_sha256": "f30ad27dcf6b21edcc2695cb69b9fb17898b669e10fd019f0620968d1b3eb1ca",
+      "warnings": []
+    },
+    "SubCoreScan": {
+      "closure_sha256": "fcff2d1059b7cf61a73f5b40e211e75fd7a56394f245adfc282e60996a331585",
+      "dependencies": [
+        "SubCoreGood"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "76cedbf3144b743f57fd8dbb2b5e44185a844efc51328e7277c2535a1c7ddb98",
+      "olean_sha256": "de774ca935b944261b9365e43484cb0dda1dfb19ab6aff4c6a8d99e7f14a173b",
+      "seconds": 27.64,
+      "source_sha256": "d137c7c9e0d87515618bdee50a7449f58f00e7ef2595c42dda9c4b2333422ba3",
+      "warnings": []
+    },
+    "SubCoreSemantics": {
+      "closure_sha256": "4549f9f9ae742842f4832670305900115b459d5a683acfc924ac7f3cc1ddeebf",
+      "dependencies": [
+        "SubCoreBudget"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "4cdfae4cedbbafd83d80e4e3e3424b1489ea2e0655bd23a341f6a22b4b976f79",
+      "olean_sha256": "5e29f6db1272bde2f5e2b3e01d9bf120109dd91b9fc64f7838c2f8f9717929be",
+      "seconds": 8.29,
+      "source_sha256": "90ffeea12cc38462c1ce116c4fd205c66dc31d1a2e1ec1486cd56f62168c5e27",
+      "warnings": []
+    },
+    "SubCoreSigned": {
+      "closure_sha256": "3f392b4f63160516665047e97cd640e6320c7ced57edc260c87c7233271d77f5",
+      "dependencies": [
+        "SubCoreChanges",
+        "SubCoreFirst"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "31c81c80a2d04f5a1f85875789b8b26f35816503be67308157ad38c3689f00c6",
+      "olean_sha256": "7933c588be2c30597fbab2aec8297b8840066faa87f62d3f017508b76e34db5c",
+      "seconds": 8.73,
+      "source_sha256": "9f51f0b507c95dbd6f64a12a248fabb8c1e60048e06fbeaa5d73e91875b8efcb",
+      "warnings": []
+    },
+    "SubCoreStageShape": {
+      "closure_sha256": "7f85548f7957ecdcfe50ccea2f3b1f03075988a563a59374bb57e16c016a1494",
+      "dependencies": [
+        "SubCoreLoop"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "bebb2282810e6c20eefd21d48202a1434c3ec1a314580da6e93f5fbf1d4635f2",
+      "olean_sha256": "a9ab0f16b680bab7bb6471d10838104d29cebb29781f0ddc33d9ce91f02bb6a4",
+      "seconds": 8.5,
+      "source_sha256": "e315bed50eed853826ba7ea686753fb81facbfdb2f10d0ac4e319aacf202d08a",
+      "warnings": []
+    },
+    "SubCoreTransfer": {
+      "closure_sha256": "58568709a4bcd417cd138e7bf2f6b54b3ac627eb35321b571da33bbe99f4c6fd",
+      "dependencies": [
+        "SubCoreSemantics"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "f9685e3773cc0319ec793fe622e6de9a85cba5aadb758fab071c3a75283cdc10",
+      "olean_sha256": "ef4017719ae032bb540c64d5b7f4858e5d6d976c0e624ff0c82f27cc5fbaa44f",
+      "seconds": 29.23,
+      "source_sha256": "47f1daea8ac5307cc686ffa1d8d8084d23ed48baa330d64891d808a0dbc4d7ef",
+      "warnings": []
+    },
+    "SuffixCut": {
+      "closure_sha256": "ed1a69cb6089d4209df58de210a4efe4f03ff805bde026c7700ce89a4a13f71c",
+      "dependencies": [
+        "CompileTrim"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1603f638f61cceba17c8156b961927b5e39916d6cc03eb11caecb0bc07599131",
+      "olean_sha256": "8673bd5cd8cb2e028e18513d74039bde395fe6b30777081c4192ae69f85a0b23",
+      "seconds": 8.87,
+      "source_sha256": "7b67524e3d4d59defe2743fa51f1167aece66a2263e079115fd02d54f82b7f1d",
+      "warnings": []
+    },
+    "Target": {
+      "closure_sha256": "ef8d624a9a0a2435b2ec5d42ac35bc92ebf4c3a5c430d0f12c63399dde0b4855",
+      "dependencies": [
+        "Atomless"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "39b71323e3dcd235d5c0fc0594a74cc41039bfde7e4e8b3fa61fab82737d95fe",
+      "olean_sha256": "9cef31c898f3baccfdc0195137a36ce3fcb20dcf6a283dcd1044aed2607499fe",
+      "seconds": 13.61,
+      "source_sha256": "d5bd968da661178f75567b32317142926e8929b125821e8fa62daf124b49509b",
+      "warnings": []
+    },
+    "Trimming": {
+      "closure_sha256": "654c368eb17a67c2ab57e03974bc1cfc7acc1aa224522264f9e3fee10232ca55",
+      "dependencies": [],
+      "exit_code": 0,
+      "ilean_sha256": "3347ecc278449656608cd131e297dbc68800210213be1905a99e38f198051297",
+      "olean_sha256": "c7f296f2b912ee9f5cb7799c5a6f2956dcca33bea3870a41e15607b00a5f70c4",
+      "seconds": 8.09,
+      "source_sha256": "ac9b37b00e2a445b989f3b2202d4c0c1860a29291643139016d12ee3fa6e57ef",
+      "warnings": []
+    },
+    "WitnessComplete": {
+      "closure_sha256": "8bdbfcecc4732cf5f45df3dac0a6f53913e12b0c8fc2d656fc871f9be23008a1",
+      "dependencies": [
+        "ConnectedProtocol",
+        "WitnessMeasures",
+        "WitnessPreference"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "75acc5f40366b72b0dbe0897c5b998bca3ac58d6dbef2422051b9876a966cf23",
+      "olean_sha256": "37d6caea886f798bc7648f9a7bab23035fe3472b268315602afc92d2f037fc15",
+      "seconds": 13.18,
+      "source_sha256": "120c21ff1e2ca9afc5abb182bf45e6e7608cb8dde7d796ff311adeab6b003924",
+      "warnings": []
+    },
+    "WitnessMarkingRow": {
+      "closure_sha256": "7905796ee5f050b97e130328315f3e1f03368683381f62636f0f3411d882b960",
+      "dependencies": [
+        "WitnessQueryCost"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "5416834f8871b5e1e8f0897556d597ca56aaa2e7f52a1d426a8cd53c1ce6c0d3",
+      "olean_sha256": "6490c72d0d0176fa68fe5c415d4e54a142961d5c939b451683280493c8bdba5c",
+      "seconds": 8.21,
+      "source_sha256": "dffb174d13996144f9429b30bb0bb8e524c99bc2ff99131b551dde19f2a551ce",
+      "warnings": []
+    },
+    "WitnessMeasures": {
+      "closure_sha256": "266c44f1dab00179349a9dafd4ca1c20578bc68a8e53b6bb76001e446bb7323f",
+      "dependencies": [
+        "WitnessPopulation"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "1d1f062f3501a6f8fd91c7fc2f7cc154262dcdc995a3655d5f769f1919927b07",
+      "olean_sha256": "f64745422fb71604f4fd49fd54b180f92294db3e5c155e13cb9360b46e5efebc",
+      "seconds": 13.0,
+      "source_sha256": "f37cd9c322634dd87d15adbc351c8daf64a86e3c13fb6de6eea2a74d5c9f1941",
+      "warnings": []
+    },
+    "WitnessOpening": {
+      "closure_sha256": "63c8bb4a7a9758d58121a71a1ad3154ca7228d87d3229954f859cce3b540c8af",
+      "dependencies": [
+        "SubCorePrices",
+        "WitnessMarkingRow"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "0ae9b05793aec67fc2905ad285f7bc6d2c444c9dced78fadd5b1def6b0096a3f",
+      "olean_sha256": "5a7f91e616778f7d08216c8c6b9430cc3a729f9884a692c5a3ad462548cf73d4",
+      "seconds": 8.38,
+      "source_sha256": "293c05179723be56096c8536cd87bdafcec6121631249e2c1d8ee0424cb94244",
+      "warnings": []
+    },
+    "WitnessPopulation": {
+      "closure_sha256": "0a306d897df41bbdea43ce18deb789326c5f0b8c9e2eec437f249f82dcef766d",
+      "dependencies": [
+        "RelativeCore"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "6aa482c99084642553b754812ed819746096c683ad9cb1c6a12fff994d7ecefd",
+      "olean_sha256": "21435750ff052afdbb5cedc84fde882c4d326ef8f8a672b802fff8b6523b2293",
+      "seconds": 12.34,
+      "source_sha256": "c023fa513dea34b3170c1bfa929e1fbdf44a2139a817e1a68c1b210e541fcfd0",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\WitnessPopulation.lean:57:15: warning: This simp argument is unused:",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\WitnessPopulation.lean:60:18: warning: unused variable `pos`"
+      ]
+    },
+    "WitnessPreference": {
+      "closure_sha256": "ef39c5e4a44f1ca8f709289dbbb18ff8823d6b36c0c700f2c55b88227a7a568b",
+      "dependencies": [
+        "WitnessOpening",
+        "WitnessPopulation"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d3efa4beafed68f4504c308b768e4918aedafd615f6f32f3f8a15e6d050fc998",
+      "olean_sha256": "57aa188a795012a1c3c02344b22d05556e599d7f21d83a3ce696d9b65e1cb23d",
+      "seconds": 12.86,
+      "source_sha256": "aca972b78df36bb79312d116431ee80860a9aeb97b6636b3f310c73b977943d2",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\WitnessPreference.lean:14:87: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\WitnessPreference.lean:98:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+      ]
+    },
+    "WitnessQueryCost": {
+      "closure_sha256": "efe6b41579be1f67f1d20c755a9d27f166b1f145a1c17ce2a9f1b3f7a1a95f55",
+      "dependencies": [
+        "RelativeCosts"
+      ],
+      "exit_code": 0,
+      "ilean_sha256": "d31994e36b73d73f759456341d1aa940684e6f3074da1f4889d82d5bac258a8c",
+      "olean_sha256": "c234548c4a9da5d8078521208a80390a6b69afdbfed8dbfd86dc7610fa0538a5",
+      "seconds": 8.9,
+      "source_sha256": "7a152d191c90d871405895659a9030073990ca46e81dd49e7f874cf14480e29e",
+      "warnings": [
+        "C:\\Users\\User\\Documents\\Codex\\scratch\\aziz-mackenzie-v13-audit-20261130\\release-replay\\package\\WitnessQueryCost.lean:10:4: warning: unused variable `q`"
+      ]
+    }
+  },
+  "result": "passed",
+  "roots": [
+    "AbsolutePartial",
+    "Alternating",
+    "BoundedCake",
+    "Complexity",
+    "ConnectedFinalAudit",
+    "CoreAudit",
+    "Discrepancy",
+    "DiscrepancyHeight",
+    "FourCompactBase",
+    "FourWitness",
+    "GoLeftFinal",
+    "GoLeftStock",
+    "GoLeftTrace",
+    "Graph",
+    "Isomorphic",
+    "LiveMarks",
+    "MainBounds",
+    "MainCompactBudget",
+    "MainCoreChecked",
+    "MainFinalSweep",
+    "MainPrefixTree",
+    "MainScheduleProof",
+    "MainSweep",
+    "Obstructions",
+    "OperationalSharp",
+    "Ownership",
+    "PaperCounting",
+    "PhysicalTarget",
+    "Proportional",
+    "RelativeConnected",
+    "RelativeSweep",
+    "ReserveExit",
+    "SelfridgeVerified",
+    "Trimming"
+  ],
+  "source_sha256": {
+    "AMVerification.lean": "cfacc87a01b63c30b895687fef15e44fdb5390e2b4a45b8ad6a87df20764d094",
+    "AbsolutePartial.lean": "4561b1da5480c9d104405470f8b9d53fe84f544ea7d2f7f5c711831d70a13bb8",
+    "Alternating.lean": "d9fc0eabf8da6db58514871a86bb00d74b79e8bf1a64600011f0c1293bb21e55",
+    "Atomless.lean": "4d644f639f0163ce952ec3cdea1c7fa9fafb829b3948d13c8672bd548067a7e6",
+    "Audit.lean": "d31354f29ee7498fe2d40e029731d4c7ce5435013eb861fce918fd9c9d7b5421",
+    "BoundedCake.lean": "b10e151ec7572af8ce3645bd3954bb8bf3d02606acb1e557b628be10e674d431",
+    "ChildExits.lean": "87614eaf0f10a1a684f20b10757ba638ad39aae2f35ce3453220d354d49e69d4",
+    "ChildGroups.lean": "3b846723477cf260a2628a3bcca1ee8ee9a056de643aa49496c4ae79166778a4",
+    "ChildHoldings.lean": "0864c7bc8d5ec1a8f4260b441252d7ff5cc3ac2beb987605660b240994ca94a3",
+    "CompileTrim.lean": "993484fa53e1c69c5a5d2545607ae099cd1bf921fc592d832195fdeb2e708b49",
+    "Complexity.lean": "3924be15aeac31e6c93cd7f62c4485d0e411ac108fbd0db1710cb922e8fd7ae6",
+    "Connected.lean": "666739b48f3706ac43328da06b084c899938f5e93555a6262ff270da5bd2c52a",
+    "ConnectedBudget.lean": "823ca28784d7bdf067dcb92f673e0ac9c01c4607643493a113ca0bd79f66df1e",
+    "ConnectedCuts.lean": "34836e56abea257f3fd4b0a97481a051e216291b0c00b7ec5b66d8d22656747c",
+    "ConnectedDriver.lean": "baa7726f3a7397e353635e798477a9648f51675f2b07775665aa1629e5b185dc",
+    "ConnectedFinalAudit.lean": "8baa2461a4a4caeca994b5ee15c77ab49eec41832404bda6a8e9647417f03bd3",
+    "ConnectedGapOrder.lean": "0c9620ee3cc8e3782108a485431e29a2ff65ba58d1d44a09ae2ea2c6e69174ab",
+    "ConnectedGaps.lean": "a45d1616b44ef9a19ba477d6878f61c989275d1c4540e03043214fedd531cdc1",
+    "ConnectedHoldings.lean": "e4976c0a0548353a984161bb1ea4c2e4abdd12a419ee1a1624b96936fc8bd0a4",
+    "ConnectedLengths.lean": "797331db5a3fbfbdc80a1e3176f62c67d600846f02052ba0c421b28c4d32c6e0",
+    "ConnectedOffer.lean": "01af65a480b1e1a6bd0fff42a9df44a0757a2cbdc2709d72094313fa6714239c",
+    "ConnectedOffers.lean": "2050c3ed9f9d885082ac6a873a09c26f786c6f31cccb59150cc6a36f8fa4053e",
+    "ConnectedPacking.lean": "567ea4a23aef75f334fc44ac031e97f4877c108e69b1f72b9a8547eaa8be237f",
+    "ConnectedPost.lean": "e63d3d6ad629046c342ead37ba3dc09a2d31756251f55e8497432cd1b2577132",
+    "ConnectedProtocol.lean": "587d878567a2d072d55faeb2d231d75e60813804a12d4774a4f3a98797de12f3",
+    "ConnectedRound.lean": "c12594e03f6e7374b7c0d8b903b88372593af197331176370d4a3287b348ffbd",
+    "ConnectedScale.lean": "4ba77374e6aa23c1140d5d2a33bb40f780446177ea1933c2b44735941ea5ad39",
+    "ConnectedSupply.lean": "ca948dd36ffc00bcd081cc3d5f2a1f2e06eca326ff9c28447d9243f282bfd738",
+    "ConnectedSurvey.lean": "5423991f07a097e17dbbeb71abeb0f830f6df2bb276bdce43464fef637ede0ac",
+    "ContestBatch.lean": "ff90a1637813538c4443319cbe3963c684279213aa0183d13a8f117316d939de",
+    "ContestQuery.lean": "d1ddb1f3eea13ec7a02514fd6ba9d29ac81bed01c9fba9d96d86cba38be2dada",
+    "CoreAssignment.lean": "8419907b24bf3aaf0a66f7b1a99628398d563d54236979d611021cb38eafeef9",
+    "CoreAudit.lean": "2be96d06f06064fd9fc358ce194bf85a650946ca239b3ae333b4d740829b1c1f",
+    "CoreBounded.lean": "9e5c186634eb12c2d1e1c0951669d6e0bbf171582266d7afffe0f4841340de9c",
+    "CoreDistribution.lean": "c6c7924bd3c6bfd1e1d43d44c2aa72a6b2c94ce3a291f9bd0a77e32ea5aa3df9",
+    "CoreGridFacts.lean": "7d3efe7aefa2d7181e9cae1d39266dd27bb7a8618379b238b696b89a21584ef5",
+    "CoreGridGeometry.lean": "97c0924eab287dafb579894ef4dad19921c0dd0960be2460151a988c975bc99b",
+    "CorePhysicalFacts.lean": "2a60336ec8f6bd8ab45c7ef8f78889a47c11dcd1564b25d98bd45d039002d936",
+    "CorePhysicalResult.lean": "a67abbe237c89d11f81bc550428cc5e73648627a5aac5d956c20c1bc15b2d534",
+    "CoreQueryCeiling.lean": "af18ce5a81749185f5dc1bf4c7bc91c5ca963bab0bbc70f07b2667211255256a",
+    "CutterGap.lean": "1c98f01c229aa7fe9087a85c969cab68f6fe0343fb1f69fd1bbbf562299efd2d",
+    "CutterGrid.lean": "14d4d9a505bae2026e1b151ddec45e951b372010fdae59133eeaf3bad7dd1ae6",
+    "Discrepancy.lean": "880904d3127d9699530ace0d6fc0769136b0484e3bff7a3664d562fb0f385eb3",
+    "DiscrepancyHeight.lean": "edb575328f59581d77c5125a65951058cb7376392516ca803c89f07d7f1b8111",
+    "Divisibility.lean": "6a2e505436fd6aae238db35c7436c14975d173c65c757a80ee08255317fbcfd3",
+    "ExitBranches.lean": "d4b35ee1db6fd16c7f0a126d9acab16e624846b24481c0a025fc7136412348fa",
+    "ExitTests.lean": "f71a4c4f06393dceaa4152d84c01706bdb7346e666153cb2bcaad654fa7451d1",
+    "ExtractionAttempt.lean": "f1cbcd90df50fdda0bcb363882c7627862785fc58652c84ee6b01114f9d19e3a",
+    "ExtractionBalances.lean": "5e543d456138a58b19f4ad2916cfbe58e326755038bca718cf6e128106b759ba",
+    "ExtractionBatch.lean": "471a345300be38918fcd7c7a0dbf1b05a8e21257fc5aef8401cb4f27e0cfcebc",
+    "ExtractionCustody.lean": "008e7e48e7a44c807601d792dff92d2775b8d2cc4806f6e3e3376076e13a58f5",
+    "ExtractionDeficient.lean": "30f6d5e1bd77f8ed1c55dd7da8efc6d905b5f520b3e90a335868e52c014597cd",
+    "ExtractionDemand.lean": "d3cca0a71228caedb9a34b04c18e5ffc8111a2febd85063b525d2850cbae53e0",
+    "ExtractionFacts.lean": "bbf557c14b43cadaea05d8b938827aa2d513269604e2c94ba7d8651257d4b8c4",
+    "ExtractionFamilies.lean": "61f4adcc18902671649a1b9c31f4bfa0489adacf0b12638b9bdf85ae3fc55b4d",
+    "ExtractionIndex.lean": "ed75ea6c1e402a4be1eb3c328743439630c41a4a127d6dd8fba021cd32e5ccdd",
+    "ExtractionMarks.lean": "e6ac8ff863428e52a6e8499f385b3cbaa4540b0a4216ebafb561ce3d03918b6e",
+    "ExtractionOrder.lean": "d723831cdef2167aa472e4d3f73c58fb997171938da313dab44be85c58b2a82a",
+    "ExtractionPassProof.lean": "7037cd1a783cf371225f4d60e8f03cd1f8b92f67f869b4edc052ee6e6e3b1396",
+    "ExtractionPrefix.lean": "d086575f67e203381a6f0a823f4df4ca8f88666fcd192e5cd7dd99d51f93182b",
+    "ExtractionRegions.lean": "f3e1c0b779026901e5bf8fd30292184d6611b3bcc350afbfc57c1c3988c66600",
+    "ExtractionRestore.lean": "ac847dbcc472ccc0797a1eeabf885a5c7ddc6aaa51655b704c8881c45f05265f",
+    "ExtractionRestoreSound.lean": "2ca8c11a5b28a8df108523edaa4cf3fd4d7f81b41261e592b50fcc45dfa3ae8d",
+    "ExtractionScan.lean": "ab487ba7280fe28beb3e06b3dd5dbbe69bbd9aef4adf02525ae7e9154820f58e",
+    "ExtractionSnapshots.lean": "edd5760460a2be2aecba3d0d05a330ec4babb782b1b21ff61990a6aefa67c851",
+    "ExtractionStrips.lean": "22e91260de0c99e0d2282b4bd0e663453cecdcf3342ae0606f4c5ba9e879cdcb",
+    "ExtractionTables.lean": "23ece4cdba3cbae652ac8ff8312a48b06d8d4008ecb6cd591552bcfd61fb02bc",
+    "FourAward.lean": "758425d095008ac580387c27b67544568e067fe0e5b41d5531a966cc3c1849ef",
+    "FourBatch.lean": "709e4064121b7167875c8d6c7e32a3645cfc257bf7a805772ffa8933e5640784",
+    "FourCheapGrid.lean": "055120a1e3023aa03a9af5d12c3b8ee483fe136639e594b088a46f2647be0d58",
+    "FourCollect.lean": "1f4f41012e10b831a5d08427e1971389bbea857112d6df132ca3e1f469c68174",
+    "FourCommon.lean": "7f310b48636243263a4e4ffdb6ce2d7feab6df5bbe7448d67529adfb43db86b1",
+    "FourCompactBase.lean": "70f16606468b9d80225ca3e2b894545536eeaeb8e7035a24debf9fa56e35f7c6",
+    "FourCompactCore.lean": "925505253d9276e0a19aa584cd2d6fd6a6ce0b5879adcdfe1a0d9f778649a2ba",
+    "FourCompactFinish.lean": "45f11f49fc3d525d254a2e37db19c42cc39fba6aec28ba015cffcd59556af1fc",
+    "FourCompactPhases.lean": "bb695c6c9e03c4bd50ca95afd51744fa7ec633b32425d231c6886962e5f04eb3",
+    "FourCoordinates.lean": "94011fbef5150cc0be85babab2b72697464f15a37c28726ad9cd99e368667843",
+    "FourCorrection.lean": "796a366de85d7710b4ca3011e87ceacef40a3fc9195083090e4cb2d59b991b07",
+    "FourCrop.lean": "44d4d47ba14bdc3132dfce19a568a3462255c9d0574cea36602ec5d56c64dbaf",
+    "FourDecision.lean": "cbb874ebf43e307816ed262ece473a36b5cc4501942745a0dea24411c6798ded",
+    "FourEndValues.lean": "a4360b40f834c6fcb3ae111c456c04a3a1b03eae07d8f147dec3a04b5ec1f357",
+    "FourExternal.lean": "557ee814ac785da1b7fb329f040ac23fbb68e72d3e42f5dda702767a2f5b8533",
+    "FourFinal.lean": "72fca5b74772b3352fd797d3d037158eebdf3b738ecc0220247dd1487cf0a5b2",
+    "FourFinishChoice.lean": "274b001e89768f6efc9d7373b3a3479a335b7ba9c9e49b296a2c7cd7451cca6d",
+    "FourFinishGraph.lean": "28406d1d623f3fe39266201e887ff0f61f032bebaa8c08796bd8597493d0a084",
+    "FourGaps.lean": "c5b283573f68ca2b23efc0309b62aa45e6bc760a8ddcd701d03ff6756d8ac8cf",
+    "FourGuarded.lean": "4808678e974cf736c87df0f3b5661852c808f540d04df9562986eacbeb3b6ae6",
+    "FourInventory.lean": "314c53e09cfeb57a95e01d112d8f9f3685395e44781eb774f8cd48e2fa6a52ae",
+    "FourLeaf.lean": "9812eeb79b2772a285411d22b2d46523c2b7b9606ffb26b22f78310260588608",
+    "FourLedger.lean": "9d6a54d852a3c7914c8407cf3bcbd86ff144ed27657125f7fbefc391cf67f089",
+    "FourMarks.lean": "d00bccaa6b47d9ca849327c7cdc03b4bd938e50c8bf7d8b135d137b64b5f7641",
+    "FourOrder.lean": "8190b723fd6fba02821d0f5cc69919c0155ac8bde38a108eb921f25588a100c9",
+    "FourPartition.lean": "728841c89525df7198e22c2ef5e3882e0451469def6da978b39d1ccf72aecff1",
+    "FourPhase.lean": "b926a7d67d0490d31320cf1e9943b7f43f0db5bc65b7003995b2d4d8a24c2341",
+    "FourPhases.lean": "b307394f6bd6a47eb6ea340685b687302502887dfa53bcca27de50ae2ffcc61c",
+    "FourPieces.lean": "c8d638b27617be4211927ef586939ee7a99275a5073d5ffeed74da6828cf3273",
+    "FourProbe.lean": "7647034d3250060f794ee863436ef3f7e253b8733f0a93521a363af117b00bf6",
+    "FourRotation.lean": "f9754947a190ae12e63da5f3e54d5ad6d9f9a5d61f6f49ba243c91122a8878fa",
+    "FourRoundQueries.lean": "dc199605ce0dfc6f9f123e6426ce653241508009bd0d108f41ee93bac856804a",
+    "FourRunner.lean": "3ac97f2ac9360faf641bf9fa4a18d2260ee766258798b212ea4a889528da5224",
+    "FourScan.lean": "54078c7bb1de5cf315d2417621be8a5a311d69ed96226fa3e853c785c264b8fb",
+    "FourSelect.lean": "238628a7df4990fd18efa785518b4862d3f651e526a89b4795e025179c5ada4c",
+    "FourSequence.lean": "6cb3f68c98539b129a14360f89cb5fa7ae8a09a2ce152d462b81eae25bc0ad04",
+    "FourSets.lean": "b9c00a85ea7d5ec96aecbeaa616b5f3d0fd700a8ca4d4c8f2b729500c90afa7d",
+    "FourShape.lean": "0867e90b76f5e62d438ae9ede39f0784208124571a4c794db7df15e3d66367fc",
+    "FourSnapshot.lean": "9e5852ea8dfa8cf7f1db7116d64b9535e03a17535e79fc7bf1a68c619a8ebbac",
+    "FourStage.lean": "4dff73dbb406c75cad614c5998c1716d0d83c2675c70b2a31b464b52430f2c57",
+    "FourSupport.lean": "0f866f4fbd0ee1e96ab9f3586fc64cc4e44904f2a323da58c811dabc526a2011",
+    "FourTerminalGrid.lean": "6af16700a39bf4ec3b0ebe84ecf35cb3e328078cac43e405be17d44ec9a2499d",
+    "FourTrace.lean": "eb54ca2761bd0ccf80d12c5b62f100d3af792f61a157f76292ec12e674d929da",
+    "FourView.lean": "8b6a9712625adb5228c7202949cd5d476d919af2bdd406f974e376c2e04bdb52",
+    "FourWitness.lean": "d83f8bbe65ac64a2d392be6b8952a8bbc5e3ba7e3ec6a764c267d2083743a873",
+    "GapCount.lean": "992cf608d33b2b12e377cd1467f7f1d8385449c8bdc4466cee5fa80cf5360092",
+    "GapScan.lean": "7f05c2e0e9b7ad4a9b53088d4e374e7b28bca3897aabfb4e07c3080353871eb4",
+    "GoLeft.lean": "d2421948dd5b1bfc8e09e8d52f6198b29c2b034d91d47fd7051555088de8985c",
+    "GoLeftAnchors.lean": "5864f1dbc38c2d66a8f504ccf3dc415775ba4ceb3cb72623c2c5b52b4216fa37",
+    "GoLeftBank.lean": "f748a0ab309aeb3120e7bec8939d1d76645416c3b6421fa3b6932ad06cffbf71",
+    "GoLeftChoose.lean": "d58f724a64e529b228d0a6e8c018eedb78d8a4c3c065f8589318be0c825d4f46",
+    "GoLeftClose.lean": "74c0f8d7fd994ef7c134fced35208ee8c2ee6aeb4a54d2d97e8fbd5884e58a67",
+    "GoLeftCommit.lean": "d1e39ebc05e837e5173249708159b96b8694b0b304a522a7ccfcd163870e5e52",
+    "GoLeftControl.lean": "f26347eb67a4d9873396af31c9e611b2b4fac0be5954af8230827c76032f2016",
+    "GoLeftCoverage.lean": "8de4cb6b95b57d5c81f7ebc047e92bc77ce73e090e4ab4de275d47a88b8e3da6",
+    "GoLeftCustody.lean": "824529ba4f91657b25ea3e8bf724f8abcc83d8b5a658960378eef8c17102bc0f",
+    "GoLeftDriver.lean": "5420503161f38f85127fefec9057154d6f0f0085c79626c3765f60164ee6935b",
+    "GoLeftExecution.lean": "56844f5719851c35c6995726a09b1eea4c5829d58db18739574605bc40fc0255",
+    "GoLeftFinal.lean": "b2f206620a0c45affde2d068bb8c5e3376cbdcb495a77ef900e0aa4e15f099c6",
+    "GoLeftFreeState.lean": "aa8e479a98ce3fef3bb6925374d0083d7e216eaed04ac330bb4a49984f0c88a1",
+    "GoLeftFreeTable.lean": "9706d1839cac5365b96a6f042df05c3a7c4f3dce8cc93d5c02ea0dc30f5434ed",
+    "GoLeftFreeze.lean": "5e1926d1947ab91b1f006fc11e87c79882c7bafbe7ffc8db6fe266df81f8c4b8",
+    "GoLeftGroup.lean": "1af2319eebf7df45a49af3b0b45154d4c758f47eaae2308fbf7d2da2b8da94d5",
+    "GoLeftLand.lean": "dabc3ac63b37869ed431d878295e54468366120a6a0cfbbe226579f6a57c49da",
+    "GoLeftLaunch.lean": "e800be1b19ec0d611b0f0dc3065194e15e0a229ccb0552d20334c60fb12a40c7",
+    "GoLeftLayout.lean": "f0c46e5d55b3d6034c3f45760a90d5d4a8998085871db74234f00bb79a53f53f",
+    "GoLeftLedgerInventory.lean": "b5c895c03246b649b290749d2531bde5b907be2177fddc40c253783629d73459",
+    "GoLeftMain.lean": "9fa5a95dada2ddc65a914626a248e40ad377df00d695312f60af3de843c67490",
+    "GoLeftMove.lean": "4ebe4fba585988903606c83baf54479a493a3cb1bd6879778b5e7d3a3d993723",
+    "GoLeftPhysical.lean": "613fe01de9d86e1603baa4584f8ae87c2ec1fe903d23429780e9c7971aecd08b",
+    "GoLeftPool.lean": "ce661d5d8394f892b36204b815564dafcf4518910bea589632dbf13d5b1398a5",
+    "GoLeftPoolQuery.lean": "b61f2d7e398eb9dfb76d3ce6935d611db37ea2f8084af9b7e8db20b37865ad3d",
+    "GoLeftRanks.lean": "d5d155e702a95c4b5ac97e25f35bc070a645be23c539f57242d35e5e97f3fb7d",
+    "GoLeftRefund.lean": "977adba666fd19d407164fcc40fe3c75a2b97ee7bbb01ab3d25f0039e997dc2c",
+    "GoLeftRun.lean": "c0f49c60e1ff2af0a278416a377bb125b58dccfba5b6a0204b4d6ee75dd10c87",
+    "GoLeftSolvent.lean": "073200d893af4155bfc20f39115106fea2858ce74bd7b47c78af1c59695d709e",
+    "GoLeftStart.lean": "9c67c764fcd2b52b1a8b8122e4a680fa5681748617ca31060c162670b82b3638",
+    "GoLeftStock.lean": "9ae7262645ab4a000a9b8da08379a23546e9962e49d1674ad3929cda6f87646d",
+    "GoLeftSums.lean": "d1a743448d8ee00899df622d40d538c78c1f1185b7916506cfcf5f3d24922e1c",
+    "GoLeftTables.lean": "13db55e30c9270bf64d3bb8a42aa164491d497c6917f5a946ea01429813b80ca",
+    "GoLeftTerminal.lean": "e527c585f2d374971958a797df93da9ba0573c3a5878346887f0071a798c1279",
+    "GoLeftTrace.lean": "ec6d83a2f550f3d0618a92f281e76540761a7335f5b2b68739612989580dd105",
+    "GoLeftTransaction.lean": "2712f0706da427ebc663e4286d31f5e7dd374c9847de1e7a1eea400696cf9d48",
+    "Graph.lean": "f23ef06aa7c3d04d9a637f2e9deb7eeb3815a7dc167f5016ea1c3589f52e3300",
+    "GraphExchange.lean": "b41eaf90d18f576511ffeea4cb31735f838debfad4b9afbcce25366a3bc9227c",
+    "InsertRecord.lean": "76b76747acecd8f65f9390f4fec444faee45270f5e5762fc98de0df332136bce",
+    "InterpolateRule.lean": "063fc6ddf78a0d8d378c6147af61bd9fdb3e73528f921841d08f8126354a71cc",
+    "IntervalLists.lean": "b7b973e715a2dfafe5da933881fc7e6473d3c609672644e5879df2b0d59622b1",
+    "Isomorphic.lean": "7c7831aa0bd143ad0f89449653ec4a1c0dcae443e5538abfbf5c63fbf1eadf47",
+    "Liabilities.lean": "0c74c454433ade29c17026dfae7de4c31b1fff3e246810be5d1202db5b79f503",
+    "LiftScan.lean": "f0a7a0305c8561437deff32ef2ea8833c092287578c348fca9376334acb61c52",
+    "LiveMarks.lean": "2ad289b91655798b3f82f46e0a2de6dd966e7de32a743731a0177606d6092a99",
+    "Main.lean": "e565ce15f553d847476471eb7a4281837c387c6a08c9241dd4b2a3f87a0cb126",
+    "MainArchive.lean": "7d172ca0b9cadeaaf7763592fc973f23ff26cb5d9e61ca8b70ec31bbab1288b1",
+    "MainBaseBook.lean": "399a9e87cfab7a26af4cc1ab8787d4ce22fa71c699da9a9cb0f17daae33e26da",
+    "MainBounds.lean": "484314a84049783241975a46f621cec02490508a488108187db2b7b1f6a34735",
+    "MainBranchProof.lean": "ba25f019ea510f919252b0fccc4a5ac762e40c790abd8970eb43fe9fc27d28db",
+    "MainCharge.lean": "c4b111156e25be6645c9f45af72de289a408a5f7210e0b2d31c9479cd5601872",
+    "MainCompact.lean": "0bb1baf7ecb933dce447ac107f44932e3725ed3cf262ee53410fb0ad8a309a47",
+    "MainCompactBudget.lean": "51a0639802e9e9cd696e3f48190fb7825dd872d2f3b0c05c040daf4a456554f8",
+    "MainComplete.lean": "4f6574039b7d9c705410238c89cb72b80a478f407b24569729c316e490ed0d30",
+    "MainControl.lean": "94dd3e11a759c71f0b2e77e473322ef43ef265d788cd9528abb36f10fdc5985d",
+    "MainCore.lean": "d863af6adfb0b61739dde3bee7fe095f602e8a11b6b7b16829d8469a66d78700",
+    "MainCoreChecked.lean": "f8be40bbb4c723af64299679e0205b898a84ad7346d6882343ae046896528343",
+    "MainCutterMemory.lean": "0ae490112f5b927f475c7649313f171b22b1144e9f6cd1d11f4993a5a2146124",
+    "MainDispute.lean": "ced13a00efe72cab7565eea59b3f4c5fcd75f89eb963d8cd46bdd010ae40d2d3",
+    "MainFinalSweep.lean": "19ca91e0c9be4dc9e071c9350bfb021b42ee3ab17bf88653e7f8e4d9d93ad9e3",
+    "MainGap.lean": "bee44c4a6d7cb5bd5e98cb2dad1dd433da8647115c2418523f758d87cf06fb57",
+    "MainGapLog.lean": "35b0f55df30e80ed8cbae3793d3d2d1673ba53d2b2276250ac8f78ed453c3074",
+    "MainGoLeftAPI.lean": "baaa275b3a85dd08350f37a9c303809812d40d5b7aef6e0ec0302892efbe5b60",
+    "MainHeadroom.lean": "d2b96ee7ae14ce5d0c02e7f57a6b08f5ea905030a533e466acaded01c26a8f9a",
+    "MainHeld.lean": "a121881e821b5d8b089db754c86f2e491c6ec44d54ef469ab1ea57e09d128365",
+    "MainInactive.lean": "8dc6fc2dddb9d02f21dcd794b44cb4dc81f9c186507ecdae708a2335938551e7",
+    "MainPermanent.lean": "bde5333be2ad0f5d1b5a01875e00fa99cc583ca4d8c6a92df9901777e9030f84",
+    "MainPrefix.lean": "12a9c39e3c2cdbe2c793bc7f44bb84e47815ba2a1f77f8811c68d5ec3e7799ef",
+    "MainPrefixTree.lean": "f2192782f0ecadc2ccf3dcbf86615feddd5cb709d667ea8c711cf2c861908ff7",
+    "MainRestart.lean": "d6985440eb742f7097d4e8e9a0829d2d880531f2d6ebd0e3ce2256d103b8f548",
+    "MainRounds.lean": "55eac00d71dccfac40ef0f7fc701973913907afff94f8726bcfb7b433b5f132d",
+    "MainScheduleCost.lean": "7295fcaff41b406fcca579538d1a0f3d3b50208666456a00a4ef14e23c0e1196",
+    "MainScheduleProof.lean": "d21caf5a73d9390007d98be4d91209cb00b530653a7906b44ccd3de6b0261b8f",
+    "MainSnapshots.lean": "ab22d3be0d82fa41281f74eb324e4fea0e4c8eb2cd1ab7e06dfe0f383e1b3df6",
+    "MainState.lean": "7101120628a29a017eacdc38669cad778628bd69fd1ae16870ab2412143a33fd",
+    "MainSweep.lean": "7dd043ca3df78f718759fac3ac729c8fd0f6e449d1dd217c5dccda86e994853d",
+    "MainSweepAll.lean": "ea69d6514941978a4daa2427b1c7caa4747ce773bbb2c86cee49c6c29840d2fc",
+    "MainTests.lean": "5336cb38bd2b2ac17979bd91e5ebb8b6fb464a1be572c5998ca10ec96b599591",
+    "MainUnit.lean": "8e52fb108c04b37c1eb84d5360dcf631c51609d49df9a901b7ac8bdb6358142b",
+    "MainWitness.lean": "55863b92a9d739a3f83717ab5e2db902aa1f67e74b6fc24a532b313a4d700dbd",
+    "MarkWindow.lean": "968122b04ffc886c5eb7f644e2d6299aeb6958e58db23c29f71c2e2e034885b3",
+    "MarkedGeometry.lean": "6219a557fdf1162853782a2502ad7eb09efd9aa492c7c3c8f5957a42ccfc0f1a",
+    "Obstructions.lean": "fc7ac2fa22b15bdcbcb0d6f15c9ef801337e5a0c72f22e4580d6a5842a5c9e13",
+    "OperationalConnected.lean": "2bf81fc3ca2bd8519b2a2e0ea2289e2a0a6ce4ea58d199906f013c0389c2a460",
+    "OperationalCost.lean": "cd9e0752e685d61cd82c473d6ee0d211b2419e871c97befdb930beba25086128",
+    "OperationalSharp.lean": "8a672bfa053faf01f14de3d974cb6f2c10df7da2bfbafe16182a245cf9b07f8e",
+    "OperationalSweep.lean": "c031cd5c458f50348a6762411888acdea8b3358ca594def013761e778d6cc59f",
+    "OperationalTrace.lean": "3b24efe5b84dfcc14a97b6b1522efd048633eae5502d64c8bb3157bcd4693bc3",
+    "Ownership.lean": "146fa7b63cab41d0b382baa276863f0ad3337f502fe0c6e15228cab7c8967131",
+    "PaperCounting.lean": "9eff19de7d37e51979eb0940f3ff6efb693663033ead12fbb52996de1464e788",
+    "Physical.lean": "6a52959324afff59ba2e251d935eecaf148b6c3622396e3899dd141eb1d15025",
+    "PhysicalTarget.lean": "fcfb19d883cbb9ceca0962f19fc7e85f6693e5a8d0fb6dc40b2a6757a557a43b",
+    "PoolTables.lean": "85ff2fd2fb2b8f0e6969202f0803f8cedb2ebf74483517563a10b11dc875334f",
+    "Proportional.lean": "69b8315d08a00ce778601ebe364af7782ba42ba3e8396806bab8ec9ae8843300",
+    "QueryContinuation.lean": "c011e7e1cdf5edc5cba1579fbd1ce96e3b9d7cce6e5eae982a525d7ca2fa8729",
+    "QueryPost.lean": "2c1ac952a04551bf298ee02e5e5d84992694516994c2d42b81bc0a92a162bbb7",
+    "RawValuation.lean": "229925daafd4918790bce0a76559c9455d0f568bb2e5702a4ccbb08ebc09bc1d",
+    "RecordQuery.lean": "8729b4fe1ee6108e54f92e420b06e653b2c8cd4ae9971a9ac10ccca6c2d967d7",
+    "RecordState.lean": "0dbb5ac53a509eb7ac80368b52438877fddfba11c8634b8b2cf05b02f1801ec9",
+    "RecordTree.lean": "7b7405bca1b4ef49b2cc4e288d144b99f4e14039ff2f54bc9d57ca6e6d9012f5",
+    "RecordTrim.lean": "5f51b43466a7a04867947fa2ca1bd6af18ebd412c60036c9dfc8b7fd51de92f1",
+    "RelativeConnected.lean": "a4e7c9756cce3bee0ddce242c04022382ae4d45cd7004e77736f00a56358f608",
+    "RelativeCore.lean": "f603e6d3f61c04def764237e7dea16ab7412022a67b601da76e39c94d62141fe",
+    "RelativeCosts.lean": "c600063f5cc4d023303f23cf1ea09a53497001445ca374cf29b5ace854737647",
+    "RelativeSweep.lean": "5373539d716ba6b0d9634753e79153508d88e58ffed0d35892fedbf361faeaa5",
+    "Reserve.lean": "5b889467dfa7aaeb9f51e8bcdfe48c1c04e00a4a179e19fdc38ff97753170cfc",
+    "ReserveExit.lean": "ca2f9e2a63bdf3a2ffab3e7d60e1b188db189cafd31c645c871fcc4dae5a201b",
+    "ReserveTable.lean": "7634a3320d6d288d3e0c83a0cf760fc0093d5ebdb635adc7f6ea71d67e63ede9",
+    "ResidueGrid.lean": "0b30c9c8ab10ed3f5cd189df8cad7f885eb85dc3720cc5ac848e793c3d49398d",
+    "ResidueLift.lean": "77c4a6eaf013aea9c0165a606897c55a2ef20f676c4bd794dd1ae6a22e54c8b3",
+    "ResidueMass.lean": "c34370d471ee3c22a16971107eaef87759cfe16270801f6f4834f051c4ecac02",
+    "ResidueProgram.lean": "24279823ed42101747c7bdbfbd2b27d781dbdba789f8259357cfe2c7106817be",
+    "ResidueQueries.lean": "531c1b659a8780b9c515e52f53c381972effcc3fc9dc5cec798ed68646ab479b",
+    "ResidueTable.lean": "caf1a2cdfcb5f1e34b978565ce58537c625077cf033a6c0ab1757fc9134abc4e",
+    "RootMeasured.lean": "aca4d1795003ca74df5c09d34965e98a9ac6e0f7ad005df8e60092e3c58bb4af",
+    "RootRecords.lean": "f8ece2cdd1a4f032835592f803736f3246e9e98df11a425a7d872cb34e7e7f9f",
+    "Selfridge.lean": "1bd057557c9537f45cefe5f27126e2044b88fa8ea435d7b7b81dd309927850ee",
+    "SelfridgeAlloc.lean": "b14bf79db30d3d6e3dddb29b5f1f0344ab28a27cb845ec1817e420e7c2175521",
+    "SelfridgeBlocks.lean": "eb9e62a0f8060b003ae6f6fa563b1cc0742f0ae611ef156410545a9fe40aa412",
+    "SelfridgeChoiceProof.lean": "3e2814daea2abc083dc3df9fd82cca0c8b77129c81ffc3bfdc004f255a2bfbbc",
+    "SelfridgeGeometry.lean": "4f134794c9d9ab01a92d7add0ed8a7a5f92d78db3d6ce5c67ff4346de47331b6",
+    "SelfridgeLeaf.lean": "c679edf1c000ea4b8a6a48698312633f2b647275861dc9b7bcbf878fd2c3d560",
+    "SelfridgeQueries.lean": "e75cd93de68cd036870fe94ec9387aadbb17ca253125f350224391f94e93c056",
+    "SelfridgeScraps.lean": "4a7d0d17a236302ab6d87f4210046761af90caffa03cf589985d9e6e55a7a126",
+    "SelfridgeValues.lean": "0aaf24e4a0ff754f5916838f4252e7c32c9e997bc84351000e8eab7c6f962d46",
+    "SelfridgeVerified.lean": "301bc3e69ecfcc461b453fc8f0be8558edaf9f99a44e6c90be23903a42d80c24",
+    "SubCoreActual.lean": "684016006537f8a9290c78d8049bb390e6f815ad264e0e1b2248d9f1e5dcd3d6",
+    "SubCoreAdmission.lean": "7fea5fc63b99560cd3fccfaebbf2a00ff01256874ecf4d2396cb6240033bcc06",
+    "SubCoreAdvance.lean": "5677f8eeffd26c4e6714a79ab59d245271b2a8b9529a447370ca4907a06ed262",
+    "SubCoreBinding.lean": "91f4008b476f23532c67c6dbbe29e324bc59936c24e6860b4de28854cd62d954",
+    "SubCoreBudget.lean": "d7d0490548c2dc48113094bf24a3c12f7ba67848a55a333a375fb4f07fd79ad1",
+    "SubCoreChanges.lean": "8281c69e05514c59d1e65eda3d6217945d06ba522331b37dea464c9807fdd92d",
+    "SubCoreChild.lean": "6a9c5fbb4033dc9c573697dc609828f5e56a7d04cd4b8fd5db681d18b8e6c577",
+    "SubCoreConfig.lean": "011d73603476da83a4ac2e19a26346f60c9583a8f604d87dae484ceca9938db6",
+    "SubCoreContinuation.lean": "d2fcd36d06452f73d8b1a3e37923fe616a7b9bc1565b9a21533df6564e708d8b",
+    "SubCoreEntry.lean": "4131f2949e536f9012b3c92f6708505eeb00b98d0268e5edee6a8c604b0c5f73",
+    "SubCoreExpand.lean": "f768c09c31d4a12f4e7c9d1434520985ecc0362a5665f32ebb7d3b4039c0c3d3",
+    "SubCoreFinish.lean": "eb43aaeadc1b4fc553cbe4df38d53c207a71bec1c16eabafaae4bbbefc6964bc",
+    "SubCoreFirst.lean": "bdaea7c46b1684be6901a843d40f061d5a3a381af7ccb52a6b5e5c3a60ffdb7b",
+    "SubCoreGood.lean": "a93ab8ce234fc0cb0c1ba6134efc077dbf9714beb6493ab3c90a9bc3152fe1c0",
+    "SubCoreGuard.lean": "c018a96adb28ffb6614f42216305d6e0197b9abb3f0020f96e1ab552732df01c",
+    "SubCoreLast.lean": "7039da6a0c1c0983ba1fc9eb1ae9ffcfdd4774b4cffd50eeefa535edab7eed29",
+    "SubCoreLoop.lean": "6ea70a0bd6c6734198c3241e8a3c7bd22687a46d44f543bfe917e958981e4f61",
+    "SubCoreLoopStart.lean": "5490ada083c407165ad6fdb398aeaed4ad591abbffdbbdbf67321d04e25ee736",
+    "SubCoreMachine.lean": "d3ccf0d0f2ac497475508612e2932058bc71f4a5499549647fbd52784b41c225",
+    "SubCoreMargins.lean": "bc26e54e2ce85eae44ade83e6e3d15c01b79b777c5a328c7d12299096a8c6565",
+    "SubCoreOutsider.lean": "051d5f1b72c26302a7250ccf1773b31079496870b0fda4fde2ea09b6451a37e7",
+    "SubCorePhysical.lean": "60bbdfa22c56a9637e21f05cc55aceefc3ba78da04a0cf869a9e509865a4bc2c",
+    "SubCorePositions.lean": "da18117610fad5891ab023d3b08904099a27edff7f491339c19a9d2b46480aa2",
+    "SubCorePrices.lean": "14faeed0d96cde85cbc80efa20f4ff404a97067f973d9d7014c7499ac0921af1",
+    "SubCoreProgram.lean": "bfd1dadbd557f32ec790b25a15e2c05bedb6552b658f04a965ea3dc9d1d1e0c1",
+    "SubCoreProgress.lean": "9b6093bc6f139b27bc4d50efc98f2f6b21284235bce8c6e258a90f8d4d046e18",
+    "SubCoreRoster.lean": "b0b2d1681d190f6d4777a099d658113a4ca2509d1635acf6f9c4c8d5e9a41afd",
+    "SubCoreRound.lean": "f30ad27dcf6b21edcc2695cb69b9fb17898b669e10fd019f0620968d1b3eb1ca",
+    "SubCoreScan.lean": "d137c7c9e0d87515618bdee50a7449f58f00e7ef2595c42dda9c4b2333422ba3",
+    "SubCoreSemantics.lean": "90ffeea12cc38462c1ce116c4fd205c66dc31d1a2e1ec1486cd56f62168c5e27",
+    "SubCoreSigned.lean": "9f51f0b507c95dbd6f64a12a248fabb8c1e60048e06fbeaa5d73e91875b8efcb",
+    "SubCoreStageShape.lean": "e315bed50eed853826ba7ea686753fb81facbfdb2f10d0ac4e319aacf202d08a",
+    "SubCoreTransfer.lean": "47f1daea8ac5307cc686ffa1d8d8084d23ed48baa330d64891d808a0dbc4d7ef",
+    "SuffixCut.lean": "7b67524e3d4d59defe2743fa51f1167aece66a2263e079115fd02d54f82b7f1d",
+    "Target.lean": "d5bd968da661178f75567b32317142926e8929b125821e8fa62daf124b49509b",
+    "Trimming.lean": "ac9b37b00e2a445b989f3b2202d4c0c1860a29291643139016d12ee3fa6e57ef",
+    "WitnessComplete.lean": "120c21ff1e2ca9afc5abb182bf45e6e7608cb8dde7d796ff311adeab6b003924",
+    "WitnessMarkingRow.lean": "dffb174d13996144f9429b30bb0bb8e524c99bc2ff99131b551dde19f2a551ce",
+    "WitnessMeasures.lean": "f37cd9c322634dd87d15adbc351c8daf64a86e3c13fb6de6eea2a74d5c9f1941",
+    "WitnessOpening.lean": "293c05179723be56096c8536cd87bdafcec6121631249e2c1d8ee0424cb94244",
+    "WitnessPopulation.lean": "c023fa513dea34b3170c1bfa929e1fbdf44a2139a817e1a68c1b210e541fcfd0",
+    "WitnessPreference.lean": "aca972b78df36bb79312d116431ee80860a9aeb97b6636b3f310c73b977943d2",
+    "WitnessQueryCost.lean": "7a152d191c90d871405895659a9030073990ca46e81dd49e7f874cf14480e29e",
+    "lake-manifest.json": "a1849735e5367e2a65b880bd73745fd1a172f0b77e0575a188b9609588059fc6",
+    "lakefile.toml": "ac41a2df0a708f7d285c2ee165c1829e663f0f748f16b030890ba4d6a547e62d",
+    "lean-toolchain": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325",
+    "replay.py": "43576bda6eaf6f383da293a3ffbc063103f22cd0ca755ae716e655086d6e4909"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "source_sha256": "577db812e5fc0b66cd469b1296e91d47086731459de16e3b3197caf87eac3ce6",
+  "pdf_sha256": "89ef51bc6c3f6fbe619bb14f7ca54b98010465e1e52adff42cf623aa9e06711c",
+  "document_class_sha256": "b1906fa28218d27c0a8d149380426f2adbd0bd284a5d8e8cf09814cf1df6274b",
+  "page_count": 35,
+  "character_geometry_identical": true,
+  "endpoints": {
+    "algo:C": {
+      "page": 7,
+      "point": [
+        63.781,
+        373.339
+      ]
+    },
+    "algo:SC": {
+      "page": 8,
+      "point": [
+        63.781,
+        461.996
+      ]
+    },
+    "conserv": {
+      "page": 10,
+      "point": [
+        166.734,
+        395.105
+      ]
+    },
+    "noties": {
+      "page": 10,
+      "point": [
+        393.042,
+        110.057
+      ]
+    },
+    "remark:cutteradv": {
+      "page": 12,
+      "point": [
+        94.226,
+        486.193
+      ]
+    },
+    "algo:M": {
+      "page": 15,
+      "point": [
+        63.781,
+        116.68
+      ]
+    },
+    "remark:waste": {
+      "page": 14,
+      "point": [
+        125.787,
+        171.332
+      ]
+    },
+    "algo:D": {
+      "page": 16,
+      "point": [
+        63.781,
+        176.265
+      ]
+    },
+    "algo:GL": {
+      "page": 17,
+      "point": [
+        63.781,
+        139.843
+      ]
+    },
+    "remark:consistent": {
+      "page": 18,
+      "point": [
+        497.488,
+        184.117
+      ]
+    },
+    "Coreb": {
+      "page": 21,
+      "point": [
+        327.275,
+        137.455
+      ]
+    },
+    "Discb": {
+      "page": 23,
+      "point": [
+        388.52,
+        560.05
+      ]
+    },
+    "Gob": {
+      "page": 23,
+      "point": [
+        412.2,
+        391.902
+      ]
+    },
+    "claim:find-isomorphic": {
+      "page": 23,
+      "point": [
+        104.179,
+        318.454
+      ]
+    },
+    "claim:cycle-exists": {
+      "page": 23,
+      "point": [
+        194.392,
+        110.057
+      ]
+    },
+    "claim:unfinished": {
+      "page": 24,
+      "point": [
+        255.03,
+        538.182
+      ]
+    },
+    "thm:main-bound": {
+      "page": 24,
+      "point": [
+        510.09,
+        378.266
+      ]
+    },
+    "claim:extract": {
+      "page": 24,
+      "point": [
+        494.347,
+        287.039
+      ]
+    },
+    "lemma:core-neat": {
+      "page": 25,
+      "point": [
+        279.758,
+        405.936
+      ]
+    },
+    "existence": {
+      "page": 26,
+      "point": [
+        253.099,
+        739.716
+      ]
+    },
+    "expand": {
+      "page": 26,
+      "point": [
+        207.172,
+        596.727
+      ]
+    },
+    "lem:discrepancy-fair": {
+      "page": 27,
+      "point": [
+        179.057,
+        137.703
+      ]
+    },
+    "lem:goleft-fair": {
+      "page": 28,
+      "point": [
+        125.977,
+        608.668
+      ]
+    },
+    "domin": {
+      "page": 29,
+      "point": [
+        185.991,
+        700.531
+      ]
+    },
+    "godom": {
+      "page": 29,
+      "point": [
+        147.894,
+        476.155
+      ]
+    },
+    "thm:main-fair": {
+      "page": 29,
+      "point": [
+        450.626,
+        176.64
+      ]
+    },
+    "lem:partial-cost": {
+      "page": 30,
+      "point": [
+        491.899,
+        635.128
+      ]
+    },
+    "algo:Connected": {
+      "page": 30,
+      "point": [
+        63.781,
+        291.75
+      ]
+    },
+    "thm:connected": {
+      "page": 30,
+      "point": [
+        419.551,
+        148.802
+      ]
+    },
+    "lem:connected-cost": {
+      "page": 31,
+      "point": [
+        397.963,
+        473.659
+      ]
+    },
+    "lem:four-base": {
+      "page": 34,
+      "point": [
+        176.268,
+        160.182
+      ]
+    }
+  },
+  "method": "Zero-width pdfdest markers in private source copy; every printed character/bbox identical to canonical PDF"
+}
