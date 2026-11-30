@@ -1,6 +1,6 @@
 {
-  "source_sha256": "3462779a5f59f0859e6070c88b1ecca788dfcb0687eb2e4a6496080793b70204",
-  "pdf_sha256": "1e26d59db600758ee576ac1f062380c65eaaed5700dc917c8893b62a212df101",
+  "source_sha256": "40a6088e3c9cf443096134dafe2881ab49c1540a89e636e83c676b4a1b9871e4",
+  "pdf_sha256": "0df59b9ffb40de1c77d4e3dfc2ae18d2788343fbacbbd5d5d5454b6483e63faf",
   "document_class_sha256": "b1906fa28218d27c0a8d149380426f2adbd0bd284a5d8e8cf09814cf1df6274b",
   "page_count": 33,
   "character_geometry_identical": true,
@@ -135,84 +135,84 @@
       "page": 25,
       "point": [
         279.758,
-        385.115
+        408.128
       ]
     },
     "existence": {
       "page": 26,
       "point": [
         253.099,
-        710.825
+        739.716
       ]
     },
     "expand": {
       "page": 26,
       "point": [
         207.172,
-        565.371
+        596.727
       ]
     },
     "lem:discrepancy-fair": {
       "page": 27,
       "point": [
         179.057,
-        110.057
+        137.703
       ]
     },
     "lem:goleft-fair": {
       "page": 28,
       "point": [
         125.977,
-        579.227
+        608.668
       ]
     },
     "domin": {
       "page": 29,
       "point": [
         185.991,
-        678.532
+        700.531
       ]
     },
     "godom": {
       "page": 29,
       "point": [
         147.894,
-        454.192
+        476.155
       ]
     },
     "thm:main-fair": {
       "page": 29,
       "point": [
         450.626,
-        154.713
+        176.64
       ]
     },
     "lem:partial-cost": {
       "page": 30,
       "point": [
         491.899,
-        612.172
+        635.128
       ]
     },
     "algo:Connected": {
       "page": 30,
       "point": [
         63.781,
-        260.9
+        291.75
       ]
     },
     "thm:connected": {
       "page": 30,
       "point": [
         419.551,
-        110.057
+        148.802
       ]
     },
     "lem:connected-cost": {
       "page": 31,
       "point": [
         397.963,
-        424.885
+        473.659
       ]
     }
   },

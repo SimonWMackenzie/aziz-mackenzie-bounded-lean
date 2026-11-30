@@ -403,7 +403,7 @@ window.ExplorerExtras = (() => {
     $('f-count').textContent=api.DATA.paperIndex.length;
     const sourceButton=button('Lean source',()=>openSource(Object.keys(api.PAYLOAD.modules)[0]));sourceButton.id='browse-source';
     document.querySelector('.modes').append(sourceButton);
-    const paperLink=el('a','paper-download','Revised PDF ↓');paperLink.href=assetUrl('paper.pdf');paperLink.target='_blank';paperLink.rel='noopener';document.querySelector('.modes').append(paperLink);
+    const paperLink=el('a','paper-download','Paper PDF ↓');paperLink.href=assetUrl('paper.pdf');paperLink.target='_blank';paperLink.rel='noopener';document.querySelector('.modes').append(paperLink);
     const arxiv=el('a','paper-download','arXiv record ↗');arxiv.href='https://arxiv.org/abs/1604.03655';arxiv.target='_blank';arxiv.rel='noopener';document.querySelector('.modes').append(arxiv);
     const downloads=button('Lean code ↓',()=>$('dl-lean').click(),'trace-download');document.querySelector('.sheet-head').insertBefore(downloads,$('o-close'));
     const controls=el('div','proof-shortcuts');controls.setAttribute('aria-label','Proof shortcuts');

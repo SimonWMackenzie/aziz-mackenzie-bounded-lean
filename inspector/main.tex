@@ -2747,9 +2747,7 @@ Core calls in an attempt. We allow this cost afresh on every restart.
 
 We count the physical queries by induction on the current population $n$.
 One agent takes the whole residue. For two and three agents use
-cut-and-choose and Selfridge--Conway, respectively. For four agents,
-the Lean companion verifies an implementation of the construction
-of \citeN{AzMa16a} with an explicit choice of reallocation.
+cut-and-choose and Selfridge--Conway, respectively.
 The base cases with two to four agents use at most $584$ queries on the unit cake.
 
 For $n\geq5$ we prove the stronger bound $B^4$, where $B=n^{C'}$ is
@@ -3338,7 +3336,7 @@ It will also be interesting to use the new techniques presented in the paper for
 
 
 \paragraph{Formal proofs}
-The accompanying \leavevmode\pdfstartlink attr{/Border [0 0 0]} user{/Subtype /Link /A << /S /URI /URI (https://github.com/SimonWMackenzie/aziz-mackenzie-bounded-lean) >>}Lean~4 development\pdfendlink{} verifies the revised Main protocol for
+With the conventions clarified above, the accompanying \leavevmode\pdfstartlink attr{/Border [0 0 0]} user{/Subtype /Link /A << /S /URI /URI (https://github.com/SimonWMackenzie/aziz-mackenzie-bounded-lean) >>}Lean~4 development\pdfendlink{} verifies the Main protocol for
 every positive number of agents and every admissible answer to a
 Robertson--Webb query. Every execution stays within the stated query
 bound and returns a complete envy-free allocation. The development also
